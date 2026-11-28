@@ -1,35 +1,70 @@
 {
-    "last_updated": "2026-11-28 15:26:57 UTC",
-    "total_articles": 24,
+    "last_updated": "2026-11-28 18:28:24 UTC",
+    "total_articles": 23,
     "bullish_articles": 8,
-    "bearish_articles": 16,
+    "bearish_articles": 15,
     "articles": [
         {
-            "title": "China\u2019s Cabinet Stresses Market Support in Rare Midday Statement - Bloomberg.com",
+            "title": "Hackers break into US Air Force cloud computing platform: Report - The Hill",
+            "sentiment": "NEGATIVE",
+            "score": 0.9388235211372375,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Pregnant inmate escapes custody during Whataburger stop in New Mexico - NewsNation",
+            "sentiment": "NEGATIVE",
+            "score": 0.7504737377166748,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9190050959587097,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "America's new bargain hunt - Axios",
+            "sentiment": "NEGATIVE",
+            "score": 0.8730326890945435,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday - CNBC",
             "sentiment": "POSITIVE",
-            "score": 0.931253969669342,
+            "score": 0.9427071809768677,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Stock futures rise as Wall Street gets set to wrap up a volatile holiday week: Live updates - CNBC",
+            "title": "Trump doubles down on support for Nvidia CEO amid national security concerns - Fox Business",
             "sentiment": "NEGATIVE",
-            "score": 0.8101656436920166,
+            "score": 0.9145604372024536,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Tech German software major SAP is reportedly weighing cutting at least 10,000 jobs in AI push - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.9627599120140076,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "As Google threatens to cut schools\u2019 search access, Los Angeles blocks AI features - AP News",
@@ -60,7 +95,7 @@
         {
             "title": "China\u2019s Industrial Profits Jump at Fastest Pace in Five Months - Bloomberg.com",
             "sentiment": "POSITIVE",
-            "score": 0.9324927926063538,
+            "score": 0.9324928522109985,
             "signal": "BULLISH",
             "tickers": [
                 "INTC"
@@ -77,7 +112,7 @@
         {
             "title": "Denny's faces backlash over heartfelt tribute to reinstated Nvidia CEO Jensen Huang - Fox Business",
             "sentiment": "NEGATIVE",
-            "score": 0.9449844360351562,
+            "score": 0.9449845552444458,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -90,6 +125,50 @@
                     "relevance": "high"
                 }
             ]
+        },
+        {
+            "title": "Lula names banker as Brazil finance minister in attempt to calm markets - Financial Times",
+            "sentiment": "NEGATIVE",
+            "score": 0.9497755765914917,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "U.S. stock futures rise in holiday-thinned trade; tech rebound in focus - Yahoo Finance",
+            "sentiment": "POSITIVE",
+            "score": 0.9367612600326538,
+            "signal": "BULLISH",
+            "tickers": [
+                "INTC"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "U.S. Market to Reopen for Shortened Trading Session - TipRanks",
+            "sentiment": "POSITIVE",
+            "score": 0.9148517847061157,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "FirstFT: BoE\u2019s Bailey warns of AI threat to encrypted financial data - Financial Times",
+            "sentiment": "NEGATIVE",
+            "score": 0.8427194356918335,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "Nvidia hits pause on chip shipments to Southeast Asia - TechCrunch",
@@ -111,7 +190,7 @@
         {
             "title": "New Book Alleges Disney's Bob Iger Impregnated Employee - Deadline",
             "sentiment": "NEGATIVE",
-            "score": 0.7966430187225342,
+            "score": 0.7966423630714417,
             "signal": "BEARISH",
             "tickers": [
                 "DIS"
@@ -135,28 +214,10 @@
             "ticker_impacts": []
         },
         {
-            "title": "Treasury FinCEN systems latest to be hit by cyber incident - Federal News Network",
-            "sentiment": "NEGATIVE",
-            "score": 0.8250290751457214,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Japan Tobacco, US Marlboro Maker Altria Explore Takeover of Britain\u2019s Imperial Brands - Bloomberg.com",
             "sentiment": "POSITIVE",
-            "score": 0.7530549764633179,
+            "score": 0.7530546188354492,
             "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Trump calls pre-election GDP figures \u2018fake\u2019 and demands probe of Commerce Department - MS NOW",
-            "sentiment": "NEGATIVE",
-            "score": 0.928236186504364,
-            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -165,6 +226,15 @@
             "title": "Netherlands to Fight Rollout of Proposed US Curbs on ASML - Bloomberg.com",
             "sentiment": "NEGATIVE",
             "score": 0.9446651935577393,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Holiday Travel Just Got Extra Gnarly After Miami Airport Mishap - Newser",
+            "sentiment": "NEGATIVE",
+            "score": 0.965571403503418,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -188,90 +258,19 @@
             ]
         },
         {
-            "title": "Norse Atlantic suspends all flights as it faces potential collapse - BBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.9519243836402893,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Tech bro who lost fortune during wedding reveals another stunning setback to investors - New York Post",
-            "sentiment": "NEGATIVE",
-            "score": 0.9584465622901917,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "China car ban at the 'one yard line' in Congress - Politico",
-            "sentiment": "POSITIVE",
-            "score": 0.8026297092437744,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "A Game-Changing Move Just Gave America the Edge Over China in AI - WSJ",
             "sentiment": "POSITIVE",
-            "score": 0.746955394744873,
+            "score": 0.7469552755355835,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "FedEx plane overruns Miami runway, snarling Thanksgiving travel - The Hill",
+            "title": "BoE to lower UK big-bank capital needs, warns AI debt and rising yields add risk - Yahoo Finance",
             "sentiment": "NEGATIVE",
-            "score": 0.9539503455162048,
+            "score": 0.927639901638031,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Chicago-bound American Airlines flight diverted to Phoenix after passenger tampers with door - CBS News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9625338912010193,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Education Department Kicks Student Loans Off Lawful Repayment Plan, Sparking Fury - Forbes",
-            "sentiment": "NEGATIVE",
-            "score": 0.9343665242195129,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Nvidia Stock Has Now Fallen Far Below When Jensen Huang Was First Fired - Futurism",
-            "sentiment": "NEGATIVE",
-            "score": 0.9677185416221619,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Fed\u2019s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank - CNBC",
-            "sentiment": "POSITIVE",
-            "score": 0.8790678977966309,
-            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
