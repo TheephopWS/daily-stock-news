@@ -1,27 +1,36 @@
 {
-    "last_updated": "2026-11-29 00:48:36 UTC",
-    "total_articles": 32,
+    "last_updated": "2026-11-29 03:30:26 UTC",
+    "total_articles": 30,
     "bullish_articles": 8,
-    "bearish_articles": 24,
+    "bearish_articles": 22,
     "articles": [
+        {
+            "title": "Two planes clip wings at Reagan National Airport - The Washington Post",
+            "sentiment": "NEGATIVE",
+            "score": 0.8792058229446411,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
         {
             "title": "Mamdani targets Amazon on Black Friday as 150K customers push back against delivery crackdown - Fox Business",
             "sentiment": "NEGATIVE",
             "score": 0.9357722997665405,
             "signal": "BEARISH",
             "tickers": [
-                "AMZN",
-                "AMD"
+                "AMD",
+                "AMZN"
             ],
-            "primary_ticker": "AMZN",
+            "primary_ticker": "AMD",
             "ticker_impacts": [
                 {
-                    "ticker": "AMZN",
+                    "ticker": "AMD",
                     "impact": "negative",
                     "relevance": "high"
                 },
                 {
-                    "ticker": "AMD",
+                    "ticker": "AMZN",
                     "impact": "negative",
                     "relevance": "high"
                 }
@@ -37,43 +46,35 @@
             "ticker_impacts": []
         },
         {
-            "title": "Nvidia chips on sale for $3M in China \u2014 as Jensen Huang scandal and US crackdown chokes supply - New York Post",
-            "sentiment": "NEGATIVE",
-            "score": 0.9275486469268799,
-            "signal": "BEARISH",
+            "title": "Black Friday shoppers brave early lines, packed aisles to score in-store deals - Fox Business",
+            "sentiment": "POSITIVE",
+            "score": 0.937471330165863,
+            "signal": "BULLISH",
             "tickers": [
-                "NVDA"
+                "WMT"
             ],
-            "primary_ticker": "NVDA",
+            "primary_ticker": null,
             "ticker_impacts": [
                 {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
+                    "ticker": "WMT",
+                    "impact": "positive",
+                    "relevance": "medium"
                 }
             ]
         },
         {
-            "title": "Stocks snap from a $6 trillion washout to a $3.5 trillion surge as Nvidia, Micron, and SpaceX bounce back - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.8339929580688477,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
+            "title": "China\u2019s Cabinet Stresses Market Support in Rare Midday Statement - Bloomberg.com",
+            "sentiment": "POSITIVE",
+            "score": 0.931253969669342,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
-            "title": "OpenAI countersues Apple for stealing trade secrets - Financial Times",
+            "title": "OpenAI countersues Apple for stealing trade secrets - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.9387264847755432,
+            "score": 0.853001594543457,
             "signal": "BEARISH",
             "tickers": [
                 "AAPL"
@@ -82,6 +83,23 @@
             "ticker_impacts": [
                 {
                     "ticker": "AAPL",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Stocks snap from a $6 trillion washout to a $3.5 trillion surge as Nvidia, Micron, and SpaceX bounce back - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.8339928388595581,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
                     "impact": "negative",
                     "relevance": "high"
                 }
@@ -97,6 +115,15 @@
             "ticker_impacts": []
         },
         {
+            "title": "US goods trade deficit deteriorates further as AI helps to lift imports to record high - Yahoo Finance",
+            "sentiment": "POSITIVE",
+            "score": 0.8892621397972107,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Anthropic Stock Jumps to Reveal Its True Place in the AI Trade - Barron's",
             "sentiment": "POSITIVE",
             "score": 0.9427799582481384,
@@ -104,32 +131,6 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Trump demands investigation into GDP data revisions - Axios",
-            "sentiment": "NEGATIVE",
-            "score": 0.9215484857559204,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "\u2018Playing with fire\u2019: Republicans incensed after Trump gets Huang reinstated - Al Jazeera",
-            "sentiment": "NEGATIVE",
-            "score": 0.8831209540367126,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
         },
         {
             "title": "Allstate roiled by tech outage over Thanksgiving week - CBS News",
@@ -143,7 +144,7 @@
         {
             "title": "Are tech founders and CEOs 'too big to fail?' Jensen Huang\u2019s Nvidia return sparks debate - Fox Business",
             "sentiment": "NEGATIVE",
-            "score": 0.8299772143363953,
+            "score": 0.8299771547317505,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -160,7 +161,16 @@
         {
             "title": "France Slips Into Recession as Exports Sag - WSJ",
             "sentiment": "NEGATIVE",
-            "score": 0.9634503722190857,
+            "score": 0.9634504318237305,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9712271094322205,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -203,13 +213,21 @@
             "ticker_impacts": []
         },
         {
-            "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday - CNBC",
-            "sentiment": "POSITIVE",
-            "score": 0.9427071809768677,
-            "signal": "BULLISH",
-            "tickers": [],
+            "title": "Lutnick in the hot seat as senators vow to crack down on AI chip leaks to China - The Hill",
+            "sentiment": "NEGATIVE",
+            "score": 0.8979662656784058,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
             "primary_ticker": null,
-            "ticker_impacts": []
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
         },
         {
             "title": "Asian stocks mostly rise as markets calm after tech rout - Yahoo Finance",
@@ -247,43 +265,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "China\u2019s Industrial Profits Jump at Fastest Pace in Five Months - Bloomberg.com",
-            "sentiment": "POSITIVE",
-            "score": 0.9324927926063538,
-            "signal": "BULLISH",
-            "tickers": [
-                "INTC"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "INTC",
-                    "impact": "positive",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "Denny's faces backlash over heartfelt tribute to reinstated Nvidia CEO Jensen Huang - Fox Business",
-            "sentiment": "NEGATIVE",
-            "score": 0.9449844360351562,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
             "title": "Lula names banker as Brazil finance minister in attempt to calm markets - Financial Times",
             "sentiment": "NEGATIVE",
-            "score": 0.9497756958007812,
+            "score": 0.9497755765914917,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -292,17 +276,8 @@
         {
             "title": "Brown Friday: The day Thanksgiving dinner comes back to haunt you - USA Today",
             "sentiment": "NEGATIVE",
-            "score": 0.781108021736145,
+            "score": 0.7811078429222107,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "U.S. Market to Reopen for Shortened Trading Session - TipRanks",
-            "sentiment": "POSITIVE",
-            "score": 0.9148515462875366,
-            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -310,7 +285,7 @@
         {
             "title": "FirstFT: BoE\u2019s Bailey warns of AI threat to encrypted financial data - Financial Times",
             "sentiment": "NEGATIVE",
-            "score": 0.8427192568778992,
+            "score": 0.8427194356918335,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -336,7 +311,7 @@
         {
             "title": "New Book Alleges Disney's Bob Iger Impregnated Employee - Deadline",
             "sentiment": "NEGATIVE",
-            "score": 0.7966430187225342,
+            "score": 0.7966423630714417,
             "signal": "BEARISH",
             "tickers": [
                 "DIS"
@@ -355,15 +330,6 @@
             "sentiment": "POSITIVE",
             "score": 0.9487245082855225,
             "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Netherlands to Fight Rollout of Proposed US Curbs on ASML - Bloomberg.com",
-            "sentiment": "NEGATIVE",
-            "score": 0.9446651935577393,
-            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
