@@ -1,9 +1,44 @@
 {
-    "last_updated": "2026-11-29 12:30:47 UTC",
-    "total_articles": 24,
-    "bullish_articles": 8,
+    "last_updated": "2026-11-29 15:26:54 UTC",
+    "total_articles": 26,
+    "bullish_articles": 10,
     "bearish_articles": 16,
     "articles": [
+        {
+            "title": "OpenAI counter-sues Apple over alleged theft of trade secrets - BBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.8981638550758362,
+            "signal": "BEARISH",
+            "tickers": [
+                "AAPL"
+            ],
+            "primary_ticker": "AAPL",
+            "ticker_impacts": [
+                {
+                    "ticker": "AAPL",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "United Fidelity Shut in Biggest US Bank Failure in Two Years - Bloomberg.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.9659436345100403,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Trump-linked crypto token WLFI plunges 50% to record lows - CoinDesk",
+            "sentiment": "NEGATIVE",
+            "score": 0.9101817011833191,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
         {
             "title": "November 27, 2026 - Letters from an American | Heather Cox Richardson",
             "sentiment": "POSITIVE",
@@ -22,15 +57,6 @@
             ]
         },
         {
-            "title": "'Sick To My Stomach': Bob Woodward Reveals Nauseating Trump Inauguration Moment - HuffPost",
-            "sentiment": "NEGATIVE",
-            "score": 0.9018070101737976,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Samsung's Galaxy S25 and S25 Ultra could be banned in the US after a patent ruling - Android Police",
             "sentiment": "NEGATIVE",
             "score": 0.7663057446479797,
@@ -40,13 +66,27 @@
             "ticker_impacts": []
         },
         {
-            "title": "Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years - CNN",
+            "title": "Mamdani targets Amazon on Black Friday as 150K customers push back against delivery crackdown - Fox Business",
             "sentiment": "NEGATIVE",
-            "score": 0.9628299474716187,
+            "score": 0.9357722997665405,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "tickers": [
+                "AMD",
+                "AMZN"
+            ],
+            "primary_ticker": "AMD",
+            "ticker_impacts": [
+                {
+                    "ticker": "AMD",
+                    "impact": "negative",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "AMZN",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "S&P cuts France outlook to negative - Financial Times",
@@ -58,21 +98,39 @@
             "ticker_impacts": []
         },
         {
-            "title": "OpenAI countersues Apple for stealing trade secrets - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.8530017137527466,
-            "signal": "BEARISH",
+            "title": "Black Friday shoppers brave early lines, packed aisles to score in-store deals - Fox Business",
+            "sentiment": "POSITIVE",
+            "score": 0.937471330165863,
+            "signal": "BULLISH",
             "tickers": [
-                "AAPL"
+                "WMT"
             ],
-            "primary_ticker": "AAPL",
+            "primary_ticker": null,
             "ticker_impacts": [
                 {
-                    "ticker": "AAPL",
-                    "impact": "negative",
-                    "relevance": "high"
+                    "ticker": "WMT",
+                    "impact": "positive",
+                    "relevance": "medium"
                 }
             ]
+        },
+        {
+            "title": "Black Friday Stock Deals: 7 Bargains Our Analysts Are Watching Now - The Motley Fool",
+            "sentiment": "NEGATIVE",
+            "score": 0.749426543712616,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Texas Governor Ends Moratorium On Data Centers - Gizmodo",
+            "sentiment": "NEGATIVE",
+            "score": 0.9553940296173096,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "Verizon in talks over $6bn deal for Fidium to boost broadband footprint - Financial Times",
@@ -110,21 +168,13 @@
             ]
         },
         {
-            "title": "Jensen Huang Said Nvidia\u2019s Blackwell Chips Were Too Big to Smuggle. Bloomberg Just Found Them in China. - Yahoo Finance",
+            "title": "Wave of cyber incidents rattles western economies - Financial Times",
             "sentiment": "NEGATIVE",
-            "score": 0.9414042830467224,
+            "score": 0.9486516714096069,
             "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "Anthropic Stock Jumps to Reveal Its True Place in the AI Trade - Barron's",
@@ -162,10 +212,27 @@
             ]
         },
         {
-            "title": "France Slips Into Recession as Exports Sag - WSJ",
-            "sentiment": "NEGATIVE",
-            "score": 0.9634503722190857,
-            "signal": "BEARISH",
+            "title": "Chip stocks lead a Black Friday rally, but Nvidia misses out: AlphaCheck - Yahoo Finance",
+            "sentiment": "POSITIVE",
+            "score": 0.9121943116188049,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "SpaceX stock rises after Musk pledges annual share giveaway for kids - Yahoo Finance",
+            "sentiment": "POSITIVE",
+            "score": 0.9102431535720825,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -197,15 +264,6 @@
             ]
         },
         {
-            "title": "How to spot real Black Friday savings this holiday season amid the affordability squeeze - Fox News",
-            "sentiment": "NEGATIVE",
-            "score": 0.921933650970459,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday - CNBC",
             "sentiment": "POSITIVE",
             "score": 0.9427071809768677,
@@ -233,26 +291,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Denny's faces backlash over heartfelt tribute to reinstated Nvidia CEO Jensen Huang - Fox Business",
+            "title": "Portland residents raise concerns over city drainage after holiday downpour floods streets - KATU",
             "sentiment": "NEGATIVE",
-            "score": 0.9449844360351562,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Lula names banker as Brazil finance minister in attempt to calm markets - Financial Times",
-            "sentiment": "NEGATIVE",
-            "score": 0.9497756958007812,
+            "score": 0.9622523188591003,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -263,15 +304,6 @@
             "sentiment": "NEGATIVE",
             "score": 0.9239226579666138,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Amtrak ridership hits record as high gas prices drive more Americans to train travel - Fox Business",
-            "sentiment": "POSITIVE",
-            "score": 0.9487245082855225,
-            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
