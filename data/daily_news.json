@@ -1,13 +1,13 @@
 {
-    "last_updated": "2026-11-29 15:26:54 UTC",
-    "total_articles": 26,
-    "bullish_articles": 10,
-    "bearish_articles": 16,
+    "last_updated": "2026-11-29 18:29:31 UTC",
+    "total_articles": 22,
+    "bullish_articles": 9,
+    "bearish_articles": 13,
     "articles": [
         {
             "title": "OpenAI counter-sues Apple over alleged theft of trade secrets - BBC",
             "sentiment": "NEGATIVE",
-            "score": 0.8981638550758362,
+            "score": 0.8981640338897705,
             "signal": "BEARISH",
             "tickers": [
                 "AAPL"
@@ -22,18 +22,9 @@
             ]
         },
         {
-            "title": "United Fidelity Shut in Biggest US Bank Failure in Two Years - Bloomberg.com",
-            "sentiment": "NEGATIVE",
-            "score": 0.9659436345100403,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Trump-linked crypto token WLFI plunges 50% to record lows - CoinDesk",
             "sentiment": "NEGATIVE",
-            "score": 0.9101817011833191,
+            "score": 0.9101813435554504,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -59,8 +50,17 @@
         {
             "title": "Samsung's Galaxy S25 and S25 Ultra could be banned in the US after a patent ruling - Android Police",
             "sentiment": "NEGATIVE",
-            "score": 0.7663057446479797,
+            "score": 0.7663055062294006,
             "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Americans Are More Exposed to the Stock Market Than Ever Before - WSJ",
+            "sentiment": "POSITIVE",
+            "score": 0.7445921301841736,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -71,18 +71,18 @@
             "score": 0.9357722997665405,
             "signal": "BEARISH",
             "tickers": [
-                "AMD",
-                "AMZN"
+                "AMZN",
+                "AMD"
             ],
-            "primary_ticker": "AMD",
+            "primary_ticker": "AMZN",
             "ticker_impacts": [
                 {
-                    "ticker": "AMD",
+                    "ticker": "AMZN",
                     "impact": "negative",
                     "relevance": "high"
                 },
                 {
-                    "ticker": "AMZN",
+                    "ticker": "AMD",
                     "impact": "negative",
                     "relevance": "high"
                 }
@@ -115,9 +115,18 @@
             ]
         },
         {
+            "title": "Dayton Children\u2019s Hospital sued in federal court over use of AI tool - Dayton Daily News",
+            "sentiment": "NEGATIVE",
+            "score": 0.7049898505210876,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Black Friday Stock Deals: 7 Bargains Our Analysts Are Watching Now - The Motley Fool",
             "sentiment": "NEGATIVE",
-            "score": 0.749426543712616,
+            "score": 0.7494269609451294,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -126,20 +135,28 @@
         {
             "title": "Texas Governor Ends Moratorium On Data Centers - Gizmodo",
             "sentiment": "NEGATIVE",
-            "score": 0.9553940296173096,
+            "score": 0.9553941488265991,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Verizon in talks over $6bn deal for Fidium to boost broadband footprint - Financial Times",
+            "title": "Stock Market News Nov. 27, 2026: Dow zooms higher, clinches best week since 2022 as stocks rebound in holiday-shortened trade - MarketWatch",
             "sentiment": "POSITIVE",
-            "score": 0.8622235059738159,
+            "score": 0.865024745464325,
             "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "tickers": [
+                "ZM"
+            ],
+            "primary_ticker": "ZM",
+            "ticker_impacts": [
+                {
+                    "ticker": "ZM",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive - Crude Oil Prices Today | OilPrice.com",
@@ -153,7 +170,7 @@
         {
             "title": "As Google threatens to cut schools\u2019 search access, Los Angeles blocks AI features - Politico",
             "sentiment": "NEGATIVE",
-            "score": 0.9115899205207825,
+            "score": 0.9115898013114929,
             "signal": "BEARISH",
             "tickers": [
                 "GOOGL"
@@ -166,15 +183,6 @@
                     "relevance": "high"
                 }
             ]
-        },
-        {
-            "title": "Wave of cyber incidents rattles western economies - Financial Times",
-            "sentiment": "NEGATIVE",
-            "score": 0.9486516714096069,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
         },
         {
             "title": "Anthropic Stock Jumps to Reveal Its True Place in the AI Trade - Barron's",
@@ -197,7 +205,7 @@
         {
             "title": "Are tech founders and CEOs 'too big to fail?' Jensen Huang\u2019s Nvidia return sparks debate - Fox Business",
             "sentiment": "NEGATIVE",
-            "score": 0.8299772143363953,
+            "score": 0.8299771547317505,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -212,61 +220,18 @@
             ]
         },
         {
-            "title": "Chip stocks lead a Black Friday rally, but Nvidia misses out: AlphaCheck - Yahoo Finance",
-            "sentiment": "POSITIVE",
-            "score": 0.9121943116188049,
-            "signal": "BULLISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
+            "title": "UK pensions department hit by 'serious' cyber incident, minister says - Reuters",
+            "sentiment": "NEGATIVE",
+            "score": 0.9343535900115967,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "SpaceX stock rises after Musk pledges annual share giveaway for kids - Yahoo Finance",
             "sentiment": "POSITIVE",
             "score": 0.9102431535720825,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.9190050959587097,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Walmart Cashier Says AI Safety Alerts Stopped Her From Helping a Crying Customer Who Needed a Pregnancy Test - International Business Times UK",
-            "sentiment": "NEGATIVE",
-            "score": 0.9649055600166321,
-            "signal": "BEARISH",
-            "tickers": [
-                "WMT"
-            ],
-            "primary_ticker": "WMT",
-            "ticker_impacts": [
-                {
-                    "ticker": "WMT",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday - CNBC",
-            "sentiment": "POSITIVE",
-            "score": 0.9427071809768677,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -294,15 +259,6 @@
             "title": "Portland residents raise concerns over city drainage after holiday downpour floods streets - KATU",
             "sentiment": "NEGATIVE",
             "score": 0.9622523188591003,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Amtrak Pacific Surfliner train service suspended in parts of LA County, OC and San Diego due to high tides, powerful waves - ABC7 Los Angeles",
-            "sentiment": "NEGATIVE",
-            "score": 0.9239226579666138,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
