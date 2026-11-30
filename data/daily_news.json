@@ -1,13 +1,31 @@
 {
-    "last_updated": "2026-11-29 21:26:54 UTC",
-    "total_articles": 24,
-    "bullish_articles": 7,
-    "bearish_articles": 17,
+    "last_updated": "2026-11-30 00:49:15 UTC",
+    "total_articles": 25,
+    "bullish_articles": 5,
+    "bearish_articles": 20,
     "articles": [
+        {
+            "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50% - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9700483083724976,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
         {
             "title": "DWP confirms confirms cyber attack forced it to take pension and benefits systems offline - BBC",
             "sentiment": "NEGATIVE",
-            "score": 0.8248474597930908,
+            "score": 0.824847400188446,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Shifting income trends are hastening Social Security's trust fund shortfall - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.9694696068763733,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -41,6 +59,15 @@
             "ticker_impacts": []
         },
         {
+            "title": "AI data center boom strains construction labor across the U.S. - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9187984466552734,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation - Al Jazeera",
             "sentiment": "NEGATIVE",
             "score": 0.9440739750862122,
@@ -50,18 +77,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Driver arrested after deadly crash involving bicyclist in north Austin - KXAN Austin",
-            "sentiment": "NEGATIVE",
-            "score": 0.7397913932800293,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "OpenAI counter-sues Apple over alleged theft of trade secrets - BBC",
             "sentiment": "NEGATIVE",
-            "score": 0.8981640338897705,
+            "score": 0.8981638550758362,
             "signal": "BEARISH",
             "tickers": [
                 "AAPL"
@@ -78,20 +96,34 @@
         {
             "title": "New once-daily pill slashes \u201cbad\u201d cholesterol by up to 65% - Science Daily",
             "sentiment": "POSITIVE",
-            "score": 0.7972065210342407,
+            "score": 0.7972062826156616,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Trump-linked crypto token WLFI plunges 50% to record lows - CoinDesk",
+            "title": "New Inflation Data Brings Worrisome News to President Donald Trump's Economy and the AI-Fueled Stock Market - The Motley Fool",
             "sentiment": "NEGATIVE",
-            "score": 0.9101813435554504,
+            "score": 0.9660868048667908,
             "signal": "BEARISH",
-            "tickers": [],
+            "tickers": [
+                "INTC",
+                "AI"
+            ],
             "primary_ticker": null,
-            "ticker_impacts": []
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                },
+                {
+                    "ticker": "AI",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
         },
         {
             "title": "November 27, 2026 - Letters from an American | Heather Cox Richardson",
@@ -113,7 +145,7 @@
         {
             "title": "Samsung's Galaxy S25 and S25 Ultra could be banned in the US after a patent ruling - Android Police",
             "sentiment": "NEGATIVE",
-            "score": 0.7663055062294006,
+            "score": 0.7663057446479797,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -122,7 +154,7 @@
         {
             "title": "Two planes clip wings at Reagan National Airport - The Washington Post",
             "sentiment": "NEGATIVE",
-            "score": 0.8792058229446411,
+            "score": 0.879205584526062,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -134,53 +166,36 @@
             "score": 0.9357722997665405,
             "signal": "BEARISH",
             "tickers": [
-                "AMD",
-                "AMZN"
+                "AMZN",
+                "AMD"
             ],
-            "primary_ticker": "AMD",
+            "primary_ticker": "AMZN",
             "ticker_impacts": [
                 {
-                    "ticker": "AMD",
+                    "ticker": "AMZN",
                     "impact": "negative",
                     "relevance": "high"
                 },
                 {
-                    "ticker": "AMZN",
+                    "ticker": "AMD",
                     "impact": "negative",
                     "relevance": "high"
                 }
             ]
         },
         {
-            "title": "S&P cuts France outlook to negative - Financial Times",
+            "title": "Harborview Injury Center Recommends Nightly E-Scooter Curfew - The Urbanist",
             "sentiment": "NEGATIVE",
-            "score": 0.9599676132202148,
+            "score": 0.84720379114151,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Black Friday shoppers brave early lines, packed aisles to score in-store deals - Fox Business",
-            "sentiment": "POSITIVE",
-            "score": 0.937471330165863,
-            "signal": "BULLISH",
-            "tickers": [
-                "WMT"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "WMT",
-                    "impact": "positive",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
             "title": "Dayton Children\u2019s Hospital sued in federal court over use of AI tool - Dayton Daily News",
             "sentiment": "NEGATIVE",
-            "score": 0.8703274130821228,
+            "score": 0.8703272938728333,
             "signal": "BEARISH",
             "tickers": [
                 "INTC"
@@ -195,6 +210,15 @@
             ]
         },
         {
+            "title": "Texas Governor Ends Moratorium On Data Centers - Gizmodo",
+            "sentiment": "NEGATIVE",
+            "score": 0.9553940296173096,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive - Crude Oil Prices Today | OilPrice.com",
             "sentiment": "POSITIVE",
             "score": 0.9360460638999939,
@@ -206,7 +230,7 @@
         {
             "title": "As Google threatens to cut schools\u2019 search access, Los Angeles blocks AI features - Politico",
             "sentiment": "NEGATIVE",
-            "score": 0.9115898013114929,
+            "score": 0.9115899205207825,
             "signal": "BEARISH",
             "tickers": [
                 "GOOGL"
@@ -241,7 +265,7 @@
         {
             "title": "Are tech founders and CEOs 'too big to fail?' Jensen Huang\u2019s Nvidia return sparks debate - Fox Business",
             "sentiment": "NEGATIVE",
-            "score": 0.8299771547317505,
+            "score": 0.8299772143363953,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -254,15 +278,6 @@
                     "relevance": "high"
                 }
             ]
-        },
-        {
-            "title": "SpaceX stock rises after Musk pledges annual share giveaway for kids - Yahoo Finance",
-            "sentiment": "POSITIVE",
-            "score": 0.9102431535720825,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
         },
         {
             "title": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support - CNBC",
