@@ -1,14 +1,48 @@
 {
-    "last_updated": "2026-11-30 12:33:01 UTC",
-    "total_articles": 30,
-    "bullish_articles": 9,
-    "bearish_articles": 21,
+    "last_updated": "2026-11-30 15:26:54 UTC",
+    "total_articles": 26,
+    "bullish_articles": 6,
+    "bearish_articles": 20,
     "articles": [
         {
-            "title": "Eli Lilly spends obesity windfall on $34bn dealmaking spree - Financial Times",
+            "title": "Black Friday online spending climbs to $13.1 billion, data shows - The Washington Post",
             "sentiment": "POSITIVE",
-            "score": 0.8068856000900269,
+            "score": 0.9497617483139038,
             "signal": "BULLISH",
+            "tickers": [
+                "ADBE"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "ADBE",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "American companies got rich off Chinese households. They're shutting the doors. - Business Insider",
+            "sentiment": "NEGATIVE",
+            "score": 0.9565362930297852,
+            "signal": "BEARISH",
+            "tickers": [
+                "AAPL"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "AAPL",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "AI is tackling one of healthcare\u2019s least glamorous problems: The staff rota - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9229235649108887,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -40,26 +74,18 @@
             "ticker_impacts": []
         },
         {
-            "title": "Google halts 'illegal construction' of Belgian AI data centre - BBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.9558898210525513,
-            "signal": "BEARISH",
-            "tickers": [
-                "GOOGL"
-            ],
-            "primary_ticker": "GOOGL",
-            "ticker_impacts": [
-                {
-                    "ticker": "GOOGL",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
             "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024 - NPR",
             "sentiment": "NEGATIVE",
             "score": 0.954529345035553,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "The Blue Goo Causing Flight School Planes to Lose Power in Midair - WSJ",
+            "sentiment": "NEGATIVE",
+            "score": 0.7180801630020142,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -75,22 +101,21 @@
             "ticker_impacts": []
         },
         {
-            "title": "CDC reveals cause of outbreak that sickened 268 on Florida-bound cruise ship - NewsNation",
+            "title": "Nvidia faces a troubling new threat in four countries - TheStreet",
             "sentiment": "NEGATIVE",
-            "score": 0.7409867644309998,
+            "score": 0.9544983506202698,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Black Friday Spending Jumps, Backed by Strong Electronics Demand - Bloomberg",
-            "sentiment": "POSITIVE",
-            "score": 0.9408263564109802,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Shifting income trends are hastening Social Security's trust fund shortfall - Yahoo Finance",
@@ -128,9 +153,27 @@
             ]
         },
         {
+            "title": "US Gas Prices Are Falling\u2014but These States Face a Spike - Newsweek",
+            "sentiment": "NEGATIVE",
+            "score": 0.9741048216819763,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Outrage as California energy giant says it has to hike bills by a whopping 60%: \u2018Huge blow\u2019 - New York Post",
             "sentiment": "NEGATIVE",
             "score": 0.9300605654716492,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Thanksgiving travelers could face more weather delays - NBC News",
+            "sentiment": "NEGATIVE",
+            "score": 0.959864616394043,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -155,71 +198,27 @@
             "ticker_impacts": []
         },
         {
-            "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation - Al Jazeera",
-            "sentiment": "NEGATIVE",
-            "score": 0.9440739750862122,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "New Inflation Data Brings Worrisome News to President Donald Trump's Economy and the AI-Fueled Stock Market - The Motley Fool",
             "sentiment": "NEGATIVE",
             "score": 0.9660868048667908,
             "signal": "BEARISH",
             "tickers": [
-                "INTC",
-                "AI"
+                "AI",
+                "INTC"
             ],
             "primary_ticker": null,
             "ticker_impacts": [
-                {
-                    "ticker": "INTC",
-                    "impact": "negative",
-                    "relevance": "medium"
-                },
                 {
                     "ticker": "AI",
                     "impact": "negative",
                     "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "November 27, 2026 - Letters from an American | Heather Cox Richardson",
-            "sentiment": "POSITIVE",
-            "score": 0.9398218393325806,
-            "signal": "BULLISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
+                },
                 {
-                    "ticker": "NVDA",
-                    "impact": "positive",
+                    "ticker": "INTC",
+                    "impact": "negative",
                     "relevance": "medium"
                 }
             ]
-        },
-        {
-            "title": "Samsung's Galaxy S25 and S25 Ultra could be banned in the US after a patent ruling - Android Police",
-            "sentiment": "NEGATIVE",
-            "score": 0.7663057446479797,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Two planes clip wings at Reagan National Airport - The Washington Post",
-            "sentiment": "NEGATIVE",
-            "score": 0.879205584526062,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
         },
         {
             "title": "Wall Street stages major comeback during Thanksgiving-shortened trading week - Fox Business",
@@ -231,13 +230,21 @@
             "ticker_impacts": []
         },
         {
-            "title": "Jim Cramer\u2019s Investing Club calls another chip stock down 56% \u2018comically cheap\u2019 - TheStreet",
+            "title": "American Airlines planes clip wings during busy holiday travel weekend at Reagan National in DC - Fox News",
             "sentiment": "NEGATIVE",
-            "score": 0.969882607460022,
+            "score": 0.9509386420249939,
             "signal": "BEARISH",
-            "tickers": [],
+            "tickers": [
+                "BA"
+            ],
             "primary_ticker": null,
-            "ticker_impacts": []
+            "ticker_impacts": [
+                {
+                    "ticker": "BA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
         },
         {
             "title": "City of SeaTac pauses airport construction, including new terminal - The Seattle Times",
@@ -249,51 +256,28 @@
             "ticker_impacts": []
         },
         {
-            "title": "Harborview Injury Center Recommends Nightly E-Scooter Curfew - The Urbanist",
+            "title": "Another Budget Airline Goes Bust - Newser",
             "sentiment": "NEGATIVE",
-            "score": 0.84720379114151,
+            "score": 0.9548982977867126,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Mamdani and Amazon trade barbs on Black Friday over contentious delivery worker bill - New York Post",
+            "title": "Crude Prices Retreat on Possible Increase in OPEC Crude Output - Barchart.com",
             "sentiment": "NEGATIVE",
-            "score": 0.9586939811706543,
+            "score": 0.8314141631126404,
             "signal": "BEARISH",
-            "tickers": [
-                "AMD",
-                "AMZN"
-            ],
-            "primary_ticker": "AMD",
-            "ticker_impacts": [
-                {
-                    "ticker": "AMD",
-                    "impact": "negative",
-                    "relevance": "high"
-                },
-                {
-                    "ticker": "AMZN",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive - Crude Oil Prices Today | OilPrice.com",
             "sentiment": "POSITIVE",
             "score": 0.9360460638999939,
             "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Community Outraged When Hospital Moves to Automate Healthcare Jobs With AI - Futurism",
-            "sentiment": "NEGATIVE",
-            "score": 0.9502884745597839,
-            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -323,24 +307,6 @@
                     "relevance": "high"
                 }
             ]
-        },
-        {
-            "title": "Anthropic Stock Jumps to Reveal Its True Place in the AI Trade - Barron's",
-            "sentiment": "POSITIVE",
-            "score": 0.9427799582481384,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.9190050959587097,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
         }
     ]
 }
