@@ -1,25 +1,43 @@
 {
-    "last_updated": "2026-11-30 06:48:41 UTC",
+    "last_updated": "2026-11-30 09:31:55 UTC",
     "total_articles": 30,
-    "bullish_articles": 8,
-    "bearish_articles": 22,
+    "bullish_articles": 9,
+    "bearish_articles": 21,
     "articles": [
         {
-            "title": "Americans pour $13.1B into Black Friday online shopping, beating expectations - Fox Business",
+            "title": "Eli Lilly spends obesity windfall on $34bn dealmaking spree - Financial Times",
             "sentiment": "POSITIVE",
-            "score": 0.950813353061676,
+            "score": 0.8068852424621582,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement - Financial Times",
+            "sentiment": "POSITIVE",
+            "score": 0.937929630279541,
             "signal": "BULLISH",
             "tickers": [
-                "ADBE"
+                "GOOGL"
             ],
-            "primary_ticker": null,
+            "primary_ticker": "GOOGL",
             "ticker_impacts": [
                 {
-                    "ticker": "ADBE",
+                    "ticker": "GOOGL",
                     "impact": "positive",
-                    "relevance": "medium"
+                    "relevance": "high"
                 }
             ]
+        },
+        {
+            "title": "How many Americans are finding inventive ways to save on grocery costs - CBS News",
+            "sentiment": "POSITIVE",
+            "score": 0.8564538359642029,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "Google halts 'illegal construction' of Belgian AI data centre - BBC",
@@ -66,10 +84,10 @@
             "ticker_impacts": []
         },
         {
-            "title": "College Board financial aid profiles, student registration hit by cyberattack during college application season, company says - CBS News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9565222263336182,
-            "signal": "BEARISH",
+            "title": "Black Friday Spending Jumps, Backed by Strong Electronics Demand - Bloomberg",
+            "sentiment": "POSITIVE",
+            "score": 0.9408263564109802,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -93,9 +111,35 @@
             "ticker_impacts": []
         },
         {
-            "title": "48-year-old iconic Italian restaurant chain closes all locations - TheStreet",
+            "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019 - TechCrunch",
             "sentiment": "NEGATIVE",
-            "score": 0.8364998698234558,
+            "score": 0.9239997267723083,
+            "signal": "BEARISH",
+            "tickers": [
+                "AAPL"
+            ],
+            "primary_ticker": "AAPL",
+            "ticker_impacts": [
+                {
+                    "ticker": "AAPL",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Outrage as California energy giant says it has to hike bills by a whopping 60%: \u2018Huge blow\u2019 - New York Post",
+            "sentiment": "NEGATIVE",
+            "score": 0.9300606846809387,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Airline wars heat up as economy seats continue to shrink \u2014 here\u2019s what you need to know - New York Post",
+            "sentiment": "NEGATIVE",
+            "score": 0.8584073185920715,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -106,15 +150,6 @@
             "sentiment": "NEGATIVE",
             "score": 0.9187982678413391,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Costco has deals on Colgate, Shark, Puma and more this Black Friday \u2014 shop our editor-favorites now - NBC News",
-            "sentiment": "POSITIVE",
-            "score": 0.80064857006073,
-            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -169,15 +204,6 @@
             ]
         },
         {
-            "title": "Millions lose access to benefits and pensions services after 'cyber incident' - Yahoo",
-            "sentiment": "NEGATIVE",
-            "score": 0.9440150260925293,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Samsung's Galaxy S25 and S25 Ultra could be banned in the US after a patent ruling - Android Police",
             "sentiment": "NEGATIVE",
             "score": 0.7663056254386902,
@@ -205,44 +231,13 @@
             "ticker_impacts": []
         },
         {
-            "title": "Nvidia Stock Is Still Down 38% From Its Peak Despite Jensen Huang's Return. History Suggests a $10,000 Investment Today Will Be Worth This Much by Year-End 2027. - The Motley Fool",
+            "title": "Jim Cramer\u2019s Investing Club calls another chip stock down 56% \u2018comically cheap\u2019 - TheStreet",
             "sentiment": "NEGATIVE",
-            "score": 0.9170107245445251,
+            "score": 0.969882607460022,
             "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Mamdani targets Amazon on Black Friday as 150K customers push back against delivery crackdown - Fox Business",
-            "sentiment": "NEGATIVE",
-            "score": 0.9357723593711853,
-            "signal": "BEARISH",
-            "tickers": [
-                "AMD",
-                "AMZN"
-            ],
-            "primary_ticker": "AMD",
-            "ticker_impacts": [
-                {
-                    "ticker": "AMD",
-                    "impact": "negative",
-                    "relevance": "high"
-                },
-                {
-                    "ticker": "AMZN",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "City of SeaTac pauses airport construction, including new terminal - The Seattle Times",
@@ -263,35 +258,23 @@
             "ticker_impacts": []
         },
         {
-            "title": "S&P cuts France outlook to negative - Financial Times",
+            "title": "Mamdani and Amazon trade barbs on Black Friday over contentious delivery worker bill - New York Post",
             "sentiment": "NEGATIVE",
-            "score": 0.9599676132202148,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Ibuprofen pills recalled over possible contamination, customers told to stop using - NBC 5 Chicago",
-            "sentiment": "NEGATIVE",
-            "score": 0.8916382193565369,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "OpenAI countersues Apple for stealing trade secrets - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.8530015349388123,
+            "score": 0.9586939215660095,
             "signal": "BEARISH",
             "tickers": [
-                "AAPL"
+                "AMD",
+                "AMZN"
             ],
-            "primary_ticker": "AAPL",
+            "primary_ticker": "AMD",
             "ticker_impacts": [
                 {
-                    "ticker": "AAPL",
+                    "ticker": "AMD",
+                    "impact": "negative",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "AMZN",
                     "impact": "negative",
                     "relevance": "high"
                 }
@@ -302,6 +285,15 @@
             "sentiment": "POSITIVE",
             "score": 0.9360460638999939,
             "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Community Outraged When Hospital Moves to Automate Healthcare Jobs With AI - Futurism",
+            "sentiment": "NEGATIVE",
+            "score": 0.9502884745597839,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -342,10 +334,10 @@
             "ticker_impacts": []
         },
         {
-            "title": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support - CNBC",
-            "sentiment": "POSITIVE",
-            "score": 0.9374874830245972,
-            "signal": "BULLISH",
+            "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9190050959587097,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
