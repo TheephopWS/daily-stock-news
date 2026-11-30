@@ -1,9 +1,26 @@
 {
-    "last_updated": "2026-11-30 03:32:42 UTC",
-    "total_articles": 31,
-    "bullish_articles": 7,
-    "bearish_articles": 24,
+    "last_updated": "2026-11-30 06:48:41 UTC",
+    "total_articles": 30,
+    "bullish_articles": 8,
+    "bearish_articles": 22,
     "articles": [
+        {
+            "title": "Americans pour $13.1B into Black Friday online shopping, beating expectations - Fox Business",
+            "sentiment": "POSITIVE",
+            "score": 0.950813353061676,
+            "signal": "BULLISH",
+            "tickers": [
+                "ADBE"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "ADBE",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
+        },
         {
             "title": "Google halts 'illegal construction' of Belgian AI data centre - BBC",
             "sentiment": "NEGATIVE",
@@ -26,15 +43,6 @@
             "sentiment": "NEGATIVE",
             "score": 0.954529345035553,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "US shoppers spent billions on Black Friday while seeking wide-ranging deals - AP News",
-            "sentiment": "POSITIVE",
-            "score": 0.9484434723854065,
-            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -85,24 +93,6 @@
             "ticker_impacts": []
         },
         {
-            "title": "Outrage as California energy giant says it has to hike bills by a whopping 60%: \u2018Huge blow\u2019 - New York Post",
-            "sentiment": "NEGATIVE",
-            "score": 0.9300606846809387,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Airline wars heat up as economy seats continue to shrink \u2014 here\u2019s what you need to know - New York Post",
-            "sentiment": "NEGATIVE",
-            "score": 0.8584073185920715,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "48-year-old iconic Italian restaurant chain closes all locations - TheStreet",
             "sentiment": "NEGATIVE",
             "score": 0.8364998698234558,
@@ -130,30 +120,13 @@
             "ticker_impacts": []
         },
         {
-            "title": "Driver arrested after deadly crash involving bicyclist in north Austin - KXAN Austin",
+            "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation - Al Jazeera",
             "sentiment": "NEGATIVE",
-            "score": 0.7397919297218323,
+            "score": 0.9440739750862122,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "OpenAI counter-sues Apple over alleged theft of trade secrets - BBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.8981638550758362,
-            "signal": "BEARISH",
-            "tickers": [
-                "AAPL"
-            ],
-            "primary_ticker": "AAPL",
-            "ticker_impacts": [
-                {
-                    "ticker": "AAPL",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
         },
         {
             "title": "New Inflation Data Brings Worrisome News to President Donald Trump's Economy and the AI-Fueled Stock Market - The Motley Fool",
@@ -161,18 +134,18 @@
             "score": 0.9660868048667908,
             "signal": "BEARISH",
             "tickers": [
-                "AI",
-                "INTC"
+                "INTC",
+                "AI"
             ],
             "primary_ticker": null,
             "ticker_impacts": [
                 {
-                    "ticker": "AI",
+                    "ticker": "INTC",
                     "impact": "negative",
                     "relevance": "medium"
                 },
                 {
-                    "ticker": "INTC",
+                    "ticker": "AI",
                     "impact": "negative",
                     "relevance": "medium"
                 }
@@ -223,6 +196,32 @@
             "ticker_impacts": []
         },
         {
+            "title": "Wall Street stages major comeback during Thanksgiving-shortened trading week - Fox Business",
+            "sentiment": "POSITIVE",
+            "score": 0.9232161641120911,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Nvidia Stock Is Still Down 38% From Its Peak Despite Jensen Huang's Return. History Suggests a $10,000 Investment Today Will Be Worth This Much by Year-End 2027. - The Motley Fool",
+            "sentiment": "NEGATIVE",
+            "score": 0.9170107245445251,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
             "title": "Mamdani targets Amazon on Black Friday as 150K customers push back against delivery crackdown - Fox Business",
             "sentiment": "NEGATIVE",
             "score": 0.9357723593711853,
@@ -246,6 +245,15 @@
             ]
         },
         {
+            "title": "City of SeaTac pauses airport construction, including new terminal - The Seattle Times",
+            "sentiment": "POSITIVE",
+            "score": 0.8952746391296387,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Harborview Injury Center Recommends Nightly E-Scooter Curfew - The Urbanist",
             "sentiment": "NEGATIVE",
             "score": 0.8472039103507996,
@@ -264,43 +272,53 @@
             "ticker_impacts": []
         },
         {
-            "title": "Black Friday shoppers brave early lines, packed aisles to score in-store deals - Fox Business",
-            "sentiment": "POSITIVE",
-            "score": 0.937471330165863,
-            "signal": "BULLISH",
-            "tickers": [
-                "WMT"
-            ],
+            "title": "Ibuprofen pills recalled over possible contamination, customers told to stop using - NBC 5 Chicago",
+            "sentiment": "NEGATIVE",
+            "score": 0.8916382193565369,
+            "signal": "BEARISH",
+            "tickers": [],
             "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "WMT",
-                    "impact": "positive",
-                    "relevance": "medium"
-                }
-            ]
+            "ticker_impacts": []
         },
         {
-            "title": "Dayton Children\u2019s Hospital sued in federal court over use of AI tool - Dayton Daily News",
+            "title": "OpenAI countersues Apple for stealing trade secrets - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.8703272938728333,
+            "score": 0.8530015349388123,
             "signal": "BEARISH",
             "tickers": [
-                "INTC"
+                "AAPL"
             ],
-            "primary_ticker": null,
+            "primary_ticker": "AAPL",
             "ticker_impacts": [
                 {
-                    "ticker": "INTC",
+                    "ticker": "AAPL",
                     "impact": "negative",
-                    "relevance": "medium"
+                    "relevance": "high"
                 }
             ]
         },
         {
-            "title": "Los Angeles schools block Google\u2019s AI features, consider dropping tech giant\u2019s products - AP News",
+            "title": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive - Crude Oil Prices Today | OilPrice.com",
+            "sentiment": "POSITIVE",
+            "score": 0.9360460638999939,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Allstate Tech Meltdown Leaves Millions of Customers Stranded - Newser",
             "sentiment": "NEGATIVE",
-            "score": 0.9245666265487671,
+            "score": 0.9508475065231323,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "As Google threatens to cut schools\u2019 search access, Los Angeles blocks AI features - Politico",
+            "sentiment": "NEGATIVE",
+            "score": 0.9115899205207825,
             "signal": "BEARISH",
             "tickers": [
                 "GOOGL"
@@ -315,37 +333,10 @@
             ]
         },
         {
-            "title": "Top Economist Says Trump\u2019s \u2018the Biggest Loser of Any President\u2019 - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.9389162063598633,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive - Crude Oil Prices Today | OilPrice.com",
-            "sentiment": "POSITIVE",
-            "score": 0.9360460638999939,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Anthropic Stock Jumps to Reveal Its True Place in the AI Trade - Barron's",
             "sentiment": "POSITIVE",
             "score": 0.9427799582481384,
             "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Allstate roiled by tech outage over Thanksgiving week - CBS News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9678137302398682,
-            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
