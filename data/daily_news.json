@@ -1,14 +1,40 @@
 {
-    "last_updated": "2026-12-01 06:49:08 UTC",
-    "total_articles": 26,
-    "bullish_articles": 6,
-    "bearish_articles": 20,
+    "last_updated": "2026-12-01 09:34:57 UTC",
+    "total_articles": 30,
+    "bullish_articles": 5,
+    "bearish_articles": 25,
     "articles": [
         {
-            "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week\u2019s bounce: Live updates - CNBC",
-            "sentiment": "POSITIVE",
-            "score": 0.7933036684989929,
-            "signal": "BULLISH",
+            "title": "US tech stocks set to rise at end of bruising month - Financial Times",
+            "sentiment": "NEGATIVE",
+            "score": 0.9635629057884216,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Dallas-Bound Qantas Boeing 787 Flies 8.5 Hours To Nowhere After Shedding Debris On Takeoff - Simple Flying",
+            "sentiment": "NEGATIVE",
+            "score": 0.9547914862632751,
+            "signal": "BEARISH",
+            "tickers": [
+                "BA"
+            ],
+            "primary_ticker": "BA",
+            "ticker_impacts": [
+                {
+                    "ticker": "BA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "China's factory activity contracts for a second month in November as economy falters - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9765602946281433,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -16,11 +42,28 @@
         {
             "title": "Three people shot and killed Sunday in Cortez, Colorado; suspect found dead - KOAT",
             "sentiment": "NEGATIVE",
-            "score": 0.7386896014213562,
+            "score": 0.7386895418167114,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "Google stops construction on Belgian data center over permit dispute - The Hill",
+            "sentiment": "NEGATIVE",
+            "score": 0.9565953016281128,
+            "signal": "BEARISH",
+            "tickers": [
+                "GOOGL"
+            ],
+            "primary_ticker": "GOOGL",
+            "ticker_impacts": [
+                {
+                    "ticker": "GOOGL",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Flights delayed across US on one of busiest travel days of the year - BBC",
@@ -34,33 +77,33 @@
         {
             "title": "Families urgently evacuated as massive cliff suddenly starts collapsing in California beach town - New York Post",
             "sentiment": "NEGATIVE",
-            "score": 0.9268814325332642,
+            "score": 0.9268816709518433,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Regulators close United Fidelity Bank in largest U.S. bank failure since 2024 - The Washington Post",
+            "title": "FAA issues weather warning for SFO, flights delayed \u20183 hours and 33 minutes\u2019 on average - KRON4",
             "sentiment": "NEGATIVE",
-            "score": 0.8876205682754517,
+            "score": 0.7919989824295044,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap - Bloomberg.com",
+            "title": "Black Friday online spending climbs to $13.1 billion, data shows - The Washington Post",
             "sentiment": "POSITIVE",
-            "score": 0.943034827709198,
+            "score": 0.9497617483139038,
             "signal": "BULLISH",
             "tickers": [
-                "INTC"
+                "ADBE"
             ],
             "primary_ticker": null,
             "ticker_impacts": [
                 {
-                    "ticker": "INTC",
+                    "ticker": "ADBE",
                     "impact": "positive",
                     "relevance": "medium"
                 }
@@ -90,9 +133,9 @@
             ]
         },
         {
-            "title": "Major OPEC+ members end meeting without disclosing 2027 production targets - ABC News - Breaking News, Latest News and Videos",
+            "title": "GLP-1 users report an unexpected \u2014 and expensive \u2014 new side effect that\u2019s causing an obsession - New York Post",
             "sentiment": "NEGATIVE",
-            "score": 0.9562067985534668,
+            "score": 0.778866171836853,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -101,25 +144,25 @@
         {
             "title": "Top White House economist casts doubt on administration\u2019s own numbers - MS NOW",
             "sentiment": "NEGATIVE",
-            "score": 0.8432966470718384,
+            "score": 0.8432965278625488,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Black Friday spending climbs nearly 6% with a focus on tech products - Yahoo Finance",
-            "sentiment": "POSITIVE",
-            "score": 0.7010043263435364,
-            "signal": "BULLISH",
+            "title": "Trump-backed crypto token takes another dive - TechCrunch",
+            "sentiment": "NEGATIVE",
+            "score": 0.9684398770332336,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "World Liberty Financial\u2019s Crypto Token Crashed Over The Weekend, Losing Over 50% Of Value - Forbes",
+            "title": "America\u2019s most popular airplane has a fatal flaw that caused unexplained crashes \u2014 and \u2018blue goo\u2019 finally gave it away - New York Post",
             "sentiment": "NEGATIVE",
-            "score": 0.92313152551651,
+            "score": 0.9266762733459473,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -128,8 +171,17 @@
         {
             "title": "Pizzeria ditches 'tip obligation' for $20 living wage and wins over burned-out diners - Fox News",
             "sentiment": "NEGATIVE",
-            "score": 0.713355541229248,
+            "score": 0.7133561968803406,
             "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Nasdaq to expand trading hours. What does that mean? - Yahoo Finance",
+            "sentiment": "POSITIVE",
+            "score": 0.9107205867767334,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -137,33 +189,43 @@
         {
             "title": "Kevin Hassett defends Huang reinstatement - Politico",
             "sentiment": "NEGATIVE",
-            "score": 0.928860604763031,
+            "score": 0.9288604259490967,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Google halts Belgian data center construction amid permit dispute - POLITICO.eu",
+            "title": "France slips into recession: What next for ailing economy as elections loom - Al Jazeera",
             "sentiment": "NEGATIVE",
-            "score": 0.9566082954406738,
+            "score": 0.9689342975616455,
             "signal": "BEARISH",
-            "tickers": [
-                "GOOGL"
-            ],
-            "primary_ticker": "GOOGL",
-            "ticker_impacts": [
-                {
-                    "ticker": "GOOGL",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
-            "title": "Weekly Forecast 30/11 to 04/12: Signals Traders Are Watching - DailyForex",
+            "title": "Three Delta pilots on separate flights declared themselves unfit to fly due to fatigue in the same afternoon - airlive",
             "sentiment": "NEGATIVE",
-            "score": 0.8761113286018372,
+            "score": 0.9569863080978394,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "South Korea Stock Rescue Fund May Double as Talks Said to Begin - Bloomberg",
+            "sentiment": "POSITIVE",
+            "score": 0.9152635335922241,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Bitcoin price hovers near $59k as investor losses fuel bottom debate By Investing.com - Investing.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.8440772891044617,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -172,43 +234,17 @@
         {
             "title": "AI is tackling one of healthcare\u2019s least glamorous problems: The staff rota - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.9229236245155334,
+            "score": 0.9229234457015991,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement - Financial Times",
-            "sentiment": "POSITIVE",
-            "score": 0.937929630279541,
-            "signal": "BULLISH",
-            "tickers": [
-                "GOOGL"
-            ],
-            "primary_ticker": "GOOGL",
-            "ticker_impacts": [
-                {
-                    "ticker": "GOOGL",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
         },
         {
             "title": "How many Americans are finding inventive ways to save on grocery costs - CBS News",
             "sentiment": "POSITIVE",
-            "score": 0.8564538955688477,
+            "score": 0.8564538359642029,
             "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "The Blue Goo Causing Flight School Planes to Lose Power in Midair - WSJ",
-            "sentiment": "NEGATIVE",
-            "score": 0.7180802226066589,
-            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -216,7 +252,7 @@
         {
             "title": "Nvidia faces a troubling new threat in four countries - TheStreet",
             "sentiment": "NEGATIVE",
-            "score": 0.954498291015625,
+            "score": 0.9544983506202698,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -231,9 +267,9 @@
             ]
         },
         {
-            "title": "Prediction: This Will Be Anthropic Stock's Price in 1 Year - Yahoo Finance",
+            "title": "Trump Fan Goes to Trump\u2019s Meme Coin Dinner, Ends Up Sorrowful in the Pouring Rain - Futurism",
             "sentiment": "NEGATIVE",
-            "score": 0.9523433446884155,
+            "score": 0.9470009207725525,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -242,7 +278,7 @@
         {
             "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019 - TechCrunch",
             "sentiment": "NEGATIVE",
-            "score": 0.9239997863769531,
+            "score": 0.9239997267723083,
             "signal": "BEARISH",
             "tickers": [
                 "AAPL"
@@ -266,18 +302,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Outrage as California energy giant says it has to hike bills by a whopping 60%: \u2018Huge blow\u2019 - New York Post",
-            "sentiment": "NEGATIVE",
-            "score": 0.9300605654716492,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Black Friday shoppers send retailers a troubling 82% warning - TheStreet",
             "sentiment": "NEGATIVE",
-            "score": 0.9461612701416016,
+            "score": 0.9070999026298523,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -286,8 +313,17 @@
         {
             "title": "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security - TechCrunch",
             "sentiment": "POSITIVE",
-            "score": 0.9142205715179443,
+            "score": 0.9142202734947205,
             "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "The Newsletter Bonanza Is Slowing Down - WSJ",
+            "sentiment": "NEGATIVE",
+            "score": 0.9744417071342468,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
