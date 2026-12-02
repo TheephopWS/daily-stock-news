@@ -1,34 +1,40 @@
 {
-    "last_updated": "2026-12-01 21:32:25 UTC",
+    "last_updated": "2026-12-02 00:58:15 UTC",
     "total_articles": 22,
-    "bullish_articles": 7,
-    "bearish_articles": 15,
+    "bullish_articles": 10,
+    "bearish_articles": 12,
     "articles": [
         {
-            "title": "Trump-backed World Liberty Financial's crypto token continues to slide Monday after weekend rout - CBS News",
+            "title": "Top Intel Democrat accuses GOP chair of cutting panel out of Huang interview - Politico",
             "sentiment": "NEGATIVE",
-            "score": 0.9728507399559021,
+            "score": 0.919763445854187,
             "signal": "BEARISH",
+            "tickers": [
+                "INTC",
+                "NVDA"
+            ],
+            "primary_ticker": "INTC",
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Summit Skyrockets 92% And Delivers A Blow To Merck; Here's What Happened - Investor's Business Daily",
+            "sentiment": "POSITIVE",
+            "score": 0.8590775728225708,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Amazon\u2019s Cyber Monday Deals Dropped Early\u2014Shop the 63 Best Travel Finds Up to 80% Off, From $6 - Travel + Leisure",
-            "sentiment": "NEGATIVE",
-            "score": 0.963237464427948,
-            "signal": "BEARISH",
-            "tickers": [
-                "AMZN"
-            ],
-            "primary_ticker": "AMZN",
-            "ticker_impacts": [
-                {
-                    "ticker": "AMZN",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
         },
         {
             "title": "North Carolina\u2019s lithium-ion battery ban starts Dec. 1. Keep these out of the trash - WRAL",
@@ -57,6 +63,15 @@
             ]
         },
         {
+            "title": "Stocks Could Be Finished Falling. Lessons From 2018. - Barron's",
+            "sentiment": "NEGATIVE",
+            "score": 0.8828412890434265,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Bitcoin Sheds $350 Billion in Worst Month Since 2022 Crypto Rout - Bloomberg",
             "sentiment": "NEGATIVE",
             "score": 0.9740142226219177,
@@ -66,9 +81,53 @@
             "ticker_impacts": []
         },
         {
+            "title": "Black Friday shopping hit record high despite economic concerns - ABC News - Breaking News, Latest News and Videos",
+            "sentiment": "POSITIVE",
+            "score": 0.8042458891868591,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress - CNBC",
+            "sentiment": "POSITIVE",
+            "score": 0.9475517868995667,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
             "title": "Cook County courts shift to paper-only operations Monday due to cybersecurity incident - WGN-TV",
             "sentiment": "NEGATIVE",
-            "score": 0.8469846248626709,
+            "score": 0.9334976673126221,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Morgan Stanley\u2019s Wilson Says Buy Stocks Before Fed Risks Clear - Bloomberg.com",
+            "sentiment": "POSITIVE",
+            "score": 0.7928200960159302,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Trump family\u2019s WLFI token sinks to record low amid scrutiny of financing - Financial Times",
+            "sentiment": "NEGATIVE",
+            "score": 0.9725808501243591,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -92,9 +151,9 @@
             ]
         },
         {
-            "title": "Morgan Stanley sees \u2018go time\u2019 for U.S. stocks, adds these stocks to buy list - Yahoo Finance",
+            "title": "Eni to build world\u2019s largest floating LNG project in race to diversify supplies - Financial Times",
             "sentiment": "POSITIVE",
-            "score": 0.7664052248001099,
+            "score": 0.7506014704704285,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -136,15 +195,6 @@
             "ticker_impacts": []
         },
         {
-            "title": "10-year Treasury yield steady on final November trading day as markets await jobs data - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.8771101832389832,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Europe can beat US and China in industrial AI race, says EU envoy - Financial Times",
             "sentiment": "POSITIVE",
             "score": 0.8914220929145813,
@@ -163,9 +213,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Three people shot and killed Sunday in Cortez, Colorado; suspect found dead - KOAT",
+            "title": "McKinley Park, Chicago traffic news today: Loose concrete falls from I55 overpass, forcing Robinson Street closure - ABC7 Chicago",
             "sentiment": "NEGATIVE",
-            "score": 0.7386895418167114,
+            "score": 0.9661279916763306,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -181,48 +231,13 @@
             "ticker_impacts": []
         },
         {
-            "title": "Black Friday 2026 sales up despite slower foot traffic - USA Today",
-            "sentiment": "POSITIVE",
-            "score": 0.9521138668060303,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Top White House economist casts doubt on administration\u2019s own numbers - MS NOW",
+            "title": "The U.S. shut a chip loophole. Could China\u2019s AI momentum stall? - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.8432965278625488,
+            "score": 0.7784451246261597,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Austin airport ground stop causes flight delays during busy Thanksgiving travel day - KXAN Austin",
-            "sentiment": "NEGATIVE",
-            "score": 0.9595407247543335,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Google paused data centers in Belgium and Virginia in the same week, exposing a transatlantic AI policy split - Fortune",
-            "sentiment": "NEGATIVE",
-            "score": 0.9424941539764404,
-            "signal": "BEARISH",
-            "tickers": [
-                "GOOGL"
-            ],
-            "primary_ticker": "GOOGL",
-            "ticker_impacts": [
-                {
-                    "ticker": "GOOGL",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
         },
         {
             "title": "New York faces impending energy supply gap and rising demand - Times Union",
@@ -232,23 +247,6 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Amazon has a SpaceX problem that just became much bigger - TheStreet",
-            "sentiment": "NEGATIVE",
-            "score": 0.9137905240058899,
-            "signal": "BEARISH",
-            "tickers": [
-                "AMZN"
-            ],
-            "primary_ticker": "AMZN",
-            "ticker_impacts": [
-                {
-                    "ticker": "AMZN",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
         }
     ]
 }
