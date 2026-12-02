@@ -1,17 +1,109 @@
 {
-    "last_updated": "2026-12-02 18:39:44 UTC",
-    "total_articles": 21,
+    "last_updated": "2026-12-02 21:32:21 UTC",
+    "total_articles": 22,
     "bullish_articles": 10,
-    "bearish_articles": 11,
+    "bearish_articles": 12,
     "articles": [
         {
-            "title": "Bloom Energy Rockets On Huge SpaceX AI Data Center Order - Investor's Business Daily",
+            "title": "Cerebras Stock Jumps 25%. A Shock Nvidia Deal Turns Threat into Ally. - Barron's",
             "sentiment": "POSITIVE",
-            "score": 0.772786557674408,
+            "score": 0.9397673606872559,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Germany: Ford to end vehicle production in Cologne - DW.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.9691197872161865,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Amazon Says Its Open-Weight Ergo AI Model Is the \u2018Most Capable\u2019 to Date - WIRED",
+            "sentiment": "POSITIVE",
+            "score": 0.7933750748634338,
+            "signal": "BULLISH",
+            "tickers": [
+                "AMZN"
+            ],
+            "primary_ticker": "AMZN",
+            "ticker_impacts": [
+                {
+                    "ticker": "AMZN",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "US job openings rose to 7.7 million in October, most since 2024, but hiring remains subdued - AP News",
+            "sentiment": "POSITIVE",
+            "score": 0.874837338924408,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "Black Friday and Cyber Monday spending stays strong despite inflation - CNBC",
+            "sentiment": "POSITIVE",
+            "score": 0.9489916563034058,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Canada PM Says Data Compromised In AI-enabled Hack - Barron's",
+            "sentiment": "NEGATIVE",
+            "score": 0.8896191716194153,
+            "signal": "BEARISH",
+            "tickers": [
+                "INTC"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Nvidia to Tout Space Computers, US Production at DC Event - Bloomberg",
+            "sentiment": "POSITIVE",
+            "score": 0.746161699295044,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA",
+                "INTC"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "INTC",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
         },
         {
             "title": "Amazon Cyber Monday deals live: Apple, Yeti and Ninja sales still available for a few more hours - Yahoo",
@@ -37,39 +129,40 @@
             ]
         },
         {
-            "title": "Canada suspects cyber-attack on public services was AI-enabled - BBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.9404619336128235,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Wall Street is wrestling with the ghosts of two Decembers past: Chart of the Day - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.8216670751571655,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm - CNBC",
+            "title": "\u2018We may become irrelevant\u2019: SpaceX rival warns Europe it must reduce its reliance on Elon Musk\u2019s rockets - Yahoo Finance",
             "sentiment": "POSITIVE",
-            "score": 0.8014333844184875,
+            "score": 0.8245443105697632,
             "signal": "BULLISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Bexicaserin delivers positive Phase III headline results across a broad range of Developmental and Epileptic Encephalopathies (DEEs) in the DEEp OCEAN Trial - Cision News",
+            "sentiment": "POSITIVE",
+            "score": 0.9538317918777466,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Elon Musk wants to put one million data centers in a cosmic danger zone - Business Insider",
+            "sentiment": "NEGATIVE",
+            "score": 0.7471795678138733,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "AARP Strongly Objects to a Social Security Proposal in Congress - FinanceBuzz",
+            "sentiment": "NEGATIVE",
+            "score": 0.9504847526550293,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "\u2018No longer the juggernaut\u2019: Huang\u2019s scandal forces Nvidia to pivot on chip restrictions - Politico",
@@ -89,24 +182,6 @@
             ]
         },
         {
-            "title": "World markets are mixed after technology stocks led gains on Wall Street - AP News",
-            "sentiment": "POSITIVE",
-            "score": 0.821679413318634,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Anthropic says it has found theoretical weaknesses in encryption technology - BBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.7946845889091492,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "OpenAI investor doubts grow over valuation and cash needs - Financial Times",
             "sentiment": "NEGATIVE",
             "score": 0.9632255434989929,
@@ -116,18 +191,18 @@
             "ticker_impacts": []
         },
         {
-            "title": "Popular granola brand recalls bags nationwide over peanut risk after customer reports allergic reaction - Fox Business",
+            "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq. - MarketWatch",
             "sentiment": "NEGATIVE",
-            "score": 0.9452155232429504,
+            "score": 0.9336369037628174,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Police: 1 dead after jumping from bridge over Interstate 40 in Winston-Salem - Winston-Salem Journal",
+            "title": "Wall Street is bouncing back from its worst November since 2008, but AI bubble and Fed fears aren't going anywhere - Yahoo Finance",
             "sentiment": "NEGATIVE",
-            "score": 0.8387384414672852,
+            "score": 0.7876450419425964,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -157,9 +232,9 @@
             ]
         },
         {
-            "title": "Trump-backed World Liberty Financial's crypto token continues to slide Monday after weekend rout - CBS News",
+            "title": "North Carolina\u2019s lithium-ion battery ban starts Dec. 1. Keep these out of the trash - WRAL",
             "sentiment": "NEGATIVE",
-            "score": 0.9728507399559021,
+            "score": 0.8024936318397522,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -170,15 +245,6 @@
             "sentiment": "NEGATIVE",
             "score": 0.9740142226219177,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Black Friday shopping hit record high despite economic concerns - ABC News - Breaking News, Latest News and Videos",
-            "sentiment": "POSITIVE",
-            "score": 0.8042459487915039,
-            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -205,33 +271,6 @@
             "title": "USDA Sets Per-Acre Fuel Relief Rates: Here\u2019s What Farmers Will Receive - AgWeb",
             "sentiment": "POSITIVE",
             "score": 0.8511701822280884,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Eni to build world\u2019s largest floating LNG project in race to diversify supplies - Financial Times",
-            "sentiment": "POSITIVE",
-            "score": 0.7506018877029419,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Anthropic's stunning stock rebound is continuing - Yahoo Finance",
-            "sentiment": "POSITIVE",
-            "score": 0.72088623046875,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Europe can beat US and China in industrial AI race, says EU envoy - Financial Times",
-            "sentiment": "POSITIVE",
-            "score": 0.8914220929145813,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
