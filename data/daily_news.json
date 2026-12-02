@@ -1,14 +1,107 @@
 {
-    "last_updated": "2026-12-02 12:41:40 UTC",
-    "total_articles": 23,
+    "last_updated": "2026-12-02 15:33:00 UTC",
+    "total_articles": 21,
     "bullish_articles": 10,
-    "bearish_articles": 13,
+    "bearish_articles": 11,
     "articles": [
+        {
+            "title": "Bloom Energy Rockets On Huge SpaceX AI Data Center Order - Investor's Business Daily",
+            "sentiment": "POSITIVE",
+            "score": 0.772786557674408,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Amazon Cyber Monday deals live: Apple, Yeti and Ninja sales still available for a few more hours - Yahoo",
+            "sentiment": "NEGATIVE",
+            "score": 0.8843615651130676,
+            "signal": "BEARISH",
+            "tickers": [
+                "AMZN",
+                "AAPL"
+            ],
+            "primary_ticker": "AMZN",
+            "ticker_impacts": [
+                {
+                    "ticker": "AMZN",
+                    "impact": "negative",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "AAPL",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Canada suspects cyber-attack on public services was AI-enabled - BBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9404619336128235,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Wall Street is wrestling with the ghosts of two Decembers past: Chart of the Day - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.8216670751571655,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm - CNBC",
+            "sentiment": "POSITIVE",
+            "score": 0.8014333844184875,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "\u2018No longer the juggernaut\u2019: Huang\u2019s scandal forces Nvidia to pivot on chip restrictions - Politico",
+            "sentiment": "NEGATIVE",
+            "score": 0.752215564250946,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
         {
             "title": "World markets are mixed after technology stocks led gains on Wall Street - AP News",
             "sentiment": "POSITIVE",
             "score": 0.821679413318634,
             "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Anthropic says it has found theoretical weaknesses in encryption technology - BBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.7946845889091492,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -23,95 +116,18 @@
             "ticker_impacts": []
         },
         {
-            "title": "House Democrats fume as GOP cuts Intelligence Committee out of Jensen Huang briefing - Axios",
+            "title": "Popular granola brand recalls bags nationwide over peanut risk after customer reports allergic reaction - Fox Business",
             "sentiment": "NEGATIVE",
-            "score": 0.7930002212524414,
+            "score": 0.9452155232429504,
             "signal": "BEARISH",
-            "tickers": [
-                "INTC"
-            ],
-            "primary_ticker": "INTC",
-            "ticker_impacts": [
-                {
-                    "ticker": "INTC",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Asian Stocks Poised to Gain as Tech Rally Builds: Markets Wrap - Bloomberg.com",
-            "sentiment": "POSITIVE",
-            "score": 0.9338787794113159,
-            "signal": "BULLISH",
-            "tickers": [
-                "INTC"
-            ],
+            "tickers": [],
             "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "INTC",
-                    "impact": "positive",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "China\u2019s new export rules may block US access to robotics hardware - Ars Technica",
-            "sentiment": "NEGATIVE",
-            "score": 0.9148383140563965,
-            "signal": "BEARISH",
-            "tickers": [
-                "TSLA"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "TSLA",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
+            "ticker_impacts": []
         },
         {
             "title": "Police: 1 dead after jumping from bridge over Interstate 40 in Winston-Salem - Winston-Salem Journal",
             "sentiment": "NEGATIVE",
             "score": 0.8387384414672852,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "SpaceX and Tesla Gets Closer to a Merger | Markets P.M. for November 30 - WSJ",
-            "sentiment": "POSITIVE",
-            "score": 0.7636159062385559,
-            "signal": "BULLISH",
-            "tickers": [
-                "TSLA"
-            ],
-            "primary_ticker": "TSLA",
-            "ticker_impacts": [
-                {
-                    "ticker": "TSLA",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Wall Street is bouncing back from its worst November since 2008, but AI bubble and Fed fears aren't going anywhere - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.7876450419425964,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Suspicious item prompts closures, traffic delays at SEA Airport - KIRO 7 News Seattle",
-            "sentiment": "NEGATIVE",
-            "score": 0.9620590806007385,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -141,18 +157,9 @@
             ]
         },
         {
-            "title": "North Carolina\u2019s lithium-ion battery ban starts Dec. 1. Keep these out of the trash - WRAL",
+            "title": "Trump-backed World Liberty Financial's crypto token continues to slide Monday after weekend rout - CBS News",
             "sentiment": "NEGATIVE",
-            "score": 0.8024936318397522,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Stocks Could Be Finished Falling. Lessons From 2018. - Barron's",
-            "sentiment": "NEGATIVE",
-            "score": 0.8828412294387817,
+            "score": 0.9728507399559021,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -204,15 +211,6 @@
             "ticker_impacts": []
         },
         {
-            "title": "Trump family\u2019s WLFI token sinks to record low amid scrutiny of financing - Financial Times",
-            "sentiment": "NEGATIVE",
-            "score": 0.9725808501243591,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Eni to build world\u2019s largest floating LNG project in race to diversify supplies - Financial Times",
             "sentiment": "POSITIVE",
             "score": 0.7506018877029419,
@@ -235,24 +233,6 @@
             "sentiment": "POSITIVE",
             "score": 0.8914220929145813,
             "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "3 killed, 1 injured in shooting in southwest Colorado; suspect dead - Colorado Springs Gazette",
-            "sentiment": "NEGATIVE",
-            "score": 0.9360038638114929,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Flights delayed across US on one of busiest travel days of the year - BBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.9688985347747803,
-            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
