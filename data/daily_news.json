@@ -1,9 +1,18 @@
 {
-    "last_updated": "2026-12-02 09:34:34 UTC",
-    "total_articles": 19,
-    "bullish_articles": 9,
-    "bearish_articles": 10,
+    "last_updated": "2026-12-02 12:41:40 UTC",
+    "total_articles": 23,
+    "bullish_articles": 10,
+    "bearish_articles": 13,
     "articles": [
+        {
+            "title": "World markets are mixed after technology stocks led gains on Wall Street - AP News",
+            "sentiment": "POSITIVE",
+            "score": 0.821679413318634,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
         {
             "title": "OpenAI investor doubts grow over valuation and cash needs - Financial Times",
             "sentiment": "NEGATIVE",
@@ -14,13 +23,21 @@
             "ticker_impacts": []
         },
         {
-            "title": "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag - Investing.com",
-            "sentiment": "POSITIVE",
-            "score": 0.9037232995033264,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "title": "House Democrats fume as GOP cuts Intelligence Committee out of Jensen Huang briefing - Axios",
+            "sentiment": "NEGATIVE",
+            "score": 0.7930002212524414,
+            "signal": "BEARISH",
+            "tickers": [
+                "INTC"
+            ],
+            "primary_ticker": "INTC",
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Asian Stocks Poised to Gain as Tech Rally Builds: Markets Wrap - Bloomberg.com",
@@ -40,13 +57,21 @@
             ]
         },
         {
-            "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq. - MarketWatch",
+            "title": "China\u2019s new export rules may block US access to robotics hardware - Ars Technica",
             "sentiment": "NEGATIVE",
-            "score": 0.9336369037628174,
+            "score": 0.9148383140563965,
             "signal": "BEARISH",
-            "tickers": [],
+            "tickers": [
+                "TSLA"
+            ],
             "primary_ticker": null,
-            "ticker_impacts": []
+            "ticker_impacts": [
+                {
+                    "ticker": "TSLA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
         },
         {
             "title": "Police: 1 dead after jumping from bridge over Interstate 40 in Winston-Salem - Winston-Salem Journal",
@@ -58,6 +83,23 @@
             "ticker_impacts": []
         },
         {
+            "title": "SpaceX and Tesla Gets Closer to a Merger | Markets P.M. for November 30 - WSJ",
+            "sentiment": "POSITIVE",
+            "score": 0.7636159062385559,
+            "signal": "BULLISH",
+            "tickers": [
+                "TSLA"
+            ],
+            "primary_ticker": "TSLA",
+            "ticker_impacts": [
+                {
+                    "ticker": "TSLA",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
             "title": "Wall Street is bouncing back from its worst November since 2008, but AI bubble and Fed fears aren't going anywhere - Yahoo Finance",
             "sentiment": "NEGATIVE",
             "score": 0.7876450419425964,
@@ -67,9 +109,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "SEA airport reopens ticketing, skybridges, checkpoints after suspicious item prompted closures - MyNorthwest.com",
+            "title": "Suspicious item prompts closures, traffic delays at SEA Airport - KIRO 7 News Seattle",
             "sentiment": "NEGATIVE",
-            "score": 0.9482321739196777,
+            "score": 0.9620590806007385,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -108,9 +150,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Trump-backed World Liberty Financial's crypto token continues to slide Monday after weekend rout - CBS News",
+            "title": "Stocks Could Be Finished Falling. Lessons From 2018. - Barron's",
             "sentiment": "NEGATIVE",
-            "score": 0.9728507399559021,
+            "score": 0.8828412294387817,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -162,6 +204,15 @@
             "ticker_impacts": []
         },
         {
+            "title": "Trump family\u2019s WLFI token sinks to record low amid scrutiny of financing - Financial Times",
+            "sentiment": "NEGATIVE",
+            "score": 0.9725808501243591,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Eni to build world\u2019s largest floating LNG project in race to diversify supplies - Financial Times",
             "sentiment": "POSITIVE",
             "score": 0.7506018877029419,
@@ -192,6 +243,15 @@
             "title": "3 killed, 1 injured in shooting in southwest Colorado; suspect dead - Colorado Springs Gazette",
             "sentiment": "NEGATIVE",
             "score": 0.9360038638114929,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Flights delayed across US on one of busiest travel days of the year - BBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9688985347747803,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
