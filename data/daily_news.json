@@ -1,9 +1,49 @@
 {
-    "last_updated": "2026-12-03 06:49:17 UTC",
-    "total_articles": 20,
-    "bullish_articles": 10,
+    "last_updated": "2026-12-03 09:35:06 UTC",
+    "total_articles": 23,
+    "bullish_articles": 13,
     "bearish_articles": 10,
     "articles": [
+        {
+            "title": "Google faces lawsuit from parents over AI in schools - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9114955067634583,
+            "signal": "BEARISH",
+            "tickers": [
+                "GOOGL",
+                "INTC"
+            ],
+            "primary_ticker": "GOOGL",
+            "ticker_impacts": [
+                {
+                    "ticker": "GOOGL",
+                    "impact": "negative",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Jensen Huang has argued chip sales to China will help the US. Not everyone agrees - AP News",
+            "sentiment": "POSITIVE",
+            "score": 0.7550007104873657,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
+        },
         {
             "title": "Asian stocks pick up as AI demand resumes - Financial Times",
             "sentiment": "POSITIVE",
@@ -14,26 +54,18 @@
             "ticker_impacts": []
         },
         {
-            "title": "\"Willful blindness\": GOP chair rips Nvidia CEO Jensen Huang after 12-hour House grilling - Axios",
-            "sentiment": "NEGATIVE",
-            "score": 0.9162629246711731,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
             "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks - Al Jazeera",
             "sentiment": "NEGATIVE",
             "score": 0.929008960723877,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9692077040672302,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -58,13 +90,44 @@
             "ticker_impacts": []
         },
         {
-            "title": "Germany: Ford to end vehicle production in Cologne - DW.com",
+            "title": "Asian Stocks to Climb on AI Rally, Treasuries Fall: Markets Wrap - Bloomberg.com",
             "sentiment": "NEGATIVE",
-            "score": 0.9691197872161865,
+            "score": 0.9707427024841309,
             "signal": "BEARISH",
-            "tickers": [],
+            "tickers": [
+                "NVDA",
+                "INTC"
+            ],
             "primary_ticker": null,
-            "ticker_impacts": []
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                },
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Stock Market Today: Dow logs six-session win streak, S&P 500 and Nasdaq end higher as upbeat economic data boosts yields; Jensen Huang faces D.C. grilling - MarketWatch",
+            "sentiment": "POSITIVE",
+            "score": 0.9255692362785339,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
         },
         {
             "title": "Macron says AI liability should fall on companies, not tech execs - Politico",
@@ -94,23 +157,6 @@
             "ticker_impacts": []
         },
         {
-            "title": "Cyber Monday online shopping hits record $15.6B as AI tools reshape how consumers find deals - Fox Business",
-            "sentiment": "POSITIVE",
-            "score": 0.9397912621498108,
-            "signal": "BULLISH",
-            "tickers": [
-                "ADBE"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "ADBE",
-                    "impact": "positive",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
             "title": "Weil Gotshal Collapse to Leave 900 NYC Employees Out of Work (1) - Bloomberg Law News",
             "sentiment": "NEGATIVE",
             "score": 0.9587075710296631,
@@ -124,6 +170,15 @@
             "sentiment": "POSITIVE",
             "score": 0.9187026619911194,
             "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "4 ways to scam-proof your elderly parents\u2019 finances - The Washington Post",
+            "sentiment": "NEGATIVE",
+            "score": 0.9104853272438049,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -162,6 +217,23 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "FedEx to Buy 16 Boeing Cargo Jets to Replace Aging MD-11 Fleet - Bloomberg.com",
+            "sentiment": "POSITIVE",
+            "score": 0.7424433827400208,
+            "signal": "BULLISH",
+            "tickers": [
+                "BA"
+            ],
+            "primary_ticker": "BA",
+            "ticker_impacts": [
+                {
+                    "ticker": "BA",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Nvidia to Tout Space Computers, US Production at DC Event - Bloomberg",
@@ -213,22 +285,21 @@
             "ticker_impacts": []
         },
         {
-            "title": "Louisiana\u2019s multi-million-dollar THC industry braces for potential nationwide ban - FOX 8 Local First",
-            "sentiment": "NEGATIVE",
-            "score": 0.7737826704978943,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq. - MarketWatch",
-            "sentiment": "NEGATIVE",
-            "score": 0.9336367845535278,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "title": "Anthropic stock soars Monday as CEO pushes for federal regulations on artificial intelligence industry - Fox Business",
+            "sentiment": "POSITIVE",
+            "score": 0.8843680024147034,
+            "signal": "BULLISH",
+            "tickers": [
+                "INTC"
+            ],
+            "primary_ticker": "INTC",
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
         }
     ]
 }
