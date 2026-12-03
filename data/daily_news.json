@@ -1,31 +1,117 @@
 {
-    "last_updated": "2026-12-03 18:36:38 UTC",
-    "total_articles": 20,
-    "bullish_articles": 8,
-    "bearish_articles": 12,
+    "last_updated": "2026-12-03 21:31:51 UTC",
+    "total_articles": 23,
+    "bullish_articles": 9,
+    "bearish_articles": 14,
     "articles": [
         {
-            "title": "Justice Dept. served Nvidia subpoenas related to Megaspeed, formerly run by Alice Huang - NBC News",
+            "title": "Trump wants credit for gas falling below $3.50. Does he deserve it? - USA Today",
             "sentiment": "NEGATIVE",
-            "score": 0.8522985577583313,
+            "score": 0.9046799540519714,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Court forces Kalshi to stop offering underage sports gambling in New York - Ars Technica",
+            "sentiment": "NEGATIVE",
+            "score": 0.9398507475852966,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Flock to lay off 28% of its staff - TechCrunch",
+            "sentiment": "NEGATIVE",
+            "score": 0.9708913564682007,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Twitch CEO Dan Clancy Resigns - Aftermath",
+            "sentiment": "NEGATIVE",
+            "score": 0.7788863182067871,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "CoreWeave Speeds $4.3 Billion Loan Sale as Orders Top $8 Billion - Bloomberg.com",
+            "sentiment": "POSITIVE",
+            "score": 0.939872145652771,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "PepsiCo Loses Another Customer as Regal Theaters Go With Coke - Bloomberg.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.9283789992332458,
             "signal": "BEARISH",
             "tickers": [
-                "NVDA"
+                "PEP",
+                "KO"
             ],
-            "primary_ticker": "NVDA",
+            "primary_ticker": "PEP",
             "ticker_impacts": [
                 {
-                    "ticker": "NVDA",
+                    "ticker": "PEP",
                     "impact": "negative",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "KO",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Hemp ban will \u2018shut down every single\u2019 CBD business in Alabama, store owner says - AL.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.8460701704025269,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Google\u2019s former top scientist raises $1.2bn for AI start-up - Financial Times",
+            "sentiment": "POSITIVE",
+            "score": 0.8370437622070312,
+            "signal": "BULLISH",
+            "tickers": [
+                "GOOGL"
+            ],
+            "primary_ticker": "GOOGL",
+            "ticker_impacts": [
+                {
+                    "ticker": "GOOGL",
+                    "impact": "positive",
                     "relevance": "high"
                 }
             ]
         },
         {
-            "title": "AHN to sign affiliation agreement with St. Clair, Southwestern Pa.\u2019s last independent hospital - TribLIVE.com",
+            "title": "Macy's raises 2026 outlook after sixth straight quarter of comparable sales growth, boosted by luxury - Yahoo Finance",
             "sentiment": "POSITIVE",
-            "score": 0.7605338096618652,
+            "score": 0.946784496307373,
             "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "California says a Berkshire Hathaway company, rigged gas prices in 2023. Now it's suin - CalMatters",
+            "sentiment": "NEGATIVE",
+            "score": 0.8630632758140564,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -57,32 +143,6 @@
             "ticker_impacts": []
         },
         {
-            "title": "2027 home sales could sink to lowest level since 1995 - USA Today",
-            "sentiment": "NEGATIVE",
-            "score": 0.9735037684440613,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Jensen Huang has argued chip sales to China will help the US. Not everyone agrees - AP News",
-            "sentiment": "POSITIVE",
-            "score": 0.7550008893013,
-            "signal": "BULLISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "positive",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
             "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks - Al Jazeera",
             "sentiment": "NEGATIVE",
             "score": 0.9290088415145874,
@@ -92,22 +152,21 @@
             "ticker_impacts": []
         },
         {
-            "title": "Truck stop company Pilot drove up California gas prices, state says - ABC News - Breaking News, Latest News and Videos",
-            "sentiment": "NEGATIVE",
-            "score": 0.9330945611000061,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.9692077040672302,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "title": "Nvidia Partners With SpaceX To Launch Datacenters Into Space - The Next Platform",
+            "sentiment": "POSITIVE",
+            "score": 0.8327245116233826,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Amazon cuts hundreds more corporate jobs in HR and retail - GeekWire",
@@ -127,26 +186,9 @@
             ]
         },
         {
-            "title": "Stock Market Today: Dow logs six-session win streak, S&P 500 and Nasdaq end higher as upbeat economic data boosts yields; Jensen Huang faces D.C. grilling - MarketWatch",
-            "sentiment": "POSITIVE",
-            "score": 0.9255693554878235,
-            "signal": "BULLISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "positive",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool - CoinDesk",
+            "title": "Marvell Technology Edges Above Q3 Estimates, Tops Views With Outlook - Investor's Business Daily",
             "sentiment": "NEGATIVE",
-            "score": 0.9456042051315308,
+            "score": 0.7945197820663452,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -160,6 +202,23 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "Nvidia CFO Colette Kress says growth plans 'completely still intact' after Jensen Huang turmoil - Fox Business",
+            "sentiment": "POSITIVE",
+            "score": 0.8500547409057617,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Cyber Monday online shopping hits record $15.6B as AI tools reshape how consumers find deals - Fox Business",
@@ -179,9 +238,9 @@
             ]
         },
         {
-            "title": "Weil Gotshal Collapse to Leave 900 NYC Employees Out of Work (1) - Bloomberg Law News",
+            "title": "Dartmouth Health cuts positions in transition to Conifer Health Solutions - Valley News",
             "sentiment": "NEGATIVE",
-            "score": 0.9587075710296631,
+            "score": 0.9492236375808716,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -201,38 +260,6 @@
             "sentiment": "POSITIVE",
             "score": 0.9489916563034058,
             "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Nvidia to Tout Space Computers, US Production at DC Event - Bloomberg",
-            "sentiment": "POSITIVE",
-            "score": 0.7461614608764648,
-            "signal": "BULLISH",
-            "tickers": [
-                "NVDA",
-                "INTC"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "positive",
-                    "relevance": "high"
-                },
-                {
-                    "ticker": "INTC",
-                    "impact": "positive",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "AARP Strongly Objects to a Social Security Proposal in Congress - FinanceBuzz",
-            "sentiment": "NEGATIVE",
-            "score": 0.9504847526550293,
-            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
