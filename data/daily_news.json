@@ -1,17 +1,52 @@
 {
-    "last_updated": "2026-12-03 12:42:52 UTC",
-    "total_articles": 23,
-    "bullish_articles": 13,
-    "bearish_articles": 10,
+    "last_updated": "2026-12-03 15:34:11 UTC",
+    "total_articles": 27,
+    "bullish_articles": 12,
+    "bearish_articles": 15,
     "articles": [
+        {
+            "title": "Ford recalls over 700,000 vehicles over lethal carbon monoxide risk - ClickOnDetroit | WDIV Local 4",
+            "sentiment": "NEGATIVE",
+            "score": 0.8832342028617859,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Germany: Ford to end vehicle production in Cologne - DW.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.9691197872161865,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Trump's roadmap to paying for medical AI - Axios",
+            "sentiment": "POSITIVE",
+            "score": 0.8586301803588867,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony - WSJ",
+            "sentiment": "NEGATIVE",
+            "score": 0.9223398566246033,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
         {
             "title": "Google faces lawsuit from parents over AI in schools - AP News",
             "sentiment": "NEGATIVE",
-            "score": 0.9114953875541687,
+            "score": 0.8397647142410278,
             "signal": "BEARISH",
             "tickers": [
-                "GOOGL",
-                "INTC"
+                "GOOGL"
             ],
             "primary_ticker": "GOOGL",
             "ticker_impacts": [
@@ -19,7 +54,19 @@
                     "ticker": "GOOGL",
                     "impact": "negative",
                     "relevance": "high"
-                },
+                }
+            ]
+        },
+        {
+            "title": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9550807476043701,
+            "signal": "BEARISH",
+            "tickers": [
+                "INTC"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
                 {
                     "ticker": "INTC",
                     "impact": "negative",
@@ -30,7 +77,7 @@
         {
             "title": "Jensen Huang has argued chip sales to China will help the US. Not everyone agrees - AP News",
             "sentiment": "POSITIVE",
-            "score": 0.7550008893013,
+            "score": 0.7550015449523926,
             "signal": "BULLISH",
             "tickers": [
                 "NVDA"
@@ -45,18 +92,9 @@
             ]
         },
         {
-            "title": "Asian stocks pick up as AI demand resumes - Financial Times",
-            "sentiment": "POSITIVE",
-            "score": 0.9280406832695007,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks - Al Jazeera",
             "sentiment": "NEGATIVE",
-            "score": 0.9290088415145874,
+            "score": 0.929008960723877,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -72,50 +110,18 @@
             "ticker_impacts": []
         },
         {
-            "title": "Uncrustables shortage risk grows as surging sandwich demand outpaces Smucker plants - Fox Business",
-            "sentiment": "POSITIVE",
-            "score": 0.9442195296287537,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Marvell Stock Falls After Earnings as Details of $115 Billion Lumentum Bet Emerge - Barron's",
             "sentiment": "NEGATIVE",
-            "score": 0.7335688471794128,
+            "score": 0.7335692048072815,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Asian Stocks to Climb on AI Rally, Treasuries Fall: Markets Wrap - Bloomberg.com",
-            "sentiment": "NEGATIVE",
-            "score": 0.9707427024841309,
-            "signal": "BEARISH",
-            "tickers": [
-                "INTC",
-                "NVDA"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "INTC",
-                    "impact": "negative",
-                    "relevance": "medium"
-                },
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
         },
         {
             "title": "Stock Market Today: Dow logs six-session win streak, S&P 500 and Nasdaq end higher as upbeat economic data boosts yields; Jensen Huang faces D.C. grilling - MarketWatch",
             "sentiment": "POSITIVE",
-            "score": 0.9255693554878235,
+            "score": 0.9255694150924683,
             "signal": "BULLISH",
             "tickers": [
                 "NVDA"
@@ -130,9 +136,26 @@
             ]
         },
         {
+            "title": "Stocks Climb Buoyed By AI Trade as Nvidia Gains on Report of Trump Admin Considering a Stake in the Company - Yahoo Finance Singapore",
+            "sentiment": "POSITIVE",
+            "score": 0.8277335166931152,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
             "title": "Macron says AI liability should fall on companies, not tech execs - Politico",
             "sentiment": "POSITIVE",
-            "score": 0.7605027556419373,
+            "score": 0.7605025172233582,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -150,43 +173,16 @@
         {
             "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light - CNBC",
             "sentiment": "POSITIVE",
-            "score": 0.9035996198654175,
+            "score": 0.903599739074707,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Weil Gotshal Collapse to Leave 900 NYC Employees Out of Work (1) - Bloomberg Law News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9587075710296631,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "OpenAI Expects Cash Burn to Surge to $45 Billion This Year, Above Forecasts - The Information",
+            "title": "Nvidia CFO Colette Kress says growth plans 'completely still intact' after Jensen Huang turmoil - Fox Business",
             "sentiment": "POSITIVE",
-            "score": 0.9187029004096985,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "4 ways to scam-proof your elderly parents\u2019 finances - The Washington Post",
-            "sentiment": "NEGATIVE",
-            "score": 0.9104853272438049,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Nvidia CFO Says Company Momentum Intact After Jensen Drama - Bloomberg",
-            "sentiment": "POSITIVE",
-            "score": 0.8788907527923584,
+            "score": 0.8500548601150513,
             "signal": "BULLISH",
             "tickers": [
                 "NVDA"
@@ -201,10 +197,54 @@
             ]
         },
         {
-            "title": "US job openings rose to 7.7 million in October, most since 2024, but hiring remains subdued - AP News",
+            "title": "Cyber Monday online shopping hits record $15.6B as AI tools reshape how consumers find deals - Fox Business",
             "sentiment": "POSITIVE",
-            "score": 0.8748376965522766,
+            "score": 0.9397913813591003,
             "signal": "BULLISH",
+            "tickers": [
+                "ADBE"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "ADBE",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Weil Gotshal Collapse to Leave 900 NYC Employees Out of Work (1) - Bloomberg Law News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9587075710296631,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "OpenAI Expects Cash Burn to Surge to $45 Billion This Year, Above Forecasts - The Information",
+            "sentiment": "POSITIVE",
+            "score": 0.9187030792236328,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "4 ways to scam-proof your elderly parents\u2019 finances - The Washington Post",
+            "sentiment": "NEGATIVE",
+            "score": 0.9104853868484497,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Halifax mum who exposed herself on Tui flight jailed for 10 months - BBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.8070604205131531,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -221,7 +261,7 @@
         {
             "title": "FedEx to Buy 16 Boeing Cargo Jets to Replace Aging MD-11 Fleet - Bloomberg.com",
             "sentiment": "POSITIVE",
-            "score": 0.7424439191818237,
+            "score": 0.7424445152282715,
             "signal": "BULLISH",
             "tickers": [
                 "BA"
@@ -238,7 +278,7 @@
         {
             "title": "Nvidia to Tout Space Computers, US Production at DC Event - Bloomberg",
             "sentiment": "POSITIVE",
-            "score": 0.7461614608764648,
+            "score": 0.746161699295044,
             "signal": "BULLISH",
             "tickers": [
                 "NVDA",
@@ -259,21 +299,13 @@
             ]
         },
         {
-            "title": "\u2018No longer the juggernaut\u2019: Huang\u2019s scandal forces Nvidia to pivot on chip restrictions - Politico",
+            "title": "AARP Strongly Objects to a Social Security Proposal in Congress - FinanceBuzz",
             "sentiment": "NEGATIVE",
-            "score": 0.7522153854370117,
+            "score": 0.9504847526550293,
             "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "AI-fueled hacks are getting so rampant that cybersecurity firms are leaving victims to fend for themselves - Digital Trends",
@@ -285,19 +317,19 @@
             "ticker_impacts": []
         },
         {
-            "title": "Anthropic stock soars Monday as CEO pushes for federal regulations on artificial intelligence industry - Fox Business",
-            "sentiment": "POSITIVE",
-            "score": 0.8843680620193481,
-            "signal": "BULLISH",
+            "title": "Anthropic delays the training of its latest AI model over safety concerns - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9086465835571289,
+            "signal": "BEARISH",
             "tickers": [
                 "INTC"
             ],
-            "primary_ticker": "INTC",
+            "primary_ticker": null,
             "ticker_impacts": [
                 {
                     "ticker": "INTC",
-                    "impact": "positive",
-                    "relevance": "high"
+                    "impact": "negative",
+                    "relevance": "medium"
                 }
             ]
         }
