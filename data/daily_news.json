@@ -1,40 +1,123 @@
 {
-    "last_updated": "2026-12-03 21:31:51 UTC",
-    "total_articles": 23,
-    "bullish_articles": 9,
-    "bearish_articles": 14,
+    "last_updated": "2026-12-04 01:15:16 UTC",
+    "total_articles": 27,
+    "bullish_articles": 11,
+    "bearish_articles": 16,
     "articles": [
+        {
+            "title": "Amazon to spend $2 billion on Leo satellite program, build 'Mission Control' in Bellevue - KOMO",
+            "sentiment": "POSITIVE",
+            "score": 0.766422688961029,
+            "signal": "BULLISH",
+            "tickers": [
+                "AMZN"
+            ],
+            "primary_ticker": "AMZN",
+            "ticker_impacts": [
+                {
+                    "ticker": "AMZN",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Stock Market News, Dec. 2, 2026: Dow ends up 320 points and logs longest win streak in over a year; tech stocks still come under pressure as Nvidia drops; 10-year Treasury yield back above 5% - MarketWatch",
+            "sentiment": "NEGATIVE",
+            "score": 0.7897091507911682,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Gas could surge an extra $0.75 per gallon in 5 states as Iran War tax breaks expire - New York Post",
+            "sentiment": "POSITIVE",
+            "score": 0.920600175857544,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing - Investor's Business Daily",
+            "sentiment": "NEGATIVE",
+            "score": 0.9605497717857361,
+            "signal": "BEARISH",
+            "tickers": [
+                "CRM",
+                "NVDA"
+            ],
+            "primary_ticker": "CRM",
+            "ticker_impacts": [
+                {
+                    "ticker": "CRM",
+                    "impact": "negative",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
         {
             "title": "Trump wants credit for gas falling below $3.50. Does he deserve it? - USA Today",
             "sentiment": "NEGATIVE",
-            "score": 0.9046799540519714,
+            "score": 0.9046795964241028,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.973682165145874,
+            "signal": "BEARISH",
+            "tickers": [
+                "CRM"
+            ],
+            "primary_ticker": "CRM",
+            "ticker_impacts": [
+                {
+                    "ticker": "CRM",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Court forces Kalshi to stop offering underage sports gambling in New York - Ars Technica",
             "sentiment": "NEGATIVE",
-            "score": 0.9398507475852966,
+            "score": 0.9398506879806519,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Flock to lay off 28% of its staff - TechCrunch",
+            "title": "Flock announces layoffs, nearly 400 positions gone, citing \u2018most challenging year\u2019 it\u2019s had - WSB-TV",
             "sentiment": "NEGATIVE",
-            "score": 0.9708913564682007,
+            "score": 0.9717351794242859,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Twitch CEO Dan Clancy Resigns - Aftermath",
+            "title": "Collapse of liquor distribution giant to upend New York\u2019s alcohol market - Crain's New York",
             "sentiment": "NEGATIVE",
-            "score": 0.7788863182067871,
+            "score": 0.958306074142456,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -43,7 +126,7 @@
         {
             "title": "CoreWeave Speeds $4.3 Billion Loan Sale as Orders Top $8 Billion - Bloomberg.com",
             "sentiment": "POSITIVE",
-            "score": 0.939872145652771,
+            "score": 0.9398720264434814,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -75,7 +158,7 @@
         {
             "title": "Hemp ban will \u2018shut down every single\u2019 CBD business in Alabama, store owner says - AL.com",
             "sentiment": "NEGATIVE",
-            "score": 0.8460701704025269,
+            "score": 0.8460703492164612,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -84,7 +167,7 @@
         {
             "title": "Google\u2019s former top scientist raises $1.2bn for AI start-up - Financial Times",
             "sentiment": "POSITIVE",
-            "score": 0.8370437622070312,
+            "score": 0.8370435237884521,
             "signal": "BULLISH",
             "tickers": [
                 "GOOGL"
@@ -110,7 +193,7 @@
         {
             "title": "California says a Berkshire Hathaway company, rigged gas prices in 2023. Now it's suin - CalMatters",
             "sentiment": "NEGATIVE",
-            "score": 0.8630632758140564,
+            "score": 0.8630631566047668,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -119,7 +202,7 @@
         {
             "title": "Drunken mom on Disney-bound flight locked up for pulling down pants in front of families, forcing landing - Fox News",
             "sentiment": "NEGATIVE",
-            "score": 0.9198864102363586,
+            "score": 0.9198862910270691,
             "signal": "BEARISH",
             "tickers": [
                 "DIS"
@@ -136,7 +219,25 @@
         {
             "title": "Trump's roadmap to paying for medical AI - Axios",
             "sentiment": "POSITIVE",
-            "score": 0.858630359172821,
+            "score": 0.8586300611495972,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Duke Energy seeks $90 million electric rate increase as customers push back - WCPO 9 News",
+            "sentiment": "NEGATIVE",
+            "score": 0.956394374370575,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Argenx\u2019s Vyvgart follow-up hits goals in muscular disease phase 3 study - Fierce Biotech",
+            "sentiment": "POSITIVE",
+            "score": 0.8476223945617676,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -145,7 +246,7 @@
         {
             "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks - Al Jazeera",
             "sentiment": "NEGATIVE",
-            "score": 0.9290088415145874,
+            "score": 0.929008960723877,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -154,7 +255,7 @@
         {
             "title": "Nvidia Partners With SpaceX To Launch Datacenters Into Space - The Next Platform",
             "sentiment": "POSITIVE",
-            "score": 0.8327245116233826,
+            "score": 0.8327244520187378,
             "signal": "BULLISH",
             "tickers": [
                 "NVDA"
@@ -169,61 +270,18 @@
             ]
         },
         {
-            "title": "Amazon cuts hundreds more corporate jobs in HR and retail - GeekWire",
+            "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder - TechCrunch",
             "sentiment": "NEGATIVE",
-            "score": 0.9704807996749878,
-            "signal": "BEARISH",
-            "tickers": [
-                "AMZN"
-            ],
-            "primary_ticker": "AMZN",
-            "ticker_impacts": [
-                {
-                    "ticker": "AMZN",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Marvell Technology Edges Above Q3 Estimates, Tops Views With Outlook - Investor's Business Daily",
-            "sentiment": "NEGATIVE",
-            "score": 0.7945197820663452,
+            "score": 0.8060262799263,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Okta Earnings Top Views. Guidance Slightly Above Views. Shares Fall. - Investor's Business Daily",
-            "sentiment": "NEGATIVE",
-            "score": 0.9676539897918701,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Nvidia CFO Colette Kress says growth plans 'completely still intact' after Jensen Huang turmoil - Fox Business",
-            "sentiment": "POSITIVE",
-            "score": 0.8500547409057617,
-            "signal": "BULLISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
         },
         {
             "title": "Cyber Monday online shopping hits record $15.6B as AI tools reshape how consumers find deals - Fox Business",
             "sentiment": "POSITIVE",
-            "score": 0.9397913813591003,
+            "score": 0.9397912621498108,
             "signal": "BULLISH",
             "tickers": [
                 "ADBE"
@@ -238,19 +296,19 @@
             ]
         },
         {
-            "title": "Dartmouth Health cuts positions in transition to Conifer Health Solutions - Valley News",
+            "title": "15 Southwest Airlines passengers allege racial discrimination after being removed from flight - WFAA",
             "sentiment": "NEGATIVE",
-            "score": 0.9492236375808716,
+            "score": 0.9334425926208496,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "US job openings rose to 7.7 million in October, most since 2024, but hiring remains subdued - AP News",
-            "sentiment": "POSITIVE",
-            "score": 0.8748376965522766,
-            "signal": "BULLISH",
+            "title": "Dartmouth Health cuts positions in transition to Conifer Health Solutions - Valley News",
+            "sentiment": "NEGATIVE",
+            "score": 0.949223518371582,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -265,21 +323,13 @@
             "ticker_impacts": []
         },
         {
-            "title": "CISA warns of hackers using AI tools to target federal agencies - BleepingComputer",
-            "sentiment": "NEGATIVE",
-            "score": 0.8297058343887329,
-            "signal": "BEARISH",
-            "tickers": [
-                "CISA"
-            ],
+            "title": "Job openings rose in October to highest level in more than two years - CNBC",
+            "sentiment": "POSITIVE",
+            "score": 0.9523149132728577,
+            "signal": "BULLISH",
+            "tickers": [],
             "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "CISA",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
+            "ticker_impacts": []
         }
     ]
 }
