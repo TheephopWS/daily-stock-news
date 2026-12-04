@@ -1,13 +1,22 @@
 {
-    "last_updated": "2026-12-04 03:31:10 UTC",
-    "total_articles": 28,
-    "bullish_articles": 10,
-    "bearish_articles": 18,
+    "last_updated": "2026-12-04 06:36:59 UTC",
+    "total_articles": 29,
+    "bullish_articles": 12,
+    "bearish_articles": 17,
     "articles": [
+        {
+            "title": "BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns - CoinDesk",
+            "sentiment": "NEGATIVE",
+            "score": 0.8646102547645569,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
         {
             "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.7641369700431824,
+            "score": 0.764136791229248,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -25,7 +34,7 @@
         {
             "title": "Amazon to spend $2 billion on Leo satellite program, build 'Mission Control' in Bellevue - KOMO",
             "sentiment": "POSITIVE",
-            "score": 0.7664229273796082,
+            "score": 0.7664231657981873,
             "signal": "BULLISH",
             "tickers": [
                 "AMZN"
@@ -42,7 +51,7 @@
         {
             "title": "Gas could surge an extra $0.75 per gallon in 5 states as Iran War tax breaks expire - New York Post",
             "sentiment": "POSITIVE",
-            "score": 0.9206004738807678,
+            "score": 0.9206003546714783,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -51,7 +60,7 @@
         {
             "title": "Backlash against Google grows as employees protest pushing AI into classrooms - NBC News",
             "sentiment": "NEGATIVE",
-            "score": 0.9419293403625488,
+            "score": 0.9419292211532593,
             "signal": "BEARISH",
             "tickers": [
                 "GOOGL"
@@ -66,13 +75,21 @@
             ]
         },
         {
-            "title": "Trump wants credit for gas falling below $3.50. Does he deserve it? - USA Today",
-            "sentiment": "NEGATIVE",
-            "score": 0.9046799540519714,
-            "signal": "BEARISH",
-            "tickers": [],
+            "title": "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap - Bloomberg.com",
+            "sentiment": "POSITIVE",
+            "score": 0.9244444966316223,
+            "signal": "BULLISH",
+            "tickers": [
+                "INTC"
+            ],
             "primary_ticker": null,
-            "ticker_impacts": []
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
         },
         {
             "title": "Court forces Kalshi to stop offering underage sports gambling in New York - Ars Technica",
@@ -104,7 +121,7 @@
         {
             "title": "PepsiCo Loses Another Customer as Regal Theaters Go With Coke - Bloomberg.com",
             "sentiment": "NEGATIVE",
-            "score": 0.9283789992332458,
+            "score": 0.9283788800239563,
             "signal": "BEARISH",
             "tickers": [
                 "PEP",
@@ -127,44 +144,34 @@
         {
             "title": "Hemp ban will \u2018shut down every single\u2019 CBD business in Alabama, store owner says - AL.com",
             "sentiment": "NEGATIVE",
-            "score": 0.8460701704025269,
+            "score": 0.8460703492164612,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "'Not today': Bank teller's bold response stops alleged serial robber - ABC7 Los Angeles",
-            "sentiment": "NEGATIVE",
-            "score": 0.8058196902275085,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Marvell Stock Falls After Earnings as Details of $115 Billion Lumentum Bet Emerge - Barron's",
-            "sentiment": "NEGATIVE",
-            "score": 0.7335688471794128,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "title": "Google\u2019s former top scientist raises $1.2bn for AI start-up - Financial Times",
+            "sentiment": "POSITIVE",
+            "score": 0.837043821811676,
+            "signal": "BULLISH",
+            "tickers": [
+                "GOOGL"
+            ],
+            "primary_ticker": "GOOGL",
+            "ticker_impacts": [
+                {
+                    "ticker": "GOOGL",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Private sector added 76,000 jobs in November, slightly below expectations, ADP says - Fox Business",
             "sentiment": "NEGATIVE",
             "score": 0.9667715430259705,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Macy's raises 2026 outlook after sixth straight quarter of comparable sales growth, boosted by luxury - Yahoo Finance",
-            "sentiment": "POSITIVE",
-            "score": 0.946784496307373,
-            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -179,35 +186,18 @@
             "ticker_impacts": []
         },
         {
-            "title": "Drunken mom on Disney-bound flight locked up for pulling down pants in front of families, forcing landing - Fox News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9198864102363586,
-            "signal": "BEARISH",
-            "tickers": [
-                "DIS"
-            ],
-            "primary_ticker": "DIS",
-            "ticker_impacts": [
-                {
-                    "ticker": "DIS",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
             "title": "Trump's roadmap to paying for medical AI - Axios",
             "sentiment": "POSITIVE",
-            "score": 0.858630359172821,
+            "score": 0.8586301803588867,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Duke Energy seeks $90 million electric rate increase as customers push back - WCPO 9 News",
+            "title": "2027 home sales could sink to lowest level since 1995 - USA Today",
             "sentiment": "NEGATIVE",
-            "score": 0.956394374370575,
+            "score": 0.9735037684440613,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -223,35 +213,36 @@
             "ticker_impacts": []
         },
         {
-            "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks - Al Jazeera",
+            "title": "Oil is still flowing from the Mideast. But the situation is fragile and vulnerable to escalation - AP News",
             "sentiment": "NEGATIVE",
-            "score": 0.9290088415145874,
+            "score": 0.9489609599113464,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Nvidia Partners With SpaceX To Launch Datacenters Into Space - The Next Platform",
-            "sentiment": "POSITIVE",
-            "score": 0.8327245116233826,
-            "signal": "BULLISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
+            "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks - Al Jazeera",
+            "sentiment": "NEGATIVE",
+            "score": 0.929008960723877,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder - TechCrunch",
             "sentiment": "NEGATIVE",
-            "score": 0.8060265779495239,
+            "score": 0.8060263991355896,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Weil Gotshal Collapse to Leave 900 NYC Employees Out of Work (1) - Bloomberg Law News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9587075710296631,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -277,7 +268,7 @@
         {
             "title": "15 Southwest Airlines passengers allege racial discrimination after being removed from flight - WFAA",
             "sentiment": "NEGATIVE",
-            "score": 0.9334427118301392,
+            "score": 0.9334425926208496,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -293,9 +284,27 @@
             "ticker_impacts": []
         },
         {
+            "title": "JFK\u2019s new Terminal 6 unveiled: \u2018We can have nice things\u2019 - CNN",
+            "sentiment": "POSITIVE",
+            "score": 0.7241478562355042,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Black Friday and Cyber Monday spending stays strong despite inflation - CNBC",
             "sentiment": "POSITIVE",
             "score": 0.9489916563034058,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Why Quantum Stocks Aren\u2019t Sweating Anthropic\u2019s Encryption Breakthrough - Barron's",
+            "sentiment": "POSITIVE",
+            "score": 0.8263459801673889,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
