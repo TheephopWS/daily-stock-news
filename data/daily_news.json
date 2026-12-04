@@ -1,22 +1,120 @@
 {
-    "last_updated": "2026-12-04 09:30:49 UTC",
-    "total_articles": 30,
-    "bullish_articles": 8,
-    "bearish_articles": 22,
+    "last_updated": "2026-12-04 12:32:45 UTC",
+    "total_articles": 34,
+    "bullish_articles": 10,
+    "bearish_articles": 24,
     "articles": [
         {
-            "title": "BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns - CoinDesk",
+            "title": "Stock futures decline on Nvidia drop, encryption security concerns: Live updates - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.8646102547645569,
+            "score": 0.9743290543556213,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA",
+                "INTC"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto \u2014 Live Updates - WSJ",
+            "sentiment": "NEGATIVE",
+            "score": 0.954627513885498,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Stock futures mixed after Dow extends gains for a seventh day: Live updates - CNBC",
+            "title": "U.S. Employer Layoff Plans Surged in November, Challenger Says - WSJ",
             "sentiment": "NEGATIVE",
-            "score": 0.8247642517089844,
+            "score": 0.9318754076957703,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Amazon just broke its own record for the largest launch contract in history - Ars Technica",
+            "sentiment": "POSITIVE",
+            "score": 0.8199834823608398,
+            "signal": "BULLISH",
+            "tickers": [
+                "AMZN"
+            ],
+            "primary_ticker": "AMZN",
+            "ticker_impacts": [
+                {
+                    "ticker": "AMZN",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "'Do not ignore this\u2019: Tech giants urge post-quantum encryption after NSA cybersecurity warning - CNBC",
+            "sentiment": "POSITIVE",
+            "score": 0.7291507720947266,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "World stocks are mostly higher as the Nvidia inquiry widens in the US - AP News",
+            "sentiment": "POSITIVE",
+            "score": 0.7517682909965515,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA",
+                "INTC"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "INTC",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Stock market today: Dow futures, S&P 500 and Nasdaq futures fall ahead of Nvidia CEO hearing - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.9547994136810303,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "US biotechs break with Big Pharma to back Trump curbs on China investment - Financial Times",
+            "sentiment": "NEGATIVE",
+            "score": 0.7481911778450012,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -25,7 +123,7 @@
         {
             "title": "Parents file lawsuit seeking to block Google's AI tools in school systems - Fox Business",
             "sentiment": "NEGATIVE",
-            "score": 0.9296258687973022,
+            "score": 0.9296257495880127,
             "signal": "BEARISH",
             "tickers": [
                 "GOOGL"
@@ -38,6 +136,24 @@
                     "relevance": "high"
                 }
             ]
+        },
+        {
+            "title": "Major alcohol distributor to close, eliminating 118 jobs in Wayne County - 13WHAM-TV",
+            "sentiment": "NEGATIVE",
+            "score": 0.9639254212379456,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Flock Safety to lay off 28 percent of staff after \u2018most challenging\u2019 year - The Washington Post",
+            "sentiment": "NEGATIVE",
+            "score": 0.9680418372154236,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "Chip industry paying the price as Nvidia fallout mounts - Politico",
@@ -59,28 +175,11 @@
         {
             "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.764136791229248,
+            "score": 0.7641369700431824,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Singapore-Based DayOne Cuts Ties With Megaspeed Unit Following US Chip Curbs - Bloomberg.com",
-            "sentiment": "NEGATIVE",
-            "score": 0.9673612117767334,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
         },
         {
             "title": "Ohio sweethearts' deaths precede Ford recall for carbon monoxide leaks - The Detroit News",
@@ -94,7 +193,7 @@
         {
             "title": "Amazon to spend $2 billion on Leo satellite program, build 'Mission Control' in Bellevue - KOMO",
             "sentiment": "POSITIVE",
-            "score": 0.7664231657981873,
+            "score": 0.7664229273796082,
             "signal": "BULLISH",
             "tickers": [
                 "AMZN"
@@ -109,9 +208,18 @@
             ]
         },
         {
+            "title": "34 percent of employers say AI led to more entry-level hiring: Gallup - The Hill",
+            "sentiment": "NEGATIVE",
+            "score": 0.7045944929122925,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Stock Market News, Dec. 2, 2026: Dow ends up 320 points and logs longest win streak in over a year; tech stocks still come under pressure as Nvidia drops; 10-year Treasury yield back above 5% - MarketWatch",
             "sentiment": "NEGATIVE",
-            "score": 0.7897095084190369,
+            "score": 0.7897094488143921,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -126,19 +234,19 @@
             ]
         },
         {
-            "title": "Gas could surge an extra $0.75 per gallon in 5 states as Iran War tax breaks expire - New York Post",
-            "sentiment": "POSITIVE",
-            "score": 0.9206003546714783,
-            "signal": "BULLISH",
+            "title": "Gold could fall to low $3,000s as dollar continues to rally, Forex.com analyst says (GLD:NYSEARCA) - Seeking Alpha",
+            "sentiment": "NEGATIVE",
+            "score": 0.9690957069396973,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "SEC alleges Austin real estate company, CEO defrauded $14M from investors - The Business Journals",
-            "sentiment": "NEGATIVE",
-            "score": 0.805770754814148,
-            "signal": "BEARISH",
+            "title": "Gas could surge an extra $0.75 per gallon in 5 states as Iran War tax breaks expire - New York Post",
+            "sentiment": "POSITIVE",
+            "score": 0.9206004738807678,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -146,8 +254,17 @@
         {
             "title": "Mercor and Micro1 Billionaire CEOs Clash Over AI Data Sales to China - Forbes",
             "sentiment": "NEGATIVE",
-            "score": 0.8597726821899414,
+            "score": 0.8597729802131653,
             "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Snowflake product revenue hits $1.68 billion as growth accelerates to 45% - RuntimeWire",
+            "sentiment": "POSITIVE",
+            "score": 0.9554634690284729,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -162,10 +279,27 @@
             "ticker_impacts": []
         },
         {
-            "title": "Flock announces layoffs, nearly 400 positions gone, citing \u2018most challenging year\u2019 it\u2019s had - WSB-TV",
+            "title": "Amazon removes AI toys and tightens rules after NBC News finds disturbing responses - NBC News",
             "sentiment": "NEGATIVE",
-            "score": 0.9717351794242859,
+            "score": 0.9088623523712158,
             "signal": "BEARISH",
+            "tickers": [
+                "AMZN"
+            ],
+            "primary_ticker": "AMZN",
+            "ticker_impacts": [
+                {
+                    "ticker": "AMZN",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "CoreWeave Speeds $4.3 Billion Loan Sale as Orders Top $8 Billion - Bloomberg.com",
+            "sentiment": "POSITIVE",
+            "score": 0.939872145652771,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -173,25 +307,25 @@
         {
             "title": "Hemp ban will \u2018shut down every single\u2019 CBD business in Alabama, store owner says - AL.com",
             "sentiment": "NEGATIVE",
-            "score": 0.8460703492164612,
+            "score": 0.8460701704025269,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.970578134059906,
-            "signal": "BEARISH",
+            "title": "Google\u2019s former top scientist raises $1.2bn for AI start-up - Financial Times",
+            "sentiment": "POSITIVE",
+            "score": 0.8370437622070312,
+            "signal": "BULLISH",
             "tickers": [
-                "NVDA"
+                "GOOGL"
             ],
-            "primary_ticker": "NVDA",
+            "primary_ticker": "GOOGL",
             "ticker_impacts": [
                 {
-                    "ticker": "NVDA",
-                    "impact": "negative",
+                    "ticker": "GOOGL",
+                    "impact": "positive",
                     "relevance": "high"
                 }
             ]
@@ -215,19 +349,19 @@
             "ticker_impacts": []
         },
         {
-            "title": "Marvell stock tumbles following Q3 results as Lumentum deal concerns worry investors - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.9470434784889221,
-            "signal": "BEARISH",
+            "title": "Trump's roadmap to paying for medical AI - Axios",
+            "sentiment": "POSITIVE",
+            "score": 0.858630359172821,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Trump's roadmap to paying for medical AI - Axios",
-            "sentiment": "POSITIVE",
-            "score": 0.8586301803588867,
-            "signal": "BULLISH",
+            "title": "Duke Energy seeks $90 million electric rate increase as customers push back - WCPO 9 News",
+            "sentiment": "NEGATIVE",
+            "score": 0.956394374370575,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -244,16 +378,7 @@
         {
             "title": "Oil is still flowing from the Mideast. But the situation is fragile and vulnerable to escalation - AP News",
             "sentiment": "NEGATIVE",
-            "score": 0.9489609599113464,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Longtime Northeast Portland senior living community to close, displacing 150 residents and eliminating 80 jobs - OregonLive.com",
-            "sentiment": "NEGATIVE",
-            "score": 0.9509533047676086,
+            "score": 0.948961079120636,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -262,70 +387,17 @@
         {
             "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder - TechCrunch",
             "sentiment": "NEGATIVE",
-            "score": 0.8060263991355896,
+            "score": 0.8060265779495239,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Weil Gotshal Collapse to Leave 900 NYC Employees Out of Work (1) - Bloomberg Law News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9587075710296631,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Cyber Monday online shopping hits record $15.6B as AI tools reshape how consumers find deals - Fox Business",
-            "sentiment": "POSITIVE",
-            "score": 0.9397913813591003,
-            "signal": "BULLISH",
-            "tickers": [
-                "ADBE"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "ADBE",
-                    "impact": "positive",
-                    "relevance": "medium"
-                }
-            ]
         },
         {
             "title": "Dartmouth Health cuts positions in transition to Conifer Health Solutions - Valley News",
             "sentiment": "NEGATIVE",
             "score": 0.9492236375808716,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "JFK\u2019s new Terminal 6 unveiled: \u2018We can have nice things\u2019 - CNN",
-            "sentiment": "POSITIVE",
-            "score": 0.7241478562355042,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Black Friday and Cyber Monday spending stays strong despite inflation - CNBC",
-            "sentiment": "POSITIVE",
-            "score": 0.9489916563034058,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Job openings rose in October to highest level in more than two years - CNBC",
-            "sentiment": "POSITIVE",
-            "score": 0.9523149132728577,
-            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
