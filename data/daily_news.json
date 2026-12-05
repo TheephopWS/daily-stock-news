@@ -1,36 +1,70 @@
 {
-    "last_updated": "2026-12-05 15:26:43 UTC",
-    "total_articles": 29,
-    "bullish_articles": 7,
-    "bearish_articles": 22,
+    "last_updated": "2026-12-05 18:29:20 UTC",
+    "total_articles": 32,
+    "bullish_articles": 6,
+    "bearish_articles": 26,
     "articles": [
         {
-            "title": "Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises - Yahoo Finance",
+            "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.9284265637397766,
+            "score": 0.9735347032546997,
             "signal": "BEARISH",
             "tickers": [
-                "INTC",
-                "OPAI"
+                "NVDA",
+                "INTC"
             ],
-            "primary_ticker": null,
+            "primary_ticker": "NVDA",
             "ticker_impacts": [
                 {
-                    "ticker": "INTC",
+                    "ticker": "NVDA",
                     "impact": "negative",
-                    "relevance": "medium"
+                    "relevance": "high"
                 },
                 {
-                    "ticker": "OPAI",
+                    "ticker": "INTC",
                     "impact": "negative",
                     "relevance": "medium"
                 }
             ]
         },
         {
-            "title": "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4% - CNBC",
+            "title": "Nvidia Stock Plummets on Report of 10-Q Delay. The Huang 2.0 Era Is Looking Chaotic. - Barron's",
             "sentiment": "NEGATIVE",
-            "score": 0.9698426127433777,
+            "score": 0.974217414855957,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Nvidia stock drops amid renewed AI trade jitters - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.9730976819992065,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "November jobs report: The US lost 6,000 jobs, and previous months were revised lower - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.9546475410461426,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -55,9 +89,32 @@
             "ticker_impacts": []
         },
         {
+            "title": "Bush-Era National Security Official Makes Bold Prediction About Jensen Huang as Nvidia CEO Faces Congress - Benzinga",
+            "sentiment": "NEGATIVE",
+            "score": 0.8436060547828674,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA",
+                "DHS"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "DHS",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
             "title": "Takeaways from Jensen Huang\u2019s hearing and November jobs report could seal Fed rate hike: Morning Rundown - NBC News",
             "sentiment": "NEGATIVE",
-            "score": 0.7792060375213623,
+            "score": 0.7792066335678101,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -72,27 +129,10 @@
             ]
         },
         {
-            "title": "World shares are mixed, while bitcoin tumbles on worries over encryption risks - AP News",
+            "title": "\"We're probably a little cooked\": Tech leaders warn of AI cyberattacks at Axios AI+ Summit - Axios",
             "sentiment": "NEGATIVE",
-            "score": 0.9686776399612427,
+            "score": 0.7867702841758728,
             "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "CNN Star Humiliates Sex-Mad CEO With Clip From Exactly One Year Ago - The Daily Beast",
-            "sentiment": "POSITIVE",
-            "score": 0.7362493872642517,
-            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -100,7 +140,7 @@
         {
             "title": "Anthropic to Join Nasdaq 100 at Annual Index Review - Bloomberg.com",
             "sentiment": "POSITIVE",
-            "score": 0.8739324808120728,
+            "score": 0.8739326596260071,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -130,9 +170,26 @@
             ]
         },
         {
+            "title": "DoorDash Says AI Used to Hack Customers in US, Canada, Australia - Bloomberg.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.8734350204467773,
+            "signal": "BEARISH",
+            "tickers": [
+                "INTC"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
             "title": "Tesla CEO Elon Musk warns of Cybercab risks: \u2018Taxi life is a hard life\u2019 - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.7977966070175171,
+            "score": 0.7977962493896484,
             "signal": "BEARISH",
             "tickers": [
                 "TSLA"
@@ -147,9 +204,18 @@
             ]
         },
         {
+            "title": "Ilhan Omar, Riley Gaines feud over citizenship in viral clash: 'You aren\u2019t even American' - Fox News",
+            "sentiment": "NEGATIVE",
+            "score": 0.8664992451667786,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex - Ars Technica",
             "sentiment": "NEGATIVE",
-            "score": 0.8062700033187866,
+            "score": 0.8062700629234314,
             "signal": "BEARISH",
             "tickers": [
                 "AMZN"
@@ -160,40 +226,6 @@
                     "ticker": "AMZN",
                     "impact": "negative",
                     "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2028 - The Motley Fool",
-            "sentiment": "POSITIVE",
-            "score": 0.8892383575439453,
-            "signal": "BULLISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Micron Stock Gets an Upgrade From Goldman. Why the Memory Boom Will Roll On. - Barron's",
-            "sentiment": "POSITIVE",
-            "score": 0.9095057249069214,
-            "signal": "BULLISH",
-            "tickers": [
-                "GS"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "GS",
-                    "impact": "positive",
-                    "relevance": "medium"
                 }
             ]
         },
@@ -215,6 +247,32 @@
             ]
         },
         {
+            "title": "Banks brace for multibillion-dollar bill to accelerate cyber security overhaul - Financial Times",
+            "sentiment": "NEGATIVE",
+            "score": 0.9300602674484253,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "AI Coding Startup Cognition Valued at $78 Billion in New Round - Bloomberg.com",
+            "sentiment": "POSITIVE",
+            "score": 0.8426827192306519,
+            "signal": "BULLISH",
+            "tickers": [
+                "INTC"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
             "title": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low - Yahoo Finance",
             "sentiment": "NEGATIVE",
             "score": 0.9461323618888855,
@@ -226,7 +284,7 @@
         {
             "title": "Longmont factory cannot keep up as Uncrustables sell out across the U.S. - KDVR",
             "sentiment": "NEGATIVE",
-            "score": 0.9657347798347473,
+            "score": 0.9657348990440369,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -244,7 +302,7 @@
         {
             "title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
             "sentiment": "NEGATIVE",
-            "score": 0.9502692222595215,
+            "score": 0.9502691030502319,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -259,9 +317,9 @@
             ]
         },
         {
-            "title": "YouTube TV Base Plan Price Is Going Up by $7 per Month - Variety",
+            "title": "YouTube TV\u2019s base plan now costs $89.99 per month after a price hike - The Verge",
             "sentiment": "POSITIVE",
-            "score": 0.9310698509216309,
+            "score": 0.9332572221755981,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -270,7 +328,7 @@
         {
             "title": "Passed-Out Driver at Chick-fil-A Busted With Quite a Zoo in Car - Newser",
             "sentiment": "NEGATIVE",
-            "score": 0.7404693365097046,
+            "score": 0.7404695749282837,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -279,16 +337,7 @@
         {
             "title": "As Corporate Profits Surge, a 'Crisis' for Workers - Newser",
             "sentiment": "NEGATIVE",
-            "score": 0.971359133720398,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Ford issues massive recall after exhaust leaks kill two - Ars Technica",
-            "sentiment": "NEGATIVE",
-            "score": 0.9628767371177673,
+            "score": 0.9713590145111084,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -297,7 +346,7 @@
         {
             "title": "Trump Media's Nuclear Fusion Deal Suffers Bitcoin Meltdown - Investor's Business Daily",
             "sentiment": "NEGATIVE",
-            "score": 0.8514254689216614,
+            "score": 0.8514255285263062,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -321,9 +370,26 @@
             ]
         },
         {
-            "title": "Delta Outage Leaves Flights Grounded - Newsweek",
+            "title": "Micron upgraded at Goldman Sachs on \u2019favorable\u2019 risk-reward after pullback - Yahoo Finance",
+            "sentiment": "POSITIVE",
+            "score": 0.9504050016403198,
+            "signal": "BULLISH",
+            "tickers": [
+                "GS"
+            ],
+            "primary_ticker": "GS",
+            "ticker_impacts": [
+                {
+                    "ticker": "GS",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Delta Air Lines technology disruption causes early morning flight delays - CBS News",
             "sentiment": "NEGATIVE",
-            "score": 0.9642066955566406,
+            "score": 0.9513881206512451,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -341,28 +407,11 @@
         {
             "title": "Dollar rallies on Fed rate hike expectations, safe-haven appeal - CNBC",
             "sentiment": "POSITIVE",
-            "score": 0.9014542698860168,
+            "score": 0.9014544486999512,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Parents file lawsuit seeking to block Google's AI tools in school systems - Fox Business",
-            "sentiment": "NEGATIVE",
-            "score": 0.9296257495880127,
-            "signal": "BEARISH",
-            "tickers": [
-                "GOOGL"
-            ],
-            "primary_ticker": "GOOGL",
-            "ticker_impacts": [
-                {
-                    "ticker": "GOOGL",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
         },
         {
             "title": "Chip industry paying the price as Nvidia fallout mounts - Politico",
