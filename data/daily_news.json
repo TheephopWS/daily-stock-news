@@ -1,13 +1,39 @@
 {
-    "last_updated": "2026-12-05 00:44:30 UTC",
+    "last_updated": "2026-12-05 03:29:39 UTC",
     "total_articles": 30,
-    "bullish_articles": 8,
-    "bearish_articles": 22,
+    "bullish_articles": 7,
+    "bearish_articles": 23,
     "articles": [
+        {
+            "title": "Asian Stocks to Track US Chip Rally, Bitcoin Sinks: Markets Wrap - Bloomberg",
+            "sentiment": "NEGATIVE",
+            "score": 0.9721241593360901,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Tesla CEO Elon Musk warns of Cybercab risks: \u2018Taxi life is a hard life\u2019 - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.797796368598938,
+            "signal": "BEARISH",
+            "tickers": [
+                "TSLA"
+            ],
+            "primary_ticker": "TSLA",
+            "ticker_impacts": [
+                {
+                    "ticker": "TSLA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
         {
             "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027 - CoinDesk",
             "sentiment": "POSITIVE",
-            "score": 0.7808886170387268,
+            "score": 0.7808884382247925,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -16,7 +42,7 @@
         {
             "title": "The big November jobs report will be released Friday. Here's what to expect - CNBC",
             "sentiment": "POSITIVE",
-            "score": 0.8200207352638245,
+            "score": 0.8200205564498901,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -25,16 +51,50 @@
         {
             "title": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.957273542881012,
+            "score": 0.9572734236717224,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "OpenAI and Anthropic disclosures triggered US encryption warning - Financial Times",
+            "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2028 - The Motley Fool",
+            "sentiment": "POSITIVE",
+            "score": 0.8892383575439453,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Microsoft sued by families sick of data center\u2019s 24/7 noise, high-pitched squealing - Ars Technica",
             "sentiment": "NEGATIVE",
-            "score": 0.9207571744918823,
+            "score": 0.9519864916801453,
+            "signal": "BEARISH",
+            "tickers": [
+                "MSFT"
+            ],
+            "primary_ticker": "MSFT",
+            "ticker_impacts": [
+                {
+                    "ticker": "MSFT",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "US jobless claims fall to multidecade low - Axios",
+            "sentiment": "NEGATIVE",
+            "score": 0.906303346157074,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -76,9 +136,18 @@
             "ticker_impacts": []
         },
         {
+            "title": "America's New Shortage: Uncrustables - Newser",
+            "sentiment": "NEGATIVE",
+            "score": 0.911017894744873,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Ford issues massive recall after exhaust leaks kill two - Ars Technica",
             "sentiment": "NEGATIVE",
-            "score": 0.9628768563270569,
+            "score": 0.9628767371177673,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -87,28 +156,11 @@
         {
             "title": "The housing market may shift in 2027. Here\u2019s what it means for buyers. - Fox Business",
             "sentiment": "POSITIVE",
-            "score": 0.7720680832862854,
+            "score": 0.7720668911933899,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise - Bloomberg.com",
-            "sentiment": "NEGATIVE",
-            "score": 0.9719584584236145,
-            "signal": "BEARISH",
-            "tickers": [
-                "CRM"
-            ],
-            "primary_ticker": "CRM",
-            "ticker_impacts": [
-                {
-                    "ticker": "CRM",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
         },
         {
             "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year - CNBC",
@@ -137,35 +189,9 @@
             ]
         },
         {
-            "title": "Micron Stock Gets an Upgrade From Goldman. Why the Memory Boom Will Roll On. - Barron's",
-            "sentiment": "POSITIVE",
-            "score": 0.9095056653022766,
-            "signal": "BULLISH",
-            "tickers": [
-                "GS"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "GS",
-                    "impact": "positive",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "US Jobless Claims Drop to Lowest Since 1960s in Holiday Week - Bloomberg",
-            "sentiment": "NEGATIVE",
-            "score": 0.9715343117713928,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "NYC Council poised to pass sweeping e-bike safety measures including speed limits, plates - Gothamist",
             "sentiment": "NEGATIVE",
-            "score": 0.914564311504364,
+            "score": 0.9145641326904297,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -181,18 +207,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "U.S. Employer Layoff Plans Surged in November, Challenger Says - WSJ",
-            "sentiment": "NEGATIVE",
-            "score": 0.9318754076957703,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Amazon just broke its own record for the largest launch contract in history - Ars Technica",
             "sentiment": "POSITIVE",
-            "score": 0.8199834823608398,
+            "score": 0.8199833035469055,
             "signal": "BULLISH",
             "tickers": [
                 "AMZN"
@@ -207,6 +224,15 @@
             ]
         },
         {
+            "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms - BBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9519199728965759,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Major alcohol distributor to close, eliminating 118 jobs in Wayne County - 13WHAM-TV",
             "sentiment": "NEGATIVE",
             "score": 0.9639254212379456,
@@ -214,23 +240,6 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Chip industry paying the price as Nvidia fallout mounts - Politico",
-            "sentiment": "NEGATIVE",
-            "score": 0.916901171207428,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
         },
         {
             "title": "Newsom says Californians lost millions after Warren Buffett took over Pilot Travel Centers - SFGATE",
@@ -244,33 +253,25 @@
         {
             "title": "DUI suspect found sleeping in Southern California drive-thru line with snakes, foxes and tortoise in trunk of car - CBS News",
             "sentiment": "NEGATIVE",
-            "score": 0.7438735365867615,
+            "score": 0.7438737750053406,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Amazon to spend $2 billion on Leo satellite program, build 'Mission Control' in Bellevue - KOMO",
-            "sentiment": "POSITIVE",
-            "score": 0.7664231657981873,
-            "signal": "BULLISH",
-            "tickers": [
-                "AMZN"
-            ],
-            "primary_ticker": "AMZN",
-            "ticker_impacts": [
-                {
-                    "ticker": "AMZN",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
             "title": "FTC and states sue to block Cintas' $5.5 billion acquisition of uniform rival UniFirst - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.8563323616981506,
+            "score": 0.8563324809074402,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "CRM Stock Drops After-Hours On Soft Q4 Guidance; Analyst Says It \u2018Absolutely Won\u2019t Fly\u2019 - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.974590539932251,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -279,7 +280,7 @@
         {
             "title": "34 percent of employers say AI led to more entry-level hiring: Gallup - The Hill",
             "sentiment": "NEGATIVE",
-            "score": 0.7045940160751343,
+            "score": 0.704595148563385,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -288,7 +289,7 @@
         {
             "title": "Cyber incident disrupts Texas environmental agency operations - The Texas Tribune",
             "sentiment": "NEGATIVE",
-            "score": 0.8438510894775391,
+            "score": 0.8775339722633362,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -297,7 +298,7 @@
         {
             "title": "Court forces Kalshi to stop offering underage sports gambling in New York - Ars Technica",
             "sentiment": "NEGATIVE",
-            "score": 0.9398507475852966,
+            "score": 0.9398506879806519,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -313,18 +314,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Twitch CEO Dan Clancy Resigns - Aftermath",
-            "sentiment": "NEGATIVE",
-            "score": 0.7788864374160767,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Amazon removes AI toys and tightens rules after NBC News finds disturbing responses - NBC News",
             "sentiment": "NEGATIVE",
-            "score": 0.9088623523712158,
+            "score": 0.9088625907897949,
             "signal": "BEARISH",
             "tickers": [
                 "AMZN"
