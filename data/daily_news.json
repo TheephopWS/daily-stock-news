@@ -1,13 +1,13 @@
 {
-    "last_updated": "2026-12-06 09:26:57 UTC",
-    "total_articles": 20,
+    "last_updated": "2026-12-06 12:31:19 UTC",
+    "total_articles": 25,
     "bullish_articles": 0,
-    "bearish_articles": 20,
+    "bearish_articles": 25,
     "articles": [
         {
-            "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour - Bitcoin Magazine",
+            "title": "Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor - Yahoo Finance",
             "sentiment": "NEGATIVE",
-            "score": 0.9751181602478027,
+            "score": 0.951943039894104,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -16,7 +16,7 @@
         {
             "title": "Nvidia is probing ex-sales chief for relationship with Super Micro exec, delays 10-Q filing - Fortune",
             "sentiment": "NEGATIVE",
-            "score": 0.7865837216377258,
+            "score": 0.7865837812423706,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -33,16 +33,7 @@
         {
             "title": "California city hikes electric rates despite protests: \u2018Forced to pay this price no matter what\u2019 - New York Post",
             "sentiment": "NEGATIVE",
-            "score": 0.7354640364646912,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan - CoinDesk",
-            "sentiment": "NEGATIVE",
-            "score": 0.9317803382873535,
+            "score": 0.7354640960693359,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -51,7 +42,7 @@
         {
             "title": "Jensen Huang lost his security clearance and is \u2018unlikely\u2019 to get it back, Trump official says - NBC News",
             "sentiment": "NEGATIVE",
-            "score": 0.7190508246421814,
+            "score": 0.719050407409668,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -83,18 +74,26 @@
             ]
         },
         {
-            "title": "Stock Market Today: Stocks close broadly lower as tech selloff deepens, but Nasdaq ekes out a weekly gain - MarketWatch",
+            "title": "Jensen Huang scrutiny lingers as Nvidia stock plunges - Axios",
             "sentiment": "NEGATIVE",
-            "score": 0.9628415703773499,
+            "score": 0.8741236329078674,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Bitcoin Has Lost 62% of Its Value. Warren Buffett's $25 Offer Looks Smarter Than Ever. - The Motley Fool",
             "sentiment": "NEGATIVE",
-            "score": 0.8914293050765991,
+            "score": 0.8914297223091125,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -103,7 +102,7 @@
         {
             "title": "eBay bans sale of AI toys following NBC News investigation - NBC News",
             "sentiment": "NEGATIVE",
-            "score": 0.7175752520561218,
+            "score": 0.7175754308700562,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -130,7 +129,7 @@
         {
             "title": "Nvidia faces even more heat after Jensen Huang's rocky Senate hearing, experts say - CBS News",
             "sentiment": "NEGATIVE",
-            "score": 0.897136926651001,
+            "score": 0.8971368074417114,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -145,9 +144,18 @@
             ]
         },
         {
+            "title": "Jobs report today: November shows surprising drop in payrolls \u2014 live updates - MarketWatch",
+            "sentiment": "NEGATIVE",
+            "score": 0.904952883720398,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "OpenAI Finances Under Pressure Ahead Of Planned IPO: Reports - Barron's",
             "sentiment": "NEGATIVE",
-            "score": 0.8897294998168945,
+            "score": 0.8897296786308289,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -156,7 +164,7 @@
         {
             "title": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets - Fox Business",
             "sentiment": "NEGATIVE",
-            "score": 0.9633089303970337,
+            "score": 0.9633090496063232,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -165,7 +173,25 @@
         {
             "title": "Kazakh billionaire charged with $4bn fraud by SEC - Financial Times",
             "sentiment": "NEGATIVE",
-            "score": 0.9099404215812683,
+            "score": 0.9099405407905579,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Bill Gates wants new Congress to make AI a top priority, pass sweeping AI laws - Axios",
+            "sentiment": "NEGATIVE",
+            "score": 0.8467696309089661,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Cold Exit for Santa Barbara\u2019s Cold Spring Tavern - The Santa Barbara Independent",
+            "sentiment": "NEGATIVE",
+            "score": 0.8279467821121216,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -174,7 +200,7 @@
         {
             "title": "Oracle, CoreWeave Stocks Feeling Pain From Familiar Source - Investor's Business Daily",
             "sentiment": "NEGATIVE",
-            "score": 0.9729985594749451,
+            "score": 0.9729984402656555,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -183,7 +209,16 @@
         {
             "title": "The Federal Reserve has a new problem brewing in the bond market - TheStreet",
             "sentiment": "NEGATIVE",
-            "score": 0.8615329265594482,
+            "score": 0.8615332245826721,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Anthropic Stock Will Join the Nasdaq 100 Early\u2014and There\u2019s More Good News - Barron's",
+            "sentiment": "NEGATIVE",
+            "score": 0.8894838094711304,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -199,22 +234,62 @@
             "ticker_impacts": []
         },
         {
-            "title": "The US lost jobs last month, unemployment ticked down - Yahoo Finance",
+            "title": "World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.9152047038078308,
+            "score": 0.7774564623832703,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Bill Gates wants new Congress to make AI a top priority, pass sweeping AI laws - Axios",
+            "title": "A Major Alcohol Distributor Serving 10,000 Businesses Is Shutting Down. It's Part of a Much Bigger Problem - Inc.com",
             "sentiment": "NEGATIVE",
-            "score": 0.8467702269554138,
+            "score": 0.9341089129447937,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "DoorDash Says AI Used to Hack Customers in US, Canada, Australia - Bloomberg",
+            "sentiment": "NEGATIVE",
+            "score": 0.8281732797622681,
+            "signal": "BEARISH",
+            "tickers": [
+                "INTC"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Amazon plans to scrap NYC warehouse expansion over Mamdani\u2019s delivery bill: sources - New York Post",
+            "sentiment": "NEGATIVE",
+            "score": 0.8530268669128418,
+            "signal": "BEARISH",
+            "tickers": [
+                "AMZN",
+                "AMD"
+            ],
+            "primary_ticker": "AMZN",
+            "ticker_impacts": [
+                {
+                    "ticker": "AMZN",
+                    "impact": "negative",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "AMD",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         }
     ]
 }
