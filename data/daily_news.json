@@ -1,9 +1,18 @@
 {
-    "last_updated": "2026-12-07 06:47:52 UTC",
-    "total_articles": 18,
+    "last_updated": "2026-12-07 09:32:00 UTC",
+    "total_articles": 20,
     "bullish_articles": 1,
-    "bearish_articles": 17,
+    "bearish_articles": 19,
     "articles": [
+        {
+            "title": "Mayor Johnson points to ferries as bridge closures begin - WJCL",
+            "sentiment": "NEGATIVE",
+            "score": 0.7342438101768494,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
         {
             "title": "Southern California\u2019s famed Roscoe\u2019s House of Chicken and Waffles suspends operations - AP News",
             "sentiment": "NEGATIVE",
@@ -14,9 +23,18 @@
             "ticker_impacts": []
         },
         {
-            "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony - CNBC",
+            "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears - Axios",
             "sentiment": "NEGATIVE",
-            "score": 0.8615375757217407,
+            "score": 0.8929101824760437,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "The writing is on the wall for Nvidia\u2019s Jensen Huang after disastrous Senate showing \u2014 expect another ouster - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.8966595530509949,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -49,9 +67,27 @@
             "ticker_impacts": []
         },
         {
+            "title": "72-year-old burger chain\u2019s franchisee files Chapter 7 bankruptcy - AOL.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.9509849548339844,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Crypto collapse wipes out $200 billion in a day - Axios",
             "sentiment": "NEGATIVE",
             "score": 0.8173638582229614,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "National pizza brand shutters more restaurants, has now closed at least 72 locations since 2024 - Cleveland.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.7454988956451416,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -108,13 +144,21 @@
             "ticker_impacts": []
         },
         {
-            "title": "China tech spat sinks SK Hynix\u2019s planned $45B chip plant in New York: sources - New York Post",
+            "title": "Trump\u2019s full-throated support for Jensen Huang wavers amid congressional scrutiny - NBC News",
             "sentiment": "NEGATIVE",
-            "score": 0.9633889198303223,
+            "score": 0.8919758200645447,
             "signal": "BEARISH",
-            "tickers": [],
+            "tickers": [
+                "NVDA"
+            ],
             "primary_ticker": null,
-            "ticker_impacts": []
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
         },
         {
             "title": "eBay bans sale of AI toys following NBC News investigation - NBC News",
@@ -124,23 +168,6 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Tesla\u2019s Annual Meeting Proved It Needs a SpaceX Bailout - Barron's",
-            "sentiment": "NEGATIVE",
-            "score": 0.9431261420249939,
-            "signal": "BEARISH",
-            "tickers": [
-                "TSLA"
-            ],
-            "primary_ticker": "TSLA",
-            "ticker_impacts": [
-                {
-                    "ticker": "TSLA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
         },
         {
             "title": "OpenAI Finances Under Pressure Ahead Of Planned IPO: Reports - Barron's",
@@ -182,15 +209,6 @@
             "title": "The Federal Reserve has a new problem brewing in the bond market - TheStreet",
             "sentiment": "NEGATIVE",
             "score": 0.8615331053733826,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "November jobs report: The US lost 6,000 jobs, and previous months were revised lower - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.9546475410461426,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
