@@ -1,17 +1,25 @@
 {
-    "last_updated": "2026-12-07 18:31:10 UTC",
-    "total_articles": 25,
-    "bullish_articles": 3,
-    "bearish_articles": 22,
+    "last_updated": "2026-12-07 21:26:54 UTC",
+    "total_articles": 22,
+    "bullish_articles": 5,
+    "bearish_articles": 17,
     "articles": [
         {
-            "title": "Trump calls for 'giant' cut to federal interest rate: 'Time is of the essence' - Fox Business",
-            "sentiment": "NEGATIVE",
-            "score": 0.8082186579704285,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "title": "Peak fear: Bitcoin (BTC) VIX, BVIV, hit record high this week - CoinDesk",
+            "sentiment": "POSITIVE",
+            "score": 0.9240664839744568,
+            "signal": "BULLISH",
+            "tickers": [
+                "BTC"
+            ],
+            "primary_ticker": "BTC",
+            "ticker_impacts": [
+                {
+                    "ticker": "BTC",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Gates-Musk feud erupts over DOGE cuts to USAID, media funding - Fox Business",
@@ -29,6 +37,15 @@
                     "relevance": "medium"
                 }
             ]
+        },
+        {
+            "title": "Bill clamping down on chipmaking equipment could slip to next year, senator says - Politico",
+            "sentiment": "NEGATIVE",
+            "score": 0.9298929572105408,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "StanChart suffers digital outage while upgrading security systems - Financial Times",
@@ -49,6 +66,52 @@
             "ticker_impacts": []
         },
         {
+            "title": "Rigetti (RGTI) and Quantinuum (QNT) Win UK Contracts as Britain Unveils \u00a3140 Million Quantum Push - TipRanks",
+            "sentiment": "POSITIVE",
+            "score": 0.8819267153739929,
+            "signal": "BULLISH",
+            "tickers": [
+                "RGTI",
+                "QNT"
+            ],
+            "primary_ticker": "RGTI",
+            "ticker_impacts": [
+                {
+                    "ticker": "RGTI",
+                    "impact": "positive",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "QNT",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Dan Ives Calls Nvidia Scrutiny A \u2018Dark Day\u2019 For Jensen Huang, Sees Leadership Changes Ahead \u2014 Tech Bull Says This Stock Is His \u2018Single Best Buy\u2019 - Yahoo Finance",
+            "sentiment": "POSITIVE",
+            "score": 0.8034595847129822,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA",
+                "AAPL"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "AAPL",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
             "title": "Ranked: The Best and Worst Degrees for Finding a Job - Visual Capitalist",
             "sentiment": "NEGATIVE",
             "score": 0.8821349143981934,
@@ -56,23 +119,6 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.8622252345085144,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
         },
         {
             "title": "Mercedes rules out closing German factories after deal with unions - POLITICO.eu",
@@ -163,38 +209,6 @@
             "ticker_impacts": []
         },
         {
-            "title": "Is Nvidia too big to fail? The tech industry isn\u2019t waiting to find out. - The Washington Post",
-            "sentiment": "NEGATIVE",
-            "score": 0.7662255167961121,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA",
-                "INTC"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                },
-                {
-                    "ticker": "INTC",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears - Barron's",
-            "sentiment": "NEGATIVE",
-            "score": 0.9757005572319031,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Jobs report shakes up 2027 Fed rate bets - TheStreet",
             "sentiment": "NEGATIVE",
             "score": 0.7776636481285095,
@@ -213,19 +227,27 @@
             "ticker_impacts": []
         },
         {
-            "title": "72-year-old burger chain\u2019s franchisee files Chapter 7 bankruptcy - AOL.com",
+            "title": "Jensen Huang will testify to House Intelligence Committee on Thursday - The Washington Post",
             "sentiment": "NEGATIVE",
-            "score": 0.9509848356246948,
+            "score": 0.8867725133895874,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "tickers": [
+                "INTC"
+            ],
+            "primary_ticker": "INTC",
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
-            "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B - TechCrunch",
-            "sentiment": "POSITIVE",
-            "score": 0.7391878366470337,
-            "signal": "BULLISH",
+            "title": "Former USPS employee in Maryland sentenced for stealing more than $700K worth of mail - CBS News",
+            "sentiment": "NEGATIVE",
+            "score": 0.871870219707489,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -240,44 +262,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Jensen Huang lost his security clearance and is \u2018unlikely\u2019 to get it back, Trump official says - NBC News",
-            "sentiment": "NEGATIVE",
-            "score": 0.7190508246421814,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
             "title": "Some New York bar, liquor store owners concerned about possible distribution monopoly - CBS News",
             "sentiment": "NEGATIVE",
             "score": 0.9365636706352234,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "US porch pirates swiped $7.7B in packages last year \u2014 how New Yorkers are fighting back before Christmas - New York Post",
-            "sentiment": "NEGATIVE",
-            "score": 0.8022335171699524,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Bill Gates Drops Sobering Prediction About American Jobs - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.9252035617828369,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
