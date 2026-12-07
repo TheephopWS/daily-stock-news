@@ -1,31 +1,83 @@
 {
-    "last_updated": "2026-12-07 15:28:33 UTC",
-    "total_articles": 29,
-    "bullish_articles": 2,
-    "bearish_articles": 27,
+    "last_updated": "2026-12-07 18:31:10 UTC",
+    "total_articles": 25,
+    "bullish_articles": 3,
+    "bearish_articles": 22,
     "articles": [
         {
-            "title": "Ranked: The Best and Worst Degrees for Finding a Job - Visual Capitalist",
+            "title": "Trump calls for 'giant' cut to federal interest rate: 'Time is of the essence' - Fox Business",
             "sentiment": "NEGATIVE",
-            "score": 0.8821347951889038,
+            "score": 0.8082186579704285,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Trump Media faces $25 million margin call after Bitcoin drop, report says - Mashable",
+            "title": "Gates-Musk feud erupts over DOGE cuts to USAID, media funding - Fox Business",
             "sentiment": "NEGATIVE",
-            "score": 0.9626940488815308,
+            "score": 0.9343863725662231,
+            "signal": "BEARISH",
+            "tickers": [
+                "TSLA"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "TSLA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "StanChart suffers digital outage while upgrading security systems - Financial Times",
+            "sentiment": "NEGATIVE",
+            "score": 0.9503582715988159,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout - Axios",
+            "sentiment": "NEGATIVE",
+            "score": 0.899904191493988,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Ranked: The Best and Worst Degrees for Finding a Job - Visual Capitalist",
+            "sentiment": "NEGATIVE",
+            "score": 0.8821349143981934,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.8622252345085144,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Mercedes rules out closing German factories after deal with unions - POLITICO.eu",
             "sentiment": "NEGATIVE",
-            "score": 0.8410384058952332,
+            "score": 0.8410385847091675,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -43,7 +95,7 @@
         {
             "title": "Nvidia's Late 10-Q Filing With SEC Worries Investors - Gizmodo",
             "sentiment": "NEGATIVE",
-            "score": 0.949190616607666,
+            "score": 0.9491907358169556,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -58,9 +110,35 @@
             ]
         },
         {
+            "title": "Americans locked out of retirement accounts as major 401(k) provider suffers days-long outage - TheStreet",
+            "sentiment": "NEGATIVE",
+            "score": 0.9587216377258301,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Trump Snaps At One Of His Favourite Press Targets In Bizarre Exchange - HuffPost UK",
+            "sentiment": "NEGATIVE",
+            "score": 0.7499927878379822,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
             "title": "Mayor Johnson points to ferries as bridge closures begin - WJCL",
             "sentiment": "NEGATIVE",
-            "score": 0.7342433333396912,
+            "score": 0.7342444062232971,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -69,19 +147,29 @@
         {
             "title": "Southern California\u2019s famed Roscoe\u2019s House of Chicken and Waffles suspends operations - AP News",
             "sentiment": "NEGATIVE",
-            "score": 0.9133211374282837,
+            "score": 0.9133212566375732,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "The writing is on the wall for Nvidia\u2019s Jensen Huang after disastrous Senate showing \u2014 expect another ouster - Yahoo Finance",
+            "title": "Scaramucci Says Bitcoin Can Overcome Quantum Threat With Security Upgrade - Benzinga",
+            "sentiment": "POSITIVE",
+            "score": 0.7577663660049438,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Is Nvidia too big to fail? The tech industry isn\u2019t waiting to find out. - The Washington Post",
             "sentiment": "NEGATIVE",
-            "score": 0.8966596722602844,
+            "score": 0.7662255167961121,
             "signal": "BEARISH",
             "tickers": [
-                "NVDA"
+                "NVDA",
+                "INTC"
             ],
             "primary_ticker": "NVDA",
             "ticker_impacts": [
@@ -89,6 +177,11 @@
                     "ticker": "NVDA",
                     "impact": "negative",
                     "relevance": "high"
+                },
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
                 }
             ]
         },
@@ -100,23 +193,6 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market - Bloomberg",
-            "sentiment": "NEGATIVE",
-            "score": 0.9407597780227661,
-            "signal": "BEARISH",
-            "tickers": [
-                "INTC"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "INTC",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
         },
         {
             "title": "Jobs report shakes up 2027 Fed rate bets - TheStreet",
@@ -137,26 +213,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Employment Data Now Showing Signs of AI Taking Human Jobs, Goldman Sachs Says - Futurism",
+            "title": "72-year-old burger chain\u2019s franchisee files Chapter 7 bankruptcy - AOL.com",
             "sentiment": "NEGATIVE",
-            "score": 0.8224440217018127,
-            "signal": "BEARISH",
-            "tickers": [
-                "GS"
-            ],
-            "primary_ticker": "GS",
-            "ticker_impacts": [
-                {
-                    "ticker": "GS",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Wells Fargo sounds alarm on T-Mobile over Elon Musk threat - TheStreet",
-            "sentiment": "NEGATIVE",
-            "score": 0.7781211137771606,
+            "score": 0.9509848356246948,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -165,17 +224,8 @@
         {
             "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B - TechCrunch",
             "sentiment": "POSITIVE",
-            "score": 0.7391887903213501,
+            "score": 0.7391878366470337,
             "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "California city hikes electric rates despite protests: \u2018Forced to pay this price no matter what\u2019 - New York Post",
-            "sentiment": "NEGATIVE",
-            "score": 0.7354640960693359,
-            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -183,7 +233,7 @@
         {
             "title": "Tale of Two Floridas: How the Sunshine State\u2019s Housing Markets Will Diverge in 2027 - Realtor.com",
             "sentiment": "POSITIVE",
-            "score": 0.8134196996688843,
+            "score": 0.8134186267852783,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -192,7 +242,7 @@
         {
             "title": "Jensen Huang lost his security clearance and is \u2018unlikely\u2019 to get it back, Trump official says - NBC News",
             "sentiment": "NEGATIVE",
-            "score": 0.719050407409668,
+            "score": 0.7190508246421814,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -209,42 +259,7 @@
         {
             "title": "Some New York bar, liquor store owners concerned about possible distribution monopoly - CBS News",
             "sentiment": "NEGATIVE",
-            "score": 0.9365637898445129,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Trump\u2019s full-throated support for Jensen Huang wavers amid congressional scrutiny - NBC News",
-            "sentiment": "NEGATIVE",
-            "score": 0.8919759392738342,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "eBay bans sale of AI toys following NBC News investigation - NBC News",
-            "sentiment": "NEGATIVE",
-            "score": 0.7175754308700562,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "With Oracle Stock Now Down 70% From Its Peak, Billionaire David Tepper\u2019s Q3 Bet Is Underwater - Barchart.com",
-            "sentiment": "NEGATIVE",
-            "score": 0.9103973507881165,
+            "score": 0.9365636706352234,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -253,7 +268,7 @@
         {
             "title": "US porch pirates swiped $7.7B in packages last year \u2014 how New Yorkers are fighting back before Christmas - New York Post",
             "sentiment": "NEGATIVE",
-            "score": 0.8022336959838867,
+            "score": 0.8022335171699524,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -263,51 +278,6 @@
             "title": "Bill Gates Drops Sobering Prediction About American Jobs - Yahoo Finance",
             "sentiment": "NEGATIVE",
             "score": 0.9252035617828369,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Berkshire Hathaway Busted for Gas Price Manipulation the Day Warren Buffet Died. - BIG by Matt Stoller",
-            "sentiment": "NEGATIVE",
-            "score": 0.7540368437767029,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Savannah firefighter disappears overboard on cruise during family Thanksgiving trip - WJCL",
-            "sentiment": "NEGATIVE",
-            "score": 0.7138397693634033,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Cold Exit for Santa Barbara\u2019s Cold Spring Tavern - The Santa Barbara Independent",
-            "sentiment": "NEGATIVE",
-            "score": 0.8279467821121216,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Major outdoor retailer to close all stores, exit an entire market in coming months - MassLive",
-            "sentiment": "NEGATIVE",
-            "score": 0.8320770263671875,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "The Federal Reserve has a new problem brewing in the bond market - TheStreet",
-            "sentiment": "NEGATIVE",
-            "score": 0.8615332245826721,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
