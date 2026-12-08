@@ -1,17 +1,91 @@
 {
-    "last_updated": "2026-12-08 18:30:46 UTC",
-    "total_articles": 25,
-    "bullish_articles": 5,
+    "last_updated": "2026-12-08 21:27:23 UTC",
+    "total_articles": 23,
+    "bullish_articles": 3,
     "bearish_articles": 20,
     "articles": [
         {
-            "title": "Famous Footwear parent to close 50 stores by year-end as sneaker demand slumps - Fox Business",
+            "title": "Stock Market Today: Dow off nearly 300 points, S&P 500 and Nasdaq lower as selloff in Nvidia, Tesla stocks hurt tech \u2014 live updates - MarketWatch",
             "sentiment": "NEGATIVE",
-            "score": 0.9647354483604431,
+            "score": 0.8689402937889099,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA",
+                "TSLA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "TSLA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.9321236610412598,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Live updates: Bitcoin buoyed by hopes for quantum-resistant plan - CoinDesk",
+            "sentiment": "NEGATIVE",
+            "score": 0.9672072529792786,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "NYC Schools Shut off AI Features in Google Search: \u2018We Are Taking a Stand\u2019 - The City Reporter",
+            "sentiment": "NEGATIVE",
+            "score": 0.9353755712509155,
+            "signal": "BEARISH",
+            "tickers": [
+                "GOOGL"
+            ],
+            "primary_ticker": "GOOGL",
+            "ticker_impacts": [
+                {
+                    "ticker": "GOOGL",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs - Bloomberg.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.931339681148529,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Oracle Stock Dips: What's Going On? - Benzinga",
@@ -40,10 +114,10 @@
             ]
         },
         {
-            "title": "Uncle Nearest whiskey founders charged in $250M fraud - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.8981297016143799,
-            "signal": "BEARISH",
+            "title": "Jane Street Invests an Additional $3 Billion in CoreWeave - Bloomberg",
+            "sentiment": "POSITIVE",
+            "score": 0.7108961343765259,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -107,32 +181,18 @@
             ]
         },
         {
-            "title": "Stocks Fluctuate as Nvidia Keeps Traders Cautious: Markets Wrap - Bloomberg.com",
+            "title": "Gold, silver retreat as U.S. payrolls unexpectedly decline - Kitco AM Report - Kitco",
             "sentiment": "NEGATIVE",
-            "score": 0.9531453251838684,
+            "score": 0.9736800193786621,
             "signal": "BEARISH",
-            "tickers": [
-                "NVDA",
-                "INTC"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                },
-                {
-                    "ticker": "INTC",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
-            "title": "Accenture Dismisses Americas CEO John Walsh Over Employee Relationship - WSJ",
+            "title": "Talmadge Memorial Bridge lane closure starts Monday as Savannah commuters brace for delays - WJCL",
             "sentiment": "NEGATIVE",
-            "score": 0.9130693078041077,
+            "score": 0.962213397026062,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -148,26 +208,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Amazon backs founder Jeff Bezos\u2019s Blue Origin at $140bn valuation - Financial Times",
-            "sentiment": "POSITIVE",
-            "score": 0.9079239368438721,
-            "signal": "BULLISH",
-            "tickers": [
-                "AMZN"
-            ],
-            "primary_ticker": "AMZN",
-            "ticker_impacts": [
-                {
-                    "ticker": "AMZN",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Nvidia shares fall 5% in pre-market trading after delay to quarterly report - Financial Times",
+            "title": "Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs - Yahoo Finance",
             "sentiment": "NEGATIVE",
-            "score": 0.971676230430603,
+            "score": 0.9680731892585754,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -182,36 +225,19 @@
             ]
         },
         {
-            "title": "Fed to return to hiking and signal more for 2027 - ing think",
-            "sentiment": "POSITIVE",
-            "score": 0.8634890913963318,
-            "signal": "BULLISH",
+            "title": "Bernstein Slashes Micron Rating, Sees Limited Upside From New Buybacks, Pricing - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.8313952684402466,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "December 6, 2026 - Letters from an American | Heather Cox Richardson | Substack",
+            "title": "Roscoe\u2019s House Of Chicken And Waffles Shuts Its Doors - Deadline",
             "sentiment": "NEGATIVE",
-            "score": 0.9356682896614075,
+            "score": 0.9140973091125488,
             "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "Michael Saylor Says Bitcoin Is \u2018Secure\u2019 From Quantum Threats For Now Even As Coinbase\u2019s Brian Armstrong Says Companies That Upgrade Fastest Will Win - Yahoo Finance",
-            "sentiment": "POSITIVE",
-            "score": 0.7168012261390686,
-            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -220,15 +246,6 @@
             "title": "Cobb County parking lot collapse: Cars go over edge after flooding - FOX 5 Atlanta",
             "sentiment": "NEGATIVE",
             "score": 0.9592413902282715,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Canned vegetable medley recalled nationwide over undeclared wheat allergen - Fox Business",
-            "sentiment": "NEGATIVE",
-            "score": 0.7383394241333008,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -278,24 +295,6 @@
             ]
         },
         {
-            "title": "Broadcom Stock Outlook Ahead of Earnings: Will it Rebound or Fall Further? - Benzinga",
-            "sentiment": "NEGATIVE",
-            "score": 0.9748198986053467,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Principal Financial Group hit by cyberattack, takes systems offline - BleepingComputer",
-            "sentiment": "NEGATIVE",
-            "score": 0.9695595502853394,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Rigetti (RGTI) and Quantinuum (QNT) Win UK Contracts as Britain Unveils \u00a3140 Million Quantum Push - TipRanks",
             "sentiment": "POSITIVE",
             "score": 0.8819268941879272,
@@ -317,15 +316,6 @@
                     "relevance": "high"
                 }
             ]
-        },
-        {
-            "title": "Chinese Boss Says AI Will Replace Over 40 Percent of All Jobs - Futurism",
-            "sentiment": "NEGATIVE",
-            "score": 0.9578619003295898,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
         }
     ]
 }
