@@ -1,17 +1,43 @@
 {
-    "last_updated": "2026-12-08 15:27:44 UTC",
-    "total_articles": 24,
-    "bullish_articles": 1,
-    "bearish_articles": 23,
+    "last_updated": "2026-12-08 18:30:46 UTC",
+    "total_articles": 25,
+    "bullish_articles": 5,
+    "bearish_articles": 20,
     "articles": [
         {
-            "title": "Stock market today: Nasdaq, S&P 500, and Dow slide as chip stocks fall, bitcoin stabilizes - Yahoo Finance",
+            "title": "Famous Footwear parent to close 50 stores by year-end as sneaker demand slumps - Fox Business",
             "sentiment": "NEGATIVE",
-            "score": 0.9695978760719299,
+            "score": 0.9647354483604431,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "Oracle Stock Dips: What's Going On? - Benzinga",
+            "sentiment": "NEGATIVE",
+            "score": 0.9746818542480469,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Tesla and SpaceX call off merger talks after failing to agree to terms - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9452066421508789,
+            "signal": "BEARISH",
+            "tickers": [
+                "TSLA"
+            ],
+            "primary_ticker": "TSLA",
+            "ticker_impacts": [
+                {
+                    "ticker": "TSLA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Uncle Nearest whiskey founders charged in $250M fraud - CNBC",
@@ -30,23 +56,6 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Tesla and SpaceX end talks over merger that would\u2019ve resulted in largest deal ever - NBC News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9495149850845337,
-            "signal": "BEARISH",
-            "tickers": [
-                "TSLA"
-            ],
-            "primary_ticker": "TSLA",
-            "ticker_impacts": [
-                {
-                    "ticker": "TSLA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
         },
         {
             "title": "South Korean battery maker LG Energy Solution resumes production following cyberattack - AP News",
@@ -98,32 +107,32 @@
             ]
         },
         {
-            "title": "Tesla, SpaceX, Nvidia, Sandisk, Palo Alto, IonQ, and More Stocks That Explain Today\u2019s Market - Barron's",
+            "title": "Stocks Fluctuate as Nvidia Keeps Traders Cautious: Markets Wrap - Bloomberg.com",
             "sentiment": "NEGATIVE",
-            "score": 0.7485904097557068,
+            "score": 0.9531453251838684,
             "signal": "BEARISH",
             "tickers": [
-                "TSLA",
-                "NVDA"
+                "NVDA",
+                "INTC"
             ],
-            "primary_ticker": "TSLA",
+            "primary_ticker": "NVDA",
             "ticker_impacts": [
-                {
-                    "ticker": "TSLA",
-                    "impact": "negative",
-                    "relevance": "high"
-                },
                 {
                     "ticker": "NVDA",
                     "impact": "negative",
                     "relevance": "high"
+                },
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
                 }
             ]
         },
         {
-            "title": "Accenture Terminates Americas CEO Over Personal Relationship - Bloomberg",
+            "title": "Accenture Dismisses Americas CEO John Walsh Over Employee Relationship - WSJ",
             "sentiment": "NEGATIVE",
-            "score": 0.8689793348312378,
+            "score": 0.9130693078041077,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -133,15 +142,6 @@
             "title": "China signals loose fiscal policy for 2027 - Financial Times",
             "sentiment": "NEGATIVE",
             "score": 0.8769943714141846,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "North Carolina HOA jacks up fees to $2,500 a month as fed up homeowners fear losing their houses - Fox News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9100030064582825,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -182,6 +182,15 @@
             ]
         },
         {
+            "title": "Fed to return to hiking and signal more for 2027 - ing think",
+            "sentiment": "POSITIVE",
+            "score": 0.8634890913963318,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "December 6, 2026 - Letters from an American | Heather Cox Richardson | Substack",
             "sentiment": "NEGATIVE",
             "score": 0.9356682896614075,
@@ -199,39 +208,10 @@
             ]
         },
         {
-            "title": "AI Computing Neoclouds Set to Spend 40% Less on Data Center Woes - Bloomberg.com",
-            "sentiment": "NEGATIVE",
-            "score": 0.8900861740112305,
-            "signal": "BEARISH",
-            "tickers": [
-                "META",
-                "INTC",
-                "MSFT"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "META",
-                    "impact": "negative",
-                    "relevance": "medium"
-                },
-                {
-                    "ticker": "INTC",
-                    "impact": "negative",
-                    "relevance": "medium"
-                },
-                {
-                    "ticker": "MSFT",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "FACT FOCUS: Trump claims there \u2018is no real inflation,\u2019 demands Fed cut rates - AP News",
-            "sentiment": "NEGATIVE",
-            "score": 0.7352617979049683,
-            "signal": "BEARISH",
+            "title": "Michael Saylor Says Bitcoin Is \u2018Secure\u2019 From Quantum Threats For Now Even As Coinbase\u2019s Brian Armstrong Says Companies That Upgrade Fastest Will Win - Yahoo Finance",
+            "sentiment": "POSITIVE",
+            "score": 0.7168012261390686,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -255,10 +235,10 @@
             "ticker_impacts": []
         },
         {
-            "title": "Famed Roscoe's Chicken and Waffles suspends all California operations - USA Today",
-            "sentiment": "NEGATIVE",
-            "score": 0.9405044913291931,
-            "signal": "BEARISH",
+            "title": "Trump Says US Economy Needs \u2018A Giant Rate Cut\u2019 \u2013 But Markets See Another Fed Hike Coming This Week - Yahoo Finance",
+            "sentiment": "POSITIVE",
+            "score": 0.730169415473938,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -307,18 +287,41 @@
             "ticker_impacts": []
         },
         {
-            "title": "Chinese Boss Says AI Will Replace Over 40 Percent of All Jobs - Futurism",
+            "title": "Principal Financial Group hit by cyberattack, takes systems offline - BleepingComputer",
             "sentiment": "NEGATIVE",
-            "score": 0.9578619003295898,
+            "score": 0.9695595502853394,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Mayor Johnson points to ferries as bridge closures begin - WJCL",
+            "title": "Rigetti (RGTI) and Quantinuum (QNT) Win UK Contracts as Britain Unveils \u00a3140 Million Quantum Push - TipRanks",
+            "sentiment": "POSITIVE",
+            "score": 0.8819268941879272,
+            "signal": "BULLISH",
+            "tickers": [
+                "QNT",
+                "RGTI"
+            ],
+            "primary_ticker": "QNT",
+            "ticker_impacts": [
+                {
+                    "ticker": "QNT",
+                    "impact": "positive",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "RGTI",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Chinese Boss Says AI Will Replace Over 40 Percent of All Jobs - Futurism",
             "sentiment": "NEGATIVE",
-            "score": 0.7342438101768494,
+            "score": 0.9578619003295898,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
