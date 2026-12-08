@@ -1,7 +1,7 @@
 {
-    "last_updated": "2026-12-08 03:30:55 UTC",
-    "total_articles": 28,
-    "bullish_articles": 3,
+    "last_updated": "2026-12-08 06:37:26 UTC",
+    "total_articles": 27,
+    "bullish_articles": 2,
     "bearish_articles": 25,
     "articles": [
         {
@@ -14,9 +14,68 @@
             "ticker_impacts": []
         },
         {
+            "title": "LG Energy Suspends Global Battery Output After Cyberattack - Bloomberg",
+            "sentiment": "NEGATIVE",
+            "score": 0.9597821235656738,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap - Bloomberg",
+            "sentiment": "NEGATIVE",
+            "score": 0.949182391166687,
+            "signal": "BEARISH",
+            "tickers": [
+                "INTC",
+                "NVDA"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                },
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Goodwill stores across metro area temporarily close Sunday - KGW",
+            "sentiment": "NEGATIVE",
+            "score": 0.9648221731185913,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Trump Says US Economy Needs \u2018A Giant Rate Cut\u2019 \u2013 But Markets See Another Fed Hike Coming This Week - Yahoo Finance",
+            "sentiment": "POSITIVE",
+            "score": 0.7301696538925171,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Waymo\u2019s Robotaxi Rollout Is Losing Momentum - WSJ",
+            "sentiment": "NEGATIVE",
+            "score": 0.9471381306648254,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Nvidia CEO Jensen Huang showed \"complete disregard for U.S. security interests,\" lawmaker says - CBS News",
             "sentiment": "NEGATIVE",
-            "score": 0.8422155976295471,
+            "score": 0.8422156572341919,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -33,7 +92,7 @@
         {
             "title": "\u201890% safety company\u2019: Flying car CEO touts $1B in pre-orders and weighs in on Tesla\u2019s Roadster - Fox Business",
             "sentiment": "NEGATIVE",
-            "score": 0.8529658913612366,
+            "score": 0.8529660701751709,
             "signal": "BEARISH",
             "tickers": [
                 "TSLA"
@@ -48,27 +107,26 @@
             ]
         },
         {
-            "title": "Trump calls for \u2018giant\u2019 rate cut ahead of Federal Reserve meeting - Al Jazeera",
-            "sentiment": "POSITIVE",
-            "score": 0.9339617490768433,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation - TechCrunch",
+            "title": "NSA is weighing restrictions on AI-powered cryptography work - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.7616890072822571,
+            "score": 0.8487708568572998,
             "signal": "BEARISH",
-            "tickers": [],
+            "tickers": [
+                "GOOGL"
+            ],
             "primary_ticker": null,
-            "ticker_impacts": []
+            "ticker_impacts": [
+                {
+                    "ticker": "GOOGL",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
         },
         {
-            "title": "Bitcoin Rebounds After AI Encryption Scare\u2014With a Boost From Elon Musk - Barron's",
+            "title": "Elon Musk\u2019s Feud With Bill Gates Heats Up Again Over Disputes About USAID - Forbes",
             "sentiment": "NEGATIVE",
-            "score": 0.9703080654144287,
+            "score": 0.7128267288208008,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -77,7 +135,7 @@
         {
             "title": "'The bubble is not bursting, it's deflating': Wall Street strategists weigh in on a volatile AI trade - Yahoo Finance",
             "sentiment": "NEGATIVE",
-            "score": 0.7455867528915405,
+            "score": 0.7455865144729614,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -93,23 +151,6 @@
             "ticker_impacts": []
         },
         {
-            "title": "Peak fear: Bitcoin (BTC) VIX, BVIV, hit record high this week - CoinDesk",
-            "sentiment": "POSITIVE",
-            "score": 0.9240664839744568,
-            "signal": "BULLISH",
-            "tickers": [
-                "BTC"
-            ],
-            "primary_ticker": "BTC",
-            "ticker_impacts": [
-                {
-                    "ticker": "BTC",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
             "title": "Water main break impacting Mon Valley - WTAE",
             "sentiment": "NEGATIVE",
             "score": 0.963191568851471,
@@ -119,26 +160,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Gates-Musk feud erupts over DOGE cuts to USAID, media funding - Fox Business",
-            "sentiment": "NEGATIVE",
-            "score": 0.9343864917755127,
-            "signal": "BEARISH",
-            "tickers": [
-                "TSLA"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "TSLA",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
             "title": "Bill clamping down on chipmaking equipment could slip to next year, senator says - Politico",
             "sentiment": "NEGATIVE",
-            "score": 0.9298930764198303,
+            "score": 0.9298929572105408,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -154,27 +178,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "America must not turn its chip controls on allies - Financial Times",
-            "sentiment": "NEGATIVE",
-            "score": 0.8493112325668335,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Illinois Dealership Group's Hidden Fees and Unwanted Add-Ons Trigger $19.6 Million in Customer Refunds - Yahoo",
             "sentiment": "NEGATIVE",
-            "score": 0.8618698716163635,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "StanChart suffers digital outage while upgrading security systems - Financial Times",
-            "sentiment": "NEGATIVE",
-            "score": 0.9503582715988159,
+            "score": 0.8618699908256531,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -183,7 +189,7 @@
         {
             "title": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil - Bloomberg.com",
             "sentiment": "POSITIVE",
-            "score": 0.8721914887428284,
+            "score": 0.872191309928894,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -192,16 +198,7 @@
         {
             "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout - Axios",
             "sentiment": "NEGATIVE",
-            "score": 0.8999042510986328,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Ranked: The Best and Worst Degrees for Finding a Job - Visual Capitalist",
-            "sentiment": "NEGATIVE",
-            "score": 0.8821347951889038,
+            "score": 0.899904191493988,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -210,7 +207,7 @@
         {
             "title": "Mercedes rules out closing German factories after deal with unions - POLITICO.eu",
             "sentiment": "NEGATIVE",
-            "score": 0.8410387635231018,
+            "score": 0.8410384058952332,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -228,7 +225,7 @@
         {
             "title": "Trump Snaps At One Of His Favourite Press Targets In Bizarre Exchange - HuffPost UK",
             "sentiment": "NEGATIVE",
-            "score": 0.7499925494194031,
+            "score": 0.7499922513961792,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -245,7 +242,7 @@
         {
             "title": "Mayor Johnson points to ferries as bridge closures begin - WJCL",
             "sentiment": "NEGATIVE",
-            "score": 0.7342438101768494,
+            "score": 0.7342433333396912,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -261,9 +258,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Roscoe's House of Chicken 'N Waffles suspends all operations - cbs8.com",
+            "title": "Standard Chartered Suffers Widespread Digital Banking Outage - Bloomberg.com",
             "sentiment": "NEGATIVE",
-            "score": 0.9320374131202698,
+            "score": 0.9664146900177002,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -281,28 +278,20 @@
         {
             "title": "Jobs report shakes up 2027 Fed rate bets - TheStreet",
             "sentiment": "NEGATIVE",
-            "score": 0.7776639461517334,
+            "score": 0.7776636481285095,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Families who can't sleep near a New Jersey data center are now suing Microsoft - TechSpot",
+            "title": "A \u2018statewide level of concern\u2019 after Portland senior living facility closes - Oregon Public Broadcasting - OPB",
             "sentiment": "NEGATIVE",
-            "score": 0.8620924949645996,
+            "score": 0.9499151706695557,
             "signal": "BEARISH",
-            "tickers": [
-                "MSFT"
-            ],
-            "primary_ticker": "MSFT",
-            "ticker_impacts": [
-                {
-                    "ticker": "MSFT",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         }
     ]
 }
