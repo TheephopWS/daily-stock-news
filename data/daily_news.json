@@ -1,13 +1,89 @@
 {
-    "last_updated": "2026-12-08 12:33:13 UTC",
-    "total_articles": 28,
-    "bullish_articles": 2,
-    "bearish_articles": 26,
+    "last_updated": "2026-12-08 15:27:44 UTC",
+    "total_articles": 24,
+    "bullish_articles": 1,
+    "bearish_articles": 23,
     "articles": [
         {
-            "title": "Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs - Yahoo Finance",
+            "title": "Stock market today: Nasdaq, S&P 500, and Dow slide as chip stocks fall, bitcoin stabilizes - Yahoo Finance",
             "sentiment": "NEGATIVE",
-            "score": 0.9680731892585754,
+            "score": 0.9695978760719299,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Uncle Nearest whiskey founders charged in $250M fraud - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.8981297016143799,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Cybersecurity Bucks Nasdaq Sell-Off But IT Budget Questions Loom - Investor's Business Daily",
+            "sentiment": "NEGATIVE",
+            "score": 0.9698981046676636,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Tesla and SpaceX end talks over merger that would\u2019ve resulted in largest deal ever - NBC News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9495149850845337,
+            "signal": "BEARISH",
+            "tickers": [
+                "TSLA"
+            ],
+            "primary_ticker": "TSLA",
+            "ticker_impacts": [
+                {
+                    "ticker": "TSLA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "South Korean battery maker LG Energy Solution resumes production following cyberattack - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9617099165916443,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Jamie Dimon warns of '10 times more errors' as companies race to counter AI threats - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.8792526721954346,
+            "signal": "BEARISH",
+            "tickers": [
+                "INTC",
+                "JPM"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                },
+                {
+                    "ticker": "JPM",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus - WSJ",
+            "sentiment": "NEGATIVE",
+            "score": 0.8803927898406982,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -22,24 +98,125 @@
             ]
         },
         {
-            "title": "AI Computing Neoclouds Set to Spend 40% Less on Data Center Woes - Bloomberg.com",
+            "title": "Tesla, SpaceX, Nvidia, Sandisk, Palo Alto, IonQ, and More Stocks That Explain Today\u2019s Market - Barron's",
             "sentiment": "NEGATIVE",
-            "score": 0.8900863528251648,
+            "score": 0.7485904097557068,
             "signal": "BEARISH",
             "tickers": [
-                "INTC",
+                "TSLA",
+                "NVDA"
+            ],
+            "primary_ticker": "TSLA",
+            "ticker_impacts": [
+                {
+                    "ticker": "TSLA",
+                    "impact": "negative",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Accenture Terminates Americas CEO Over Personal Relationship - Bloomberg",
+            "sentiment": "NEGATIVE",
+            "score": 0.8689793348312378,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "China signals loose fiscal policy for 2027 - Financial Times",
+            "sentiment": "NEGATIVE",
+            "score": 0.8769943714141846,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "North Carolina HOA jacks up fees to $2,500 a month as fed up homeowners fear losing their houses - Fox News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9100030064582825,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Amazon backs founder Jeff Bezos\u2019s Blue Origin at $140bn valuation - Financial Times",
+            "sentiment": "POSITIVE",
+            "score": 0.9079239368438721,
+            "signal": "BULLISH",
+            "tickers": [
+                "AMZN"
+            ],
+            "primary_ticker": "AMZN",
+            "ticker_impacts": [
+                {
+                    "ticker": "AMZN",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Nvidia shares fall 5% in pre-market trading after delay to quarterly report - Financial Times",
+            "sentiment": "NEGATIVE",
+            "score": 0.971676230430603,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "December 6, 2026 - Letters from an American | Heather Cox Richardson | Substack",
+            "sentiment": "NEGATIVE",
+            "score": 0.9356682896614075,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "AI Computing Neoclouds Set to Spend 40% Less on Data Center Woes - Bloomberg.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.8900861740112305,
+            "signal": "BEARISH",
+            "tickers": [
                 "META",
+                "INTC",
                 "MSFT"
             ],
             "primary_ticker": null,
             "ticker_impacts": [
                 {
-                    "ticker": "INTC",
+                    "ticker": "META",
                     "impact": "negative",
                     "relevance": "medium"
                 },
                 {
-                    "ticker": "META",
+                    "ticker": "INTC",
                     "impact": "negative",
                     "relevance": "medium"
                 },
@@ -51,36 +228,18 @@
             ]
         },
         {
-            "title": "Asia stocks subdued amid AI, Fed rate concerns; Taiwan underperforms - Investing.com",
-            "sentiment": "NEGATIVE",
-            "score": 0.7860096096992493,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Roscoe\u2019s House Of Chicken And Waffles Shuts Its Doors - Deadline",
-            "sentiment": "NEGATIVE",
-            "score": 0.9140973091125488,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "FACT FOCUS: Trump claims there \u2018is no real inflation,\u2019 demands Fed cut rates - AP News",
             "sentiment": "NEGATIVE",
-            "score": 0.7352614402770996,
+            "score": 0.7352617979049683,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "LG Energy Suspends Global Battery Output After Cyberattack - Bloomberg",
+            "title": "Cobb County parking lot collapse: Cars go over edge after flooding - FOX 5 Atlanta",
             "sentiment": "NEGATIVE",
-            "score": 0.9597821235656738,
+            "score": 0.9592413902282715,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -89,73 +248,37 @@
         {
             "title": "Canned vegetable medley recalled nationwide over undeclared wheat allergen - Fox Business",
             "sentiment": "NEGATIVE",
-            "score": 0.738338828086853,
+            "score": 0.7383394241333008,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Goodwill stores across metro area temporarily close Sunday - KGW",
+            "title": "Famed Roscoe's Chicken and Waffles suspends all California operations - USA Today",
             "sentiment": "NEGATIVE",
-            "score": 0.9648221731185913,
+            "score": 0.9405044913291931,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates - CNBC",
+            "title": "Nvidia CEO Jensen Huang showed \"complete disregard for U.S. security interests,\" lawmaker says - CBS News",
             "sentiment": "NEGATIVE",
-            "score": 0.9273932576179504,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Waymo\u2019s Robotaxi Rollout Is Losing Momentum - WSJ",
-            "sentiment": "NEGATIVE",
-            "score": 0.9705334901809692,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Wall Street is worried the Fed is about to wreck the economy because it's relying on old data - Fortune",
-            "sentiment": "NEGATIVE",
-            "score": 0.9416521191596985,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "NSA is weighing restrictions on AI-powered cryptography work - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.848770797252655,
+            "score": 0.8422155976295471,
             "signal": "BEARISH",
             "tickers": [
-                "GOOGL"
+                "NVDA"
             ],
-            "primary_ticker": null,
+            "primary_ticker": "NVDA",
             "ticker_impacts": [
                 {
-                    "ticker": "GOOGL",
+                    "ticker": "NVDA",
                     "impact": "negative",
-                    "relevance": "medium"
+                    "relevance": "high"
                 }
             ]
-        },
-        {
-            "title": "Elon Musk\u2019s Feud With Bill Gates Heats Up Again Over Disputes About USAID - Forbes",
-            "sentiment": "NEGATIVE",
-            "score": 0.712826669216156,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
         },
         {
             "title": "Hassett: Low jobs numbers attributed to reductions in jobs of \u2018illegal immigrants,\u2019 federal employees - The Hill",
@@ -175,143 +298,28 @@
             ]
         },
         {
-            "title": "Principal Financial Group hit by cyberattack, takes systems offline - BleepingComputer",
+            "title": "Broadcom Stock Outlook Ahead of Earnings: Will it Rebound or Fall Further? - Benzinga",
             "sentiment": "NEGATIVE",
-            "score": 0.9695595502853394,
+            "score": 0.9748198986053467,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Water main break impacting Mon Valley - WTAE",
+            "title": "Chinese Boss Says AI Will Replace Over 40 Percent of All Jobs - Futurism",
             "sentiment": "NEGATIVE",
-            "score": 0.963191568851471,
+            "score": 0.9578619003295898,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Major cruise line abruptly cancels upcoming sailing due to security concerns - Fox News",
-            "sentiment": "NEGATIVE",
-            "score": 0.967549204826355,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Bill clamping down on chipmaking equipment could slip to next year, senator says - Politico",
-            "sentiment": "NEGATIVE",
-            "score": 0.9298929572105408,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Trump Media\u2019s week-old loans from the president\u2019s crypto allies are already under strain - Citation Needed by Molly White",
-            "sentiment": "NEGATIVE",
-            "score": 0.9452826976776123,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil - Bloomberg.com",
-            "sentiment": "POSITIVE",
-            "score": 0.8721914291381836,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.8622252345085144,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Mercedes rules out closing German factories after deal with unions - POLITICO.eu",
-            "sentiment": "NEGATIVE",
-            "score": 0.8410385847091675,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "They'll do anything to keep their 3% mortgage - USA Today",
-            "sentiment": "NEGATIVE",
-            "score": 0.953411340713501,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Trump Snaps At One Of His Favourite Press Targets In Bizarre Exchange - HuffPost UK",
-            "sentiment": "NEGATIVE",
-            "score": 0.7499927878379822,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
         },
         {
             "title": "Mayor Johnson points to ferries as bridge closures begin - WJCL",
             "sentiment": "NEGATIVE",
-            "score": 0.7342444062232971,
+            "score": 0.7342438101768494,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "\u2018Buying a fire extinguisher from the arsonists\u2019: Bankers fume about Big Tech\u2019s AI risk - Financial Times",
-            "sentiment": "NEGATIVE",
-            "score": 0.9492942690849304,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "MIT scientists reveal the hidden death toll of America\u2019s data centers - Science Daily",
-            "sentiment": "NEGATIVE",
-            "score": 0.7767557501792908,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "If Quantum Computers Break Encryption, What Happens to Bitcoin? - Yahoo Finance",
-            "sentiment": "POSITIVE",
-            "score": 0.7457332611083984,
-            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
