@@ -1,27 +1,53 @@
 {
-    "last_updated": "2026-12-08 21:27:23 UTC",
-    "total_articles": 23,
+    "last_updated": "2026-12-09 00:45:25 UTC",
+    "total_articles": 17,
     "bullish_articles": 3,
-    "bearish_articles": 20,
+    "bearish_articles": 14,
     "articles": [
+        {
+            "title": "Coinbase, BlackRock Back Push to Fortify Bitcoin\u2019s Tech Defense - Bloomberg.com",
+            "sentiment": "POSITIVE",
+            "score": 0.7035608887672424,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
         {
             "title": "Stock Market Today: Dow off nearly 300 points, S&P 500 and Nasdaq lower as selloff in Nvidia, Tesla stocks hurt tech \u2014 live updates - MarketWatch",
             "sentiment": "NEGATIVE",
             "score": 0.8689402937889099,
             "signal": "BEARISH",
             "tickers": [
-                "NVDA",
-                "TSLA"
+                "TSLA",
+                "NVDA"
+            ],
+            "primary_ticker": "TSLA",
+            "ticker_impacts": [
+                {
+                    "ticker": "TSLA",
+                    "impact": "negative",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang\u2019s Return - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.9722742438316345,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
             ],
             "primary_ticker": "NVDA",
             "ticker_impacts": [
                 {
                     "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                },
-                {
-                    "ticker": "TSLA",
                     "impact": "negative",
                     "relevance": "high"
                 }
@@ -30,7 +56,7 @@
         {
             "title": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms - Yahoo Finance",
             "sentiment": "NEGATIVE",
-            "score": 0.9321236610412598,
+            "score": 0.932123601436615,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -45,35 +71,18 @@
             ]
         },
         {
-            "title": "Live updates: Bitcoin buoyed by hopes for quantum-resistant plan - CoinDesk",
+            "title": "Why oil prices have plunged 20% while the Strait of Hormuz is still blocked - Business Insider",
             "sentiment": "NEGATIVE",
-            "score": 0.9672072529792786,
+            "score": 0.8555001020431519,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "NYC Schools Shut off AI Features in Google Search: \u2018We Are Taking a Stand\u2019 - The City Reporter",
+            "title": "Nvidia stock nears 100-200-day death cross, oversold territory (NVDA:NASDAQ) - Seeking Alpha",
             "sentiment": "NEGATIVE",
-            "score": 0.9353755712509155,
-            "signal": "BEARISH",
-            "tickers": [
-                "GOOGL"
-            ],
-            "primary_ticker": "GOOGL",
-            "ticker_impacts": [
-                {
-                    "ticker": "GOOGL",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs - Bloomberg.com",
-            "sentiment": "NEGATIVE",
-            "score": 0.931339681148529,
+            "score": 0.9684154987335205,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -86,15 +95,6 @@
                     "relevance": "high"
                 }
             ]
-        },
-        {
-            "title": "Oracle Stock Dips: What's Going On? - Benzinga",
-            "sentiment": "NEGATIVE",
-            "score": 0.9746818542480469,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
         },
         {
             "title": "Tesla and SpaceX call off merger talks after failing to agree to terms - AP News",
@@ -116,75 +116,8 @@
         {
             "title": "Jane Street Invests an Additional $3 Billion in CoreWeave - Bloomberg",
             "sentiment": "POSITIVE",
-            "score": 0.7108961343765259,
+            "score": 0.7108957171440125,
             "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Cybersecurity Bucks Nasdaq Sell-Off But IT Budget Questions Loom - Investor's Business Daily",
-            "sentiment": "NEGATIVE",
-            "score": 0.9698981046676636,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "South Korean battery maker LG Energy Solution resumes production following cyberattack - AP News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9617099165916443,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Jamie Dimon warns of '10 times more errors' as companies race to counter AI threats - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.8792526721954346,
-            "signal": "BEARISH",
-            "tickers": [
-                "INTC",
-                "JPM"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "INTC",
-                    "impact": "negative",
-                    "relevance": "medium"
-                },
-                {
-                    "ticker": "JPM",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus - WSJ",
-            "sentiment": "NEGATIVE",
-            "score": 0.8803927898406982,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Gold, silver retreat as U.S. payrolls unexpectedly decline - Kitco AM Report - Kitco",
-            "sentiment": "NEGATIVE",
-            "score": 0.9736800193786621,
-            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -201,16 +134,16 @@
         {
             "title": "China signals loose fiscal policy for 2027 - Financial Times",
             "sentiment": "NEGATIVE",
-            "score": 0.8769943714141846,
+            "score": 0.876994788646698,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs - Yahoo Finance",
+            "title": "Nvidia shares fall 5% in pre-market trading after delay to quarterly report - Financial Times",
             "sentiment": "NEGATIVE",
-            "score": 0.9680731892585754,
+            "score": 0.971676230430603,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -225,18 +158,38 @@
             ]
         },
         {
-            "title": "Bernstein Slashes Micron Rating, Sees Limited Upside From New Buybacks, Pricing - Yahoo Finance",
+            "title": "Data Center Fears Spur 40% Cut to Neocloud Spending Outlook - Bloomberg.com",
             "sentiment": "NEGATIVE",
-            "score": 0.8313952684402466,
+            "score": 0.959609866142273,
             "signal": "BEARISH",
-            "tickers": [],
+            "tickers": [
+                "META",
+                "INTC",
+                "MSFT"
+            ],
             "primary_ticker": null,
-            "ticker_impacts": []
+            "ticker_impacts": [
+                {
+                    "ticker": "META",
+                    "impact": "negative",
+                    "relevance": "medium"
+                },
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                },
+                {
+                    "ticker": "MSFT",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
         },
         {
             "title": "Roscoe\u2019s House Of Chicken And Waffles Shuts Its Doors - Deadline",
             "sentiment": "NEGATIVE",
-            "score": 0.9140973091125488,
+            "score": 0.9140974283218384,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -245,35 +198,26 @@
         {
             "title": "Cobb County parking lot collapse: Cars go over edge after flooding - FOX 5 Atlanta",
             "sentiment": "NEGATIVE",
-            "score": 0.9592413902282715,
+            "score": 0.959241509437561,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Trump Says US Economy Needs \u2018A Giant Rate Cut\u2019 \u2013 But Markets See Another Fed Hike Coming This Week - Yahoo Finance",
-            "sentiment": "POSITIVE",
-            "score": 0.730169415473938,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Nvidia CEO Jensen Huang showed \"complete disregard for U.S. security interests,\" lawmaker says - CBS News",
+            "title": "NSA is weighing restrictions on AI-powered cryptography work - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.8422155976295471,
+            "score": 0.8487708568572998,
             "signal": "BEARISH",
             "tickers": [
-                "NVDA"
+                "GOOGL"
             ],
-            "primary_ticker": "NVDA",
+            "primary_ticker": null,
             "ticker_impacts": [
                 {
-                    "ticker": "NVDA",
+                    "ticker": "GOOGL",
                     "impact": "negative",
-                    "relevance": "high"
+                    "relevance": "medium"
                 }
             ]
         },
@@ -297,7 +241,7 @@
         {
             "title": "Rigetti (RGTI) and Quantinuum (QNT) Win UK Contracts as Britain Unveils \u00a3140 Million Quantum Push - TipRanks",
             "sentiment": "POSITIVE",
-            "score": 0.8819268941879272,
+            "score": 0.8819267749786377,
             "signal": "BULLISH",
             "tickers": [
                 "QNT",
