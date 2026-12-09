@@ -1,22 +1,36 @@
 {
-    "last_updated": "2026-12-09 03:35:17 UTC",
-    "total_articles": 17,
+    "last_updated": "2026-12-09 06:44:06 UTC",
+    "total_articles": 19,
     "bullish_articles": 2,
-    "bearish_articles": 15,
+    "bearish_articles": 17,
     "articles": [
         {
-            "title": "He spent 4 decades climbing Accenture's career ladder. Then he got fired. - Business Insider",
+            "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.8016349077224731,
+            "score": 0.9729748964309692,
             "signal": "BEARISH",
-            "tickers": [],
+            "tickers": [
+                "TSLA",
+                "NVDA"
+            ],
             "primary_ticker": null,
-            "ticker_impacts": []
+            "ticker_impacts": [
+                {
+                    "ticker": "TSLA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                },
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
         },
         {
-            "title": "Nvidia\u2019s stock drops as 10-Q delay raises fresh questions for investors - MarketWatch",
+            "title": "Exclusive / Nvidia races to meet earnings report deadline as directors mull further delay - Semafor",
             "sentiment": "NEGATIVE",
-            "score": 0.9336205720901489,
+            "score": 0.8971620798110962,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -31,30 +45,24 @@
             ]
         },
         {
-            "title": "Consumers expect inflation to ease, but another concern is growing - Fox Business",
+            "title": "He spent 4 decades climbing Accenture's career ladder. Then he got fired. - Business Insider",
             "sentiment": "NEGATIVE",
-            "score": 0.9585991501808167,
+            "score": 0.8016342520713806,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Stock Market Today: Dow off nearly 300 points, S&P 500 and Nasdaq lower as selloff in Nvidia, Tesla stocks hurt tech \u2014 live updates - MarketWatch",
+            "title": "Tesla and SpaceX end talks over merger that would\u2019ve resulted in largest deal ever - NBC News",
             "sentiment": "NEGATIVE",
-            "score": 0.8689402937889099,
+            "score": 0.9495148658752441,
             "signal": "BEARISH",
             "tickers": [
-                "NVDA",
                 "TSLA"
             ],
-            "primary_ticker": "NVDA",
+            "primary_ticker": "TSLA",
             "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                },
                 {
                     "ticker": "TSLA",
                     "impact": "negative",
@@ -63,9 +71,36 @@
             ]
         },
         {
-            "title": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms - Yahoo Finance",
+            "title": "Lower East Side salon owner: Attack followed anti-Asian rant - ABC7 New York",
             "sentiment": "NEGATIVE",
-            "score": 0.9321236610412598,
+            "score": 0.9458821415901184,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "State Department payment tool shuts down after hack, sources say - NBC News",
+            "sentiment": "NEGATIVE",
+            "score": 0.7910357117652893,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Consumers expect inflation to ease, but another concern is growing - Fox Business",
+            "sentiment": "NEGATIVE",
+            "score": 0.9585990309715271,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang\u2019s Return - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.972274124622345,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -82,37 +117,20 @@
         {
             "title": "Why oil prices have plunged 20% while the Strait of Hormuz is still blocked - Business Insider",
             "sentiment": "NEGATIVE",
-            "score": 0.8555005192756653,
+            "score": 0.8555002212524414,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot - TechCrunch",
+            "title": "Report: Cyberattack forces Des Moines-based Principal Financial Group to take systems offline - WHO13.com",
             "sentiment": "NEGATIVE",
-            "score": 0.9698487520217896,
+            "score": 0.891006588935852,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs - Bloomberg.com",
-            "sentiment": "NEGATIVE",
-            "score": 0.931339681148529,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
         },
         {
             "title": "White House struggles to figure out what to say about Trump\u2019s ugly record on jobs - Yahoo Finance",
@@ -126,7 +144,7 @@
         {
             "title": "Jane Street Invests an Additional $3 Billion in CoreWeave - Bloomberg",
             "sentiment": "POSITIVE",
-            "score": 0.7108961343765259,
+            "score": 0.7108941674232483,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -153,7 +171,7 @@
         {
             "title": "\u2018Putting the business on ice\u2019: Looming federal ban on intoxicating THC drinks trumps Delaware law, retailers begin clearing shelves - WHYY",
             "sentiment": "NEGATIVE",
-            "score": 0.7742533683776855,
+            "score": 0.7742526531219482,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -165,19 +183,19 @@
             "score": 0.959609866142273,
             "signal": "BEARISH",
             "tickers": [
-                "MSFT",
                 "META",
+                "MSFT",
                 "INTC"
             ],
             "primary_ticker": null,
             "ticker_impacts": [
                 {
-                    "ticker": "MSFT",
+                    "ticker": "META",
                     "impact": "negative",
                     "relevance": "medium"
                 },
                 {
-                    "ticker": "META",
+                    "ticker": "MSFT",
                     "impact": "negative",
                     "relevance": "medium"
                 },
@@ -200,7 +218,7 @@
         {
             "title": "Trump calls for \u2018giant\u2019 rate cut ahead of Federal Reserve meeting - Al Jazeera",
             "sentiment": "POSITIVE",
-            "score": 0.9339617490768433,
+            "score": 0.9339615106582642,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -209,7 +227,7 @@
         {
             "title": "Blanche says there is no evidence Huang or Nvidia broke laws as lawmakers continue to cast doubts over the company - CNN",
             "sentiment": "NEGATIVE",
-            "score": 0.8089174032211304,
+            "score": 0.8089178204536438,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
