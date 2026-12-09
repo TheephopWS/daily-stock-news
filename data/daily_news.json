@@ -1,13 +1,30 @@
 {
-    "last_updated": "2026-12-09 06:44:06 UTC",
-    "total_articles": 19,
-    "bullish_articles": 2,
+    "last_updated": "2026-12-09 09:33:23 UTC",
+    "total_articles": 20,
+    "bullish_articles": 3,
     "bearish_articles": 17,
     "articles": [
         {
-            "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates - CNBC",
+            "title": "Nvidia board sued by investor for rehiring Huang after affairs - Yahoo Finance",
             "sentiment": "NEGATIVE",
-            "score": 0.9729748964309692,
+            "score": 0.9356857538223267,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Stock futures rise after S&P 500 posts back-to-back losses due to tech sell-off: Live updates - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9715963006019592,
             "signal": "BEARISH",
             "tickers": [
                 "TSLA",
@@ -26,6 +43,24 @@
                     "relevance": "medium"
                 }
             ]
+        },
+        {
+            "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.8110227584838867,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "China\u2019s exports jump by a third despite pushback from EU and US - Financial Times",
+            "sentiment": "POSITIVE",
+            "score": 0.7624911069869995,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "Exclusive / Nvidia races to meet earnings report deadline as directors mull further delay - Semafor",
@@ -54,41 +89,6 @@
             "ticker_impacts": []
         },
         {
-            "title": "Tesla and SpaceX end talks over merger that would\u2019ve resulted in largest deal ever - NBC News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9495148658752441,
-            "signal": "BEARISH",
-            "tickers": [
-                "TSLA"
-            ],
-            "primary_ticker": "TSLA",
-            "ticker_impacts": [
-                {
-                    "ticker": "TSLA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Lower East Side salon owner: Attack followed anti-Asian rant - ABC7 New York",
-            "sentiment": "NEGATIVE",
-            "score": 0.9458821415901184,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "State Department payment tool shuts down after hack, sources say - NBC News",
-            "sentiment": "NEGATIVE",
-            "score": 0.7910357117652893,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Consumers expect inflation to ease, but another concern is growing - Fox Business",
             "sentiment": "NEGATIVE",
             "score": 0.9585990309715271,
@@ -98,9 +98,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang\u2019s Return - Yahoo Finance",
+            "title": "Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms - Yahoo Finance",
             "sentiment": "NEGATIVE",
-            "score": 0.972274124622345,
+            "score": 0.9321237802505493,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -124,13 +124,21 @@
             "ticker_impacts": []
         },
         {
-            "title": "Report: Cyberattack forces Des Moines-based Principal Financial Group to take systems offline - WHO13.com",
+            "title": "NYC Schools Shut Off AI Features in Google Search: \u2018We Are Taking a Stand\u2019 - The City Reporter",
             "sentiment": "NEGATIVE",
-            "score": 0.891006588935852,
+            "score": 0.9353756904602051,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "tickers": [
+                "GOOGL"
+            ],
+            "primary_ticker": "GOOGL",
+            "ticker_impacts": [
+                {
+                    "ticker": "GOOGL",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "White House struggles to figure out what to say about Trump\u2019s ugly record on jobs - Yahoo Finance",
@@ -151,10 +159,28 @@
             "ticker_impacts": []
         },
         {
+            "title": "Micron Gets Cut As Memory Boom Peaks: Bernstein - Benzinga",
+            "sentiment": "NEGATIVE",
+            "score": 0.9664539694786072,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "South Korean battery maker LG Energy Solution resumes production following cyberattack - AP News",
             "sentiment": "NEGATIVE",
             "score": 0.9617099165916443,
             "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "New York Times Clinches Deal to Acquire Letterboxd For $330 Million - Deadline",
+            "sentiment": "POSITIVE",
+            "score": 0.7866726517677307,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -169,9 +195,35 @@
             "ticker_impacts": []
         },
         {
-            "title": "\u2018Putting the business on ice\u2019: Looming federal ban on intoxicating THC drinks trumps Delaware law, retailers begin clearing shelves - WHYY",
+            "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus - WSJ",
             "sentiment": "NEGATIVE",
-            "score": 0.7742526531219482,
+            "score": 0.8803927898406982,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "China signals loose fiscal policy for 2027 - Financial Times",
+            "sentiment": "NEGATIVE",
+            "score": 0.8769946098327637,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Gold Prices Retreat After 3 Days Of Gains On Fed Rate Hike Fears: Peter Schiff Says \u2018Buy\u2019 Before Prices Climb Higher - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.9720734357833862,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -183,17 +235,12 @@
             "score": 0.959609866142273,
             "signal": "BEARISH",
             "tickers": [
-                "META",
                 "MSFT",
-                "INTC"
+                "INTC",
+                "META"
             ],
             "primary_ticker": null,
             "ticker_impacts": [
-                {
-                    "ticker": "META",
-                    "impact": "negative",
-                    "relevance": "medium"
-                },
                 {
                     "ticker": "MSFT",
                     "impact": "negative",
@@ -203,41 +250,11 @@
                     "ticker": "INTC",
                     "impact": "negative",
                     "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "Roscoe\u2019s House Of Chicken And Waffles Shuts Its Doors - Deadline",
-            "sentiment": "NEGATIVE",
-            "score": 0.9140973091125488,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Trump calls for \u2018giant\u2019 rate cut ahead of Federal Reserve meeting - Al Jazeera",
-            "sentiment": "POSITIVE",
-            "score": 0.9339615106582642,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Blanche says there is no evidence Huang or Nvidia broke laws as lawmakers continue to cast doubts over the company - CNN",
-            "sentiment": "NEGATIVE",
-            "score": 0.8089178204536438,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
+                },
                 {
-                    "ticker": "NVDA",
+                    "ticker": "META",
                     "impact": "negative",
-                    "relevance": "high"
+                    "relevance": "medium"
                 }
             ]
         }
