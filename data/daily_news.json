@@ -1,111 +1,116 @@
 {
-    "last_updated": "2026-12-09 18:31:39 UTC",
-    "total_articles": 21,
-    "bullish_articles": 2,
-    "bearish_articles": 19,
+    "last_updated": "2026-12-09 21:28:12 UTC",
+    "total_articles": 16,
+    "bullish_articles": 3,
+    "bearish_articles": 13,
     "articles": [
         {
-            "title": "Stock Market Today: Dow, S&P 500 Fall As Fed Meeting Starts; Anthropic Below Entry, A10 Jams (Live Coverage) - Investor's Business Daily",
+            "title": "Urgent recall: Popular Post cereals pulled from major grocery stores - FOX 8 News",
             "sentiment": "NEGATIVE",
-            "score": 0.9623941779136658,
+            "score": 0.9369899034500122,
             "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Top AI developers looking to boost teamwork for agents - Fox News",
+            "sentiment": "POSITIVE",
+            "score": 0.9013757109642029,
+            "signal": "BULLISH",
             "tickers": [
-                "TSLA"
+                "MSFT",
+                "NVDA"
             ],
             "primary_ticker": null,
             "ticker_impacts": [
                 {
-                    "ticker": "TSLA",
+                    "ticker": "MSFT",
+                    "impact": "positive",
+                    "relevance": "medium"
+                },
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Biotech's 46% Run Wiped Clean By An Eleventh-Hour Setback - Investor's Business Daily",
+            "sentiment": "NEGATIVE",
+            "score": 0.9705457091331482,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates - CNBC",
+            "sentiment": "POSITIVE",
+            "score": 0.9284242987632751,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Nvidia, SOXL Dominate $9.4 Billion Overnight Debut as US Stock Volume \u2018Surges 106%\u2019 on Night 1 of 23x5 Tr - Benzinga",
+            "sentiment": "POSITIVE",
+            "score": 0.9413250684738159,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA",
+                "GS"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "GS",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Wall Street\u2019s Fear of 2018-Style Meltdown Misses One Key Point - Bloomberg.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.9236880540847778,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Cybersecurity Stocks Are AI Winners as Hacks Expose Safety Risks - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.9431046843528748,
+            "signal": "BEARISH",
+            "tickers": [
+                "INTC"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
                     "impact": "negative",
                     "relevance": "medium"
                 }
             ]
         },
         {
-            "title": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound - Yahoo Finance",
+            "title": "Hundreds voice opposition to proposed $22.6 billion TSMC project at Brazos County town hall - KBTX News 3",
             "sentiment": "NEGATIVE",
-            "score": 0.9092143774032593,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "FDA Announces Nationwide Cereal Recall After Reports of Choking and Dental Injuries - Health.com",
-            "sentiment": "NEGATIVE",
-            "score": 0.9133749604225159,
+            "score": 0.932290256023407,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers - CNBC",
-            "sentiment": "POSITIVE",
-            "score": 0.8872725963592529,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Micron Looks \u2018Eerily\u2019 Like Apple Before Its Stock Buybacks - Barron's",
-            "sentiment": "POSITIVE",
-            "score": 0.9415510892868042,
-            "signal": "BULLISH",
-            "tickers": [
-                "AAPL"
-            ],
-            "primary_ticker": "AAPL",
-            "ticker_impacts": [
-                {
-                    "ticker": "AAPL",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.8062165975570679,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Nvidia board sued by investor for rehiring Huang after affairs - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.9356858730316162,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
         },
         {
             "title": "Famed L.A. soul food chain Roscoe\u2019s House of Chicken \u2019N Waffles abruptly closes - The Washington Post",
@@ -117,18 +122,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.9730767011642456,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - AP News",
             "sentiment": "NEGATIVE",
-            "score": 0.8110222816467285,
+            "score": 0.8110227584838867,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -137,7 +133,7 @@
         {
             "title": "Exclusive / Nvidia races to meet earnings report deadline as directors mull further delay - Semafor",
             "sentiment": "NEGATIVE",
-            "score": 0.8971617817878723,
+            "score": 0.8971620798110962,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -152,9 +148,9 @@
             ]
         },
         {
-            "title": "Consumers expect inflation to ease, but another concern is growing - Fox Business",
+            "title": "Fawn Weaver Indicted in $250 Million Uncle Nearest Fraud Case - Forbes",
             "sentiment": "NEGATIVE",
-            "score": 0.9585991501808167,
+            "score": 0.8591893911361694,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -163,7 +159,7 @@
         {
             "title": "Stock Market Today: Dow off nearly 300 points, S&P 500 and Nasdaq lower as selloff in Nvidia, Tesla stocks hurt tech \u2014 live updates - MarketWatch",
             "sentiment": "NEGATIVE",
-            "score": 0.8689402937889099,
+            "score": 0.8689402341842651,
             "signal": "BEARISH",
             "tickers": [
                 "TSLA",
@@ -184,33 +180,6 @@
             ]
         },
         {
-            "title": "Stock trading is expanding to 23 hours a day. Here's how it works. - CBS News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9257397055625916,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Accenture fires Americas CEO over undisclosed employee relationship - Al Jazeera",
-            "sentiment": "NEGATIVE",
-            "score": 0.9150525331497192,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Why oil prices have plunged 20% while the Strait of Hormuz is still blocked - Business Insider",
-            "sentiment": "NEGATIVE",
-            "score": 0.8555005192756653,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "White House struggles to figure out what to say about Trump\u2019s ugly record on jobs - Yahoo Finance",
             "sentiment": "NEGATIVE",
             "score": 0.8882556557655334,
@@ -220,9 +189,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "South Korean battery maker LG Energy Solution resumes production following cyberattack - AP News",
+            "title": "Bitcoin Has Collapsed Spectacularly as Fear Spreads of AI Cracking Its Cryptography - Futurism",
             "sentiment": "NEGATIVE",
-            "score": 0.9617099165916443,
+            "score": 0.9667923450469971,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -232,24 +201,6 @@
             "title": "Talmadge Memorial Bridge lane closure starts Monday as Savannah commuters brace for delays - WJCL",
             "sentiment": "NEGATIVE",
             "score": 0.962213397026062,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "China signals loose fiscal policy for 2027 - Financial Times",
-            "sentiment": "NEGATIVE",
-            "score": 0.8769943714141846,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "OpenAI CEO Sam Altman says humanity \u2018on the eve of the singularity\u2019 - Al Jazeera",
-            "sentiment": "NEGATIVE",
-            "score": 0.7791190147399902,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
