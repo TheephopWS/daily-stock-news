@@ -1,13 +1,31 @@
 {
-    "last_updated": "2026-12-10 06:44:34 UTC",
-    "total_articles": 26,
-    "bullish_articles": 1,
-    "bearish_articles": 25,
+    "last_updated": "2026-12-10 09:33:04 UTC",
+    "total_articles": 27,
+    "bullish_articles": 3,
+    "bearish_articles": 24,
     "articles": [
+        {
+            "title": "Ynon Kreiz Says Skydance 'Can Compete With YouTube' in Viewers - The Hollywood Reporter",
+            "sentiment": "POSITIVE",
+            "score": 0.769503653049469,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
         {
             "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut - Financial Times",
             "sentiment": "NEGATIVE",
             "score": 0.8250775337219238,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography - The Hacker News",
+            "sentiment": "NEGATIVE",
+            "score": 0.7897701859474182,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -23,31 +41,27 @@
             "ticker_impacts": []
         },
         {
-            "title": "Anthropic restricts new Claude AI models over hacking fears - BBC",
+            "title": "US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress - Bloomberg",
             "sentiment": "NEGATIVE",
-            "score": 0.78044593334198,
+            "score": 0.7065818905830383,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "In-N-Out issues terse attack on jury who awarded $21M to 20-year-old Californian - New York Post",
-            "sentiment": "NEGATIVE",
-            "score": 0.8788256645202637,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Unsecure landing gear on M\u00f6tley Cr\u00fce singer\u2019s jet went undetected before fatal crash, report says - AP News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9447860717773438,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "tickers": [
+                "NVDA",
+                "INTC"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
         },
         {
             "title": "Samsung to Buy Modexus for $14.5 Billion in Data Center Push - Bloomberg.com",
@@ -59,19 +73,36 @@
             "ticker_impacts": []
         },
         {
-            "title": "A second romantic scandal is blowing up Nvidia\u2019s stock filings - SFGATE",
+            "title": "Amazon brings same-day grocery delivery to over 3,000 US cities - Fox Business",
+            "sentiment": "POSITIVE",
+            "score": 0.8547012209892273,
+            "signal": "BULLISH",
+            "tickers": [
+                "AMZN"
+            ],
+            "primary_ticker": "AMZN",
+            "ticker_impacts": [
+                {
+                    "ticker": "AMZN",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap - Bloomberg.com",
             "sentiment": "NEGATIVE",
-            "score": 0.9370747804641724,
+            "score": 0.9457281827926636,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
             ],
-            "primary_ticker": "NVDA",
+            "primary_ticker": null,
             "ticker_impacts": [
                 {
                     "ticker": "NVDA",
                     "impact": "negative",
-                    "relevance": "high"
+                    "relevance": "medium"
                 }
             ]
         },
@@ -94,13 +125,21 @@
             "ticker_impacts": []
         },
         {
-            "title": "Cracks Emerge in Memory Supercycle After Threats to AI Demand - Bloomberg.com",
+            "title": "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High - Investor's Business Daily",
             "sentiment": "NEGATIVE",
-            "score": 0.9590682983398438,
+            "score": 0.9717938303947449,
             "signal": "BEARISH",
-            "tickers": [],
+            "tickers": [
+                "TSLA"
+            ],
             "primary_ticker": null,
-            "ticker_impacts": []
+            "ticker_impacts": [
+                {
+                    "ticker": "TSLA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
         },
         {
             "title": "Stock futures slip as traders await Fed interest rate decision: Live updates - CNBC",
@@ -112,23 +151,6 @@
             "ticker_impacts": []
         },
         {
-            "title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead - Barron's",
-            "sentiment": "NEGATIVE",
-            "score": 0.9353654384613037,
-            "signal": "BEARISH",
-            "tickers": [
-                "TSLA"
-            ],
-            "primary_ticker": "TSLA",
-            "ticker_impacts": [
-                {
-                    "ticker": "TSLA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
             "title": "Cars sent tumbling as torrential rain, flooding cause parking lot collapse at Atlanta apartment complex - FOX Weather",
             "sentiment": "NEGATIVE",
             "score": 0.954812228679657,
@@ -136,6 +158,23 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "Huang's Return to Nvidia Keeps Sparking Controversy. A Shareholder Sued the Board Over Breached Fiduciary Duty. - International Business Times",
+            "sentiment": "NEGATIVE",
+            "score": 0.9283561110496521,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "New York Times sues SpaceX to stop Grok from stealing news in real time - Ars Technica",
@@ -147,9 +186,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Alaska Airlines flight departing from Seattle struck by lightning during takeoff - KOMO",
+            "title": "Alaska Airlines flight forced to return to Seattle-Tacoma International Airport following lightning strike - FOX Weather",
             "sentiment": "NEGATIVE",
-            "score": 0.9156371355056763,
+            "score": 0.9614651203155518,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -183,9 +222,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Post voluntarily recalls 22 cereal products due to potential choking hazard - ABC News - Breaking News, Latest News and Videos",
+            "title": "Post recalls 22 cereals from major grocery stores over potential choking hazard - KTLA",
             "sentiment": "NEGATIVE",
-            "score": 0.9240657687187195,
+            "score": 0.9534454941749573,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -254,21 +293,13 @@
             "ticker_impacts": []
         },
         {
-            "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang\u2019s Return - Decrypt",
+            "title": "Why oil prices have plunged 20% while the Strait of Hormuz is still blocked - Business Insider",
             "sentiment": "NEGATIVE",
-            "score": 0.9718449711799622,
+            "score": 0.8555005192756653,
             "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         }
     ]
 }
