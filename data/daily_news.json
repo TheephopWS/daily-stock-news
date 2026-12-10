@@ -1,9 +1,78 @@
 {
-    "last_updated": "2026-12-09 21:28:12 UTC",
-    "total_articles": 16,
-    "bullish_articles": 3,
-    "bearish_articles": 13,
+    "last_updated": "2026-12-10 00:52:42 UTC",
+    "total_articles": 20,
+    "bullish_articles": 5,
+    "bearish_articles": 15,
     "articles": [
+        {
+            "title": "Lululemon says it will exit footwear category, reports declining sales - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9682746529579163,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Anthropic restricts Claude\u2019s cryptography work as concerns mount over AI's rapid development - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.8920533061027527,
+            "signal": "BEARISH",
+            "tickers": [
+                "MSFT"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "MSFT",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Stock Market Today: Dow's Gains Exceed 300 Points; Cybersecurity Companies Flying High - Investor's Business Daily",
+            "sentiment": "NEGATIVE",
+            "score": 0.9717938303947449,
+            "signal": "BEARISH",
+            "tickers": [
+                "TSLA"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "TSLA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Made Up AI Language \u2018Neuralese\u2019 Becoming Increasing Threat, Microsoft President Says - Forbes",
+            "sentiment": "NEGATIVE",
+            "score": 0.8880660533905029,
+            "signal": "BEARISH",
+            "tickers": [
+                "MSFT"
+            ],
+            "primary_ticker": "MSFT",
+            "ticker_impacts": [
+                {
+                    "ticker": "MSFT",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "New York Times sues SpaceX to stop Grok from stealing news in real time - Ars Technica",
+            "sentiment": "NEGATIVE",
+            "score": 0.8420634269714355,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
         {
             "title": "Urgent recall: Popular Post cereals pulled from major grocery stores - FOX 8 News",
             "sentiment": "NEGATIVE",
@@ -14,33 +83,37 @@
             "ticker_impacts": []
         },
         {
-            "title": "Top AI developers looking to boost teamwork for agents - Fox News",
+            "title": "Bitcoin's price is trailing rivals as the crypto industry races to bolster its defenses - Yahoo Finance",
             "sentiment": "POSITIVE",
-            "score": 0.9013757109642029,
+            "score": 0.7809191942214966,
             "signal": "BULLISH",
-            "tickers": [
-                "MSFT",
-                "NVDA"
-            ],
+            "tickers": [],
             "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "MSFT",
-                    "impact": "positive",
-                    "relevance": "medium"
-                },
-                {
-                    "ticker": "NVDA",
-                    "impact": "positive",
-                    "relevance": "medium"
-                }
-            ]
+            "ticker_impacts": []
+        },
+        {
+            "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth - TechCrunch",
+            "sentiment": "POSITIVE",
+            "score": 0.8500351905822754,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "Biotech's 46% Run Wiped Clean By An Eleventh-Hour Setback - Investor's Business Daily",
             "sentiment": "NEGATIVE",
             "score": 0.9705457091331482,
             "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027? - CBS News",
+            "sentiment": "POSITIVE",
+            "score": 0.8668851852416992,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -55,36 +128,30 @@
             "ticker_impacts": []
         },
         {
-            "title": "Nvidia, SOXL Dominate $9.4 Billion Overnight Debut as US Stock Volume \u2018Surges 106%\u2019 on Night 1 of 23x5 Tr - Benzinga",
-            "sentiment": "POSITIVE",
-            "score": 0.9413250684738159,
-            "signal": "BULLISH",
-            "tickers": [
-                "NVDA",
-                "GS"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "positive",
-                    "relevance": "high"
-                },
-                {
-                    "ticker": "GS",
-                    "impact": "positive",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "Wall Street\u2019s Fear of 2018-Style Meltdown Misses One Key Point - Bloomberg.com",
+            "title": "Opposition mounts as Treasury weighs sweeping US investment crackdown on China-linked drugs - Fierce Biotech",
             "sentiment": "NEGATIVE",
-            "score": 0.9236880540847778,
+            "score": 0.8944740295410156,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "U.S. International Trade in Goods and Services, October 2026 - Bureau of Economic Analysis (BEA) (.gov)",
+            "sentiment": "POSITIVE",
+            "score": 0.9349970817565918,
+            "signal": "BULLISH",
+            "tickers": [
+                "BEA"
+            ],
+            "primary_ticker": "BEA",
+            "ticker_impacts": [
+                {
+                    "ticker": "BEA",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Cybersecurity Stocks Are AI Winners as Hacks Expose Safety Risks - Yahoo Finance",
@@ -122,30 +189,13 @@
             "ticker_impacts": []
         },
         {
-            "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent - AP News",
+            "title": "U.S. Stocks Fall as Flight From Tech Continues - WSJ",
             "sentiment": "NEGATIVE",
-            "score": 0.8110227584838867,
+            "score": 0.9699604511260986,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Exclusive / Nvidia races to meet earnings report deadline as directors mull further delay - Semafor",
-            "sentiment": "NEGATIVE",
-            "score": 0.8971620798110962,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
         },
         {
             "title": "Fawn Weaver Indicted in $250 Million Uncle Nearest Fraud Case - Forbes",
@@ -157,29 +207,6 @@
             "ticker_impacts": []
         },
         {
-            "title": "Stock Market Today: Dow off nearly 300 points, S&P 500 and Nasdaq lower as selloff in Nvidia, Tesla stocks hurt tech \u2014 live updates - MarketWatch",
-            "sentiment": "NEGATIVE",
-            "score": 0.8689402341842651,
-            "signal": "BEARISH",
-            "tickers": [
-                "TSLA",
-                "NVDA"
-            ],
-            "primary_ticker": "TSLA",
-            "ticker_impacts": [
-                {
-                    "ticker": "TSLA",
-                    "impact": "negative",
-                    "relevance": "high"
-                },
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
             "title": "White House struggles to figure out what to say about Trump\u2019s ugly record on jobs - Yahoo Finance",
             "sentiment": "NEGATIVE",
             "score": 0.8882556557655334,
@@ -189,18 +216,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Bitcoin Has Collapsed Spectacularly as Fear Spreads of AI Cracking Its Cryptography - Futurism",
+            "title": "Popeyes employee shot to death after drive-thru argument - FOX 5 Atlanta",
             "sentiment": "NEGATIVE",
-            "score": 0.9667923450469971,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Talmadge Memorial Bridge lane closure starts Monday as Savannah commuters brace for delays - WJCL",
-            "sentiment": "NEGATIVE",
-            "score": 0.962213397026062,
+            "score": 0.8688330054283142,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
