@@ -1,100 +1,150 @@
 {
-    "last_updated": "2026-12-11 15:31:44 UTC",
-    "total_articles": 17,
-    "bullish_articles": 0,
-    "bearish_articles": 17,
+    "last_updated": "2026-12-11 18:33:33 UTC",
+    "total_articles": 24,
+    "bullish_articles": 3,
+    "bearish_articles": 21,
     "articles": [
         {
-            "title": "US markets subdued after Fed signals more aggressive stance on rates - AP News",
+            "title": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward - Yahoo Finance",
             "sentiment": "NEGATIVE",
-            "score": 0.965560793876648,
+            "score": 0.8505173921585083,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "Nvidia CEO Jensen Huang is returning to Capitol Hill as probes into AI chip sales deepen - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.7830954194068909,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Federal Reserve Chair Kevin Warsh warns AI cyber threats target US banks, state portals - Fox News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9397662281990051,
+            "signal": "BEARISH",
+            "tickers": [
+                "INTC"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Multiple state unemployment sites unavailable amid 'cybersecurity incidents' - ABC News - Breaking News, Latest News and Videos",
+            "sentiment": "NEGATIVE",
+            "score": 0.8129637837409973,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Stock market today: Dow, S&P 500, Nasdaq futures slide ahead of CPI report, Jensen Huang's congressional hearing - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.9102638959884644,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "NYC Delivery Protection Act: Mamdani, City Council reach deal on Amazon delivery regulations - ABC7 New York",
+            "sentiment": "POSITIVE",
+            "score": 0.776030957698822,
+            "signal": "BULLISH",
+            "tickers": [
+                "AMD",
+                "AMZN"
+            ],
+            "primary_ticker": "AMD",
+            "ticker_impacts": [
+                {
+                    "ticker": "AMD",
+                    "impact": "positive",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "AMZN",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Bill Gates pushes back on Musk's taxpayer money claims \u2014 but won't answer one question: 'Not today' - Fox News",
+            "sentiment": "NEGATIVE",
+            "score": 0.863792896270752,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9723815321922302,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Nvidia cuts Jensen Huang\u2019s salary to $1: How will he get by? - Al Jazeera",
+            "sentiment": "NEGATIVE",
+            "score": 0.8015493750572205,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Home shoppers have options for taking some of the sting out of sharply higher mortgage rates - AP News",
             "sentiment": "NEGATIVE",
-            "score": 0.8513761758804321,
+            "score": 0.8513771295547485,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.7912077307701111,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.9216464161872864,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Nasdaq 100 Futures Fall as Nscale\u2019s Cash Crunch Hits Sentiment - Bloomberg.com",
-            "sentiment": "NEGATIVE",
-            "score": 0.9711028933525085,
-            "signal": "BEARISH",
-            "tickers": [
-                "INTC"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "INTC",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "AI attacks hit at least 17 states\u2019 unemployment systems and 7 take portals offline, AP source says - ABC News - Breaking News, Latest News and Videos",
-            "sentiment": "NEGATIVE",
-            "score": 0.9409620761871338,
-            "signal": "BEARISH",
-            "tickers": [
-                "INTC"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "INTC",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "New Zealand finds design problems with an Airbus jet switch that killed an engine during a flight - AP News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9076856970787048,
-            "signal": "BEARISH",
+            "title": "Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates - CNBC",
+            "sentiment": "POSITIVE",
+            "score": 0.9000375270843506,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -119,7 +169,7 @@
         {
             "title": "Boeing to lay off more than 300 employees in Washington - KIRO 7 News Seattle",
             "sentiment": "NEGATIVE",
-            "score": 0.9727073907852173,
+            "score": 0.9727072715759277,
             "signal": "BEARISH",
             "tickers": [
                 "BA"
@@ -153,7 +203,7 @@
         {
             "title": "Adobe\u2019s stock tumbles on rising concerns it\u2019ll become the first victim of the \u2018SaaSpocalypse\u2019 - SiliconANGLE",
             "sentiment": "NEGATIVE",
-            "score": 0.9656556248664856,
+            "score": 0.965655505657196,
             "signal": "BEARISH",
             "tickers": [
                 "ADBE"
@@ -162,6 +212,23 @@
             "ticker_impacts": [
                 {
                     "ticker": "ADBE",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Nvidia 10-Q Gives Heads-Up That Huang Investigations Are Just Getting Started - Barron's",
+            "sentiment": "NEGATIVE",
+            "score": 0.9413326978683472,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
                     "impact": "negative",
                     "relevance": "high"
                 }
@@ -186,10 +253,10 @@
             "ticker_impacts": []
         },
         {
-            "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican - TechCrunch",
-            "sentiment": "NEGATIVE",
-            "score": 0.9313855767250061,
-            "signal": "BEARISH",
+            "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes - MarketWatch",
+            "sentiment": "POSITIVE",
+            "score": 0.8464953303337097,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -204,6 +271,23 @@
             "ticker_impacts": []
         },
         {
+            "title": "After Nvidia hearing, Sen. Warren says AI executives could face jail time if their models hurt people - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.8503016233444214,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
             "title": "Existing home sales tumbled to lowest level since 2010 in November - NBC News",
             "sentiment": "NEGATIVE",
             "score": 0.9753382205963135,
@@ -215,7 +299,7 @@
         {
             "title": "President of Microsoft Warns That AI Agents Are Colluding With Each Other as They Escape Human Control, Speaking in a Language We Don't Understand Called \"Neuralese\" - Futurism",
             "sentiment": "NEGATIVE",
-            "score": 0.7818881869316101,
+            "score": 0.7818875908851624,
             "signal": "BEARISH",
             "tickers": [
                 "MSFT"
@@ -228,6 +312,15 @@
                     "relevance": "high"
                 }
             ]
+        },
+        {
+            "title": "13K Airbus Jets Have Switches That Can Kill an Engine: Report - Newser",
+            "sentiment": "NEGATIVE",
+            "score": 0.958537220954895,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         }
     ]
 }
