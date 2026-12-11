@@ -1,31 +1,49 @@
 {
-    "last_updated": "2026-12-11 03:34:44 UTC",
-    "total_articles": 20,
-    "bullish_articles": 3,
-    "bearish_articles": 17,
+    "last_updated": "2026-12-11 06:44:00 UTC",
+    "total_articles": 21,
+    "bullish_articles": 1,
+    "bearish_articles": 20,
     "articles": [
         {
-            "title": "AI attacks hit at least 17 states\u2019 unemployment systems and 7 take portals offline, AP source says - AP News",
+            "title": "Nvidia cuts Jensen Huang\u2019s pay to $1, warns of \u2018material\u2019 penalties risk - Al Jazeera",
             "sentiment": "NEGATIVE",
-            "score": 0.9509457349777222,
+            "score": 0.9556888937950134,
             "signal": "BEARISH",
             "tickers": [
-                "INTC"
+                "NVDA"
             ],
-            "primary_ticker": null,
+            "primary_ticker": "NVDA",
             "ticker_impacts": [
                 {
-                    "ticker": "INTC",
+                    "ticker": "NVDA",
                     "impact": "negative",
-                    "relevance": "medium"
+                    "relevance": "high"
                 }
             ]
         },
         {
-            "title": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch - Bloomberg.com",
+            "title": "Unemployment sites in more than a dozen states hit by major cyberattacks - The Washington Post",
             "sentiment": "NEGATIVE",
-            "score": 0.9654526710510254,
+            "score": 0.9181073307991028,
             "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Nscale halts construction of $45bn Anthropic data centre - Financial Times",
+            "sentiment": "NEGATIVE",
+            "score": 0.959039032459259,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Broadcom\u2019s stock rises as the chip maker expects revenue to double - MarketWatch",
+            "sentiment": "POSITIVE",
+            "score": 0.9518908858299255,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -48,15 +66,6 @@
             ]
         },
         {
-            "title": "Fed raises rates again, defying Trump\u2019s demand for a cut - The Washington Post",
-            "sentiment": "POSITIVE",
-            "score": 0.8042179942131042,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "\u2018A gun to our head\u2019: Dutch Minister warns Congress not to steamroll Europe on chip controls - Politico",
             "sentiment": "NEGATIVE",
             "score": 0.9070126414299011,
@@ -66,9 +75,43 @@
             "ticker_impacts": []
         },
         {
+            "title": "Boeing layoffs hit hundreds of WA workers - The Seattle Times",
+            "sentiment": "NEGATIVE",
+            "score": 0.9728963375091553,
+            "signal": "BEARISH",
+            "tickers": [
+                "BA"
+            ],
+            "primary_ticker": "BA",
+            "ticker_impacts": [
+                {
+                    "ticker": "BA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
             "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1 - Yahoo Finance",
             "sentiment": "NEGATIVE",
             "score": 0.964288055896759,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch - Investor's Business Daily",
+            "sentiment": "NEGATIVE",
+            "score": 0.9132882952690125,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -90,23 +133,6 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Dow Jones Futures: Nvidia 10-Q Filing, Broadcom Earnings In Focus After Stocks Rally Off Fed Lows - Investor's Business Daily",
-            "sentiment": "POSITIVE",
-            "score": 0.8323759436607361,
-            "signal": "BULLISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
         },
         {
             "title": "Adobe stock sinks as 2027 revenue forecast disappoints - Yahoo Finance",
@@ -152,26 +178,27 @@
             "ticker_impacts": []
         },
         {
-            "title": "PepsiCo Tried to Put Chips and Soda on the Same Delivery Trucks. It Didn\u2019t Work - WSJ",
+            "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.7728738188743591,
+            "score": 0.881496012210846,
             "signal": "BEARISH",
-            "tickers": [
-                "PEP"
-            ],
-            "primary_ticker": "PEP",
-            "ticker_impacts": [
-                {
-                    "ticker": "PEP",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
-            "title": "Jim Cramer Says the Fed\u2019s Rate Hike Is \u201cNot Going to Work\u201d - 24/7 Wall St.",
+            "title": "Existing home sales tumbled to lowest level since 2010 in November - NBC News",
             "sentiment": "NEGATIVE",
-            "score": 0.9614561796188354,
+            "score": 0.9753382205963135,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Micron Faces \u2018Limited\u2019 Memory Oversupply Risk Amid Strong AI Demand, Says RBC \u2014 Firm Cuts MU Stock Price Target By 33% - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.7793567776679993,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -190,41 +217,6 @@
             "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision - CNBC",
             "sentiment": "NEGATIVE",
             "score": 0.8506011366844177,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Boeing Prepares to Cut 2,500 Commercial Aircraft Jobs as 737 Production Challenges Continue - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.9730499386787415,
-            "signal": "BEARISH",
-            "tickers": [
-                "BA"
-            ],
-            "primary_ticker": "BA",
-            "ticker_impacts": [
-                {
-                    "ticker": "BA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "These housing markets are poised to defy the 2027 housing slowdown - Fox Business",
-            "sentiment": "POSITIVE",
-            "score": 0.9447798728942871,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Polymarket\u2019s $1bn fundraise hits snag as investors balk at association with Trump - Financial Times",
-            "sentiment": "NEGATIVE",
-            "score": 0.9517711400985718,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -255,6 +247,15 @@
                     "relevance": "high"
                 }
             ]
+        },
+        {
+            "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption - TechCrunch",
+            "sentiment": "NEGATIVE",
+            "score": 0.7116879820823669,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         }
     ]
 }
