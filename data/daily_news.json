@@ -1,14 +1,32 @@
 {
-    "last_updated": "2026-12-11 12:38:01 UTC",
-    "total_articles": 20,
-    "bullish_articles": 5,
-    "bearish_articles": 15,
+    "last_updated": "2026-12-11 15:31:44 UTC",
+    "total_articles": 17,
+    "bullish_articles": 0,
+    "bearish_articles": 17,
     "articles": [
         {
-            "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses - Investor's Business Daily",
-            "sentiment": "POSITIVE",
-            "score": 0.8005726933479309,
-            "signal": "BULLISH",
+            "title": "US markets subdued after Fed signals more aggressive stance on rates - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.965560793876648,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Home shoppers have options for taking some of the sting out of sharply higher mortgage rates - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.8513761758804321,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.7912077307701111,
+            "signal": "BEARISH",
             "tickers": [
                 "NVDA"
             ],
@@ -16,19 +34,27 @@
             "ticker_impacts": [
                 {
                     "ticker": "NVDA",
-                    "impact": "positive",
+                    "impact": "negative",
                     "relevance": "high"
                 }
             ]
         },
         {
-            "title": "Broadcom\u2019s stock rises as the chip maker expects revenue to double \u2014 as analyst says SpaceX is mystery client - MarketWatch",
-            "sentiment": "POSITIVE",
-            "score": 0.9518032073974609,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "title": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.9216464161872864,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Nasdaq 100 Futures Fall as Nscale\u2019s Cash Crunch Hits Sentiment - Bloomberg.com",
@@ -48,45 +74,30 @@
             ]
         },
         {
-            "title": "Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates - CNBC",
-            "sentiment": "POSITIVE",
-            "score": 0.9000375270843506,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Suspected AI cyberattacks hit multiple state unemployment websites - CBS News",
+            "title": "AI attacks hit at least 17 states\u2019 unemployment systems and 7 take portals offline, AP source says - ABC News - Breaking News, Latest News and Videos",
             "sentiment": "NEGATIVE",
-            "score": 0.9590851068496704,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant\u2019s NYC network - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.9609519839286804,
+            "score": 0.9409620761871338,
             "signal": "BEARISH",
             "tickers": [
-                "AMD",
-                "AMZN"
+                "INTC"
             ],
-            "primary_ticker": "AMD",
+            "primary_ticker": null,
             "ticker_impacts": [
                 {
-                    "ticker": "AMD",
+                    "ticker": "INTC",
                     "impact": "negative",
-                    "relevance": "high"
-                },
-                {
-                    "ticker": "AMZN",
-                    "impact": "negative",
-                    "relevance": "high"
+                    "relevance": "medium"
                 }
             ]
+        },
+        {
+            "title": "New Zealand finds design problems with an Airbus jet switch that killed an engine during a flight - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9076856970787048,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "Gold is heading for its worst year since 2013 with market looking for a bottom - CNBC",
@@ -108,7 +119,7 @@
         {
             "title": "Boeing to lay off more than 300 employees in Washington - KIRO 7 News Seattle",
             "sentiment": "NEGATIVE",
-            "score": 0.9727072715759277,
+            "score": 0.9727073907852173,
             "signal": "BEARISH",
             "tickers": [
                 "BA"
@@ -121,15 +132,6 @@
                     "relevance": "high"
                 }
             ]
-        },
-        {
-            "title": "U.S. stock futures dip on AI funding fears; CPI data awaited - Investing.com",
-            "sentiment": "NEGATIVE",
-            "score": 0.9604663252830505,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
         },
         {
             "title": "Nvidia Warns of \u2018Material\u2019 Fines Tied to One Customer and Taiwan - Bloomberg.com",
@@ -151,7 +153,7 @@
         {
             "title": "Adobe\u2019s stock tumbles on rising concerns it\u2019ll become the first victim of the \u2018SaaSpocalypse\u2019 - SiliconANGLE",
             "sentiment": "NEGATIVE",
-            "score": 0.965655505657196,
+            "score": 0.9656556248664856,
             "signal": "BEARISH",
             "tickers": [
                 "ADBE"
@@ -166,38 +168,22 @@
             ]
         },
         {
-            "title": "Nvidia Investors Scour Delayed 10-Q Report For Scandal Impact - Investor's Business Daily",
-            "sentiment": "POSITIVE",
-            "score": 0.7172341346740723,
-            "signal": "BULLISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
+            "title": "\u2018A gun to our head\u2019: Dutch Minister warns Congress not to steamroll Europe on chip controls - Politico",
+            "sentiment": "NEGATIVE",
+            "score": 0.9070126414299011,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
-            "title": "Unsealed texts show Alice Huang\u2019s alleged role in smuggling Nvidia chips to China - Ars Technica",
+            "title": "Broadcom Earnings Deliver Modest Beat. Stock Rises Modestly in Turn. - Barron's",
             "sentiment": "NEGATIVE",
-            "score": 0.7320817112922668,
+            "score": 0.962440550327301,
             "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican - TechCrunch",
@@ -209,35 +195,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Prediction: This Will Be Nvidia's Stock Price by the End of 2027 - The Motley Fool",
-            "sentiment": "NEGATIVE",
-            "score": 0.8082723617553711,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
             "title": "2 arrested in fatal shooting of 59-year-old Popeyes worker - FOX 5 Atlanta",
             "sentiment": "NEGATIVE",
             "score": 0.886280357837677,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.8814957737922668,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -255,7 +215,7 @@
         {
             "title": "President of Microsoft Warns That AI Agents Are Colluding With Each Other as They Escape Human Control, Speaking in a Language We Don't Understand Called \"Neuralese\" - Futurism",
             "sentiment": "NEGATIVE",
-            "score": 0.7818875908851624,
+            "score": 0.7818881869316101,
             "signal": "BEARISH",
             "tickers": [
                 "MSFT"
@@ -266,23 +226,6 @@
                     "ticker": "MSFT",
                     "impact": "negative",
                     "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Micron Stock Is Rallying Today \u2014 What Top Analysts See Ahead of December 17 Earnings - TipRanks",
-            "sentiment": "POSITIVE",
-            "score": 0.9471116065979004,
-            "signal": "BULLISH",
-            "tickers": [
-                "MU"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "MU",
-                    "impact": "positive",
-                    "relevance": "medium"
                 }
             ]
         }
