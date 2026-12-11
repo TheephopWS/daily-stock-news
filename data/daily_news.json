@@ -1,34 +1,51 @@
 {
-    "last_updated": "2026-12-11 06:44:00 UTC",
-    "total_articles": 21,
-    "bullish_articles": 1,
+    "last_updated": "2026-12-11 09:32:50 UTC",
+    "total_articles": 22,
+    "bullish_articles": 2,
     "bearish_articles": 20,
     "articles": [
         {
-            "title": "Nvidia cuts Jensen Huang\u2019s pay to $1, warns of \u2018material\u2019 penalties risk - Al Jazeera",
+            "title": "Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates - CNBC",
+            "sentiment": "POSITIVE",
+            "score": 0.9000380039215088,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Michael Burry Says Adobe\u2019s Weak Revenue Outlook Is \u2018Feeding The Doom Loop\u2019 \u2013 But Sees A \u2018Competitive Advantage In All That Complexity\u2019 - Yahoo Finance",
             "sentiment": "NEGATIVE",
-            "score": 0.9556888937950134,
+            "score": 0.9313035011291504,
             "signal": "BEARISH",
             "tickers": [
-                "NVDA"
+                "ADBE"
             ],
-            "primary_ticker": "NVDA",
+            "primary_ticker": "ADBE",
             "ticker_impacts": [
                 {
-                    "ticker": "NVDA",
+                    "ticker": "ADBE",
                     "impact": "negative",
                     "relevance": "high"
                 }
             ]
         },
         {
-            "title": "Unemployment sites in more than a dozen states hit by major cyberattacks - The Washington Post",
+            "title": "AI attacks hit at least 17 states\u2019 unemployment systems and 7 take portals offline, AP source says - AP News",
             "sentiment": "NEGATIVE",
-            "score": 0.9181073307991028,
+            "score": 0.9509458541870117,
             "signal": "BEARISH",
-            "tickers": [],
+            "tickers": [
+                "INTC"
+            ],
             "primary_ticker": null,
-            "ticker_impacts": []
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
         },
         {
             "title": "Nscale halts construction of $45bn Anthropic data centre - Financial Times",
@@ -40,10 +57,19 @@
             "ticker_impacts": []
         },
         {
-            "title": "Broadcom\u2019s stock rises as the chip maker expects revenue to double - MarketWatch",
-            "sentiment": "POSITIVE",
-            "score": 0.9518908858299255,
-            "signal": "BULLISH",
+            "title": "Stock Market News Dec. 9, 2026: Warsh Defends Fed Inflation Record After Rate Hike - WSJ",
+            "sentiment": "NEGATIVE",
+            "score": 0.9552497863769531,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "US home sales slump deepened in November as sales ground to slowest pace in more than 16 years - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9662553668022156,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -68,7 +94,7 @@
         {
             "title": "\u2018A gun to our head\u2019: Dutch Minister warns Congress not to steamroll Europe on chip controls - Politico",
             "sentiment": "NEGATIVE",
-            "score": 0.9070126414299011,
+            "score": 0.9070125222206116,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -109,23 +135,6 @@
             ]
         },
         {
-            "title": "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch - Investor's Business Daily",
-            "sentiment": "NEGATIVE",
-            "score": 0.9132882952690125,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
             "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect - CNBC",
             "sentiment": "NEGATIVE",
             "score": 0.9717611074447632,
@@ -135,26 +144,18 @@
             "ticker_impacts": []
         },
         {
-            "title": "Adobe stock sinks as 2027 revenue forecast disappoints - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.9754301905632019,
-            "signal": "BEARISH",
-            "tickers": [
-                "ADBE"
-            ],
-            "primary_ticker": "ADBE",
-            "ticker_impacts": [
-                {
-                    "ticker": "ADBE",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
+            "title": "Federal Reserve ignores Trump\u2019s demands, votes unanimously to raise interest rates - NBC News",
+            "sentiment": "POSITIVE",
+            "score": 0.742533802986145,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "Unsealed texts show Alice Huang\u2019s alleged role in smuggling Nvidia chips to China - Ars Technica",
             "sentiment": "NEGATIVE",
-            "score": 0.7320809364318848,
+            "score": 0.7320812940597534,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -167,6 +168,15 @@
                     "relevance": "high"
                 }
             ]
+        },
+        {
+            "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican - TechCrunch",
+            "sentiment": "NEGATIVE",
+            "score": 0.9313856959342957,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "2 arrested in fatal shooting of 59-year-old Popeyes worker - FOX 5 Atlanta",
@@ -178,27 +188,43 @@
             "ticker_impacts": []
         },
         {
-            "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo - CNBC",
+            "title": "Nvidia\u2019s 10-Q and Huang Baggage Are \u2018Distractions,\u2019 Why the Stock Will Still Double - Barron's",
             "sentiment": "NEGATIVE",
-            "score": 0.881496012210846,
+            "score": 0.7128525376319885,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
-            "title": "Existing home sales tumbled to lowest level since 2010 in November - NBC News",
+            "title": "President of Microsoft Warns That AI Agents Are Colluding With Each Other as They Escape Human Control, Speaking in a Language We Don't Understand Called \"Neuralese\" - Futurism",
             "sentiment": "NEGATIVE",
-            "score": 0.9753382205963135,
+            "score": 0.7818887829780579,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "tickers": [
+                "MSFT"
+            ],
+            "primary_ticker": "MSFT",
+            "ticker_impacts": [
+                {
+                    "ticker": "MSFT",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Micron Faces \u2018Limited\u2019 Memory Oversupply Risk Amid Strong AI Demand, Says RBC \u2014 Firm Cuts MU Stock Price Target By 33% - Yahoo Finance",
             "sentiment": "NEGATIVE",
-            "score": 0.7793567776679993,
+            "score": 0.7793564200401306,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -207,7 +233,7 @@
         {
             "title": "Over a dozen cereals recalled nationwide. See affected products - USA Today",
             "sentiment": "NEGATIVE",
-            "score": 0.857539176940918,
+            "score": 0.8575392961502075,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -216,7 +242,7 @@
         {
             "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.8506011366844177,
+            "score": 0.850600004196167,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -230,23 +256,6 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Made Up AI Language \u2018Neuralese\u2019 Becoming Increasing Threat, Microsoft President Says - Forbes",
-            "sentiment": "NEGATIVE",
-            "score": 0.8880664110183716,
-            "signal": "BEARISH",
-            "tickers": [
-                "MSFT"
-            ],
-            "primary_ticker": "MSFT",
-            "ticker_impacts": [
-                {
-                    "ticker": "MSFT",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
         },
         {
             "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption - TechCrunch",
