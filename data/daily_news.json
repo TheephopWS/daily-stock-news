@@ -1,13 +1,124 @@
 {
-    "last_updated": "2026-12-12 12:35:38 UTC",
-    "total_articles": 23,
+    "last_updated": "2026-12-12 15:28:37 UTC",
+    "total_articles": 27,
     "bullish_articles": 3,
-    "bearish_articles": 20,
+    "bearish_articles": 24,
     "articles": [
         {
-            "title": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane' - Yahoo Finance",
+            "title": "Nasdaq rallies 1%, but stocks still head for losing week after brutal sell-off: Live updates - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.8885060548782349,
+            "score": 0.9667097926139832,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA",
+                "INTC"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                },
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Nvidia stock tests a 13-year floor at a valuation not seen since 2008 - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.9728248119354248,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9628818035125732,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "The federal hemp ban is here. What does it mean for Florida? - Tampa Bay Times",
+            "sentiment": "NEGATIVE",
+            "score": 0.7911619544029236,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Bank stocks are crashing. 8 of America's biggest banks are now in a bear market. - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.9390467405319214,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold - Bloomberg.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.9096878170967102,
+            "signal": "BEARISH",
+            "tickers": [
+                "GS"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "GS",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Last-mile delivery companies gain ground as retailers diversify carriers - CNBC",
+            "sentiment": "POSITIVE",
+            "score": 0.87143474817276,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Fed rate hike lands at the worst possible moment for the anxious AI trade - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.8046274185180664,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "AI stocks are getting hammered. Data center delays and power grid fears are why - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.9100158214569092,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Scott Bessent\u2019s market interventions fade as investors bet against \u2018the house\u2019 - Financial Times",
+            "sentiment": "NEGATIVE",
+            "score": 0.9299266338348389,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -16,72 +127,55 @@
         {
             "title": "In-N-Out Burger breaks ground on first two New Mexico restaurants as expansion continues - Fox Business",
             "sentiment": "POSITIVE",
-            "score": 0.9179204702377319,
+            "score": 0.9179203510284424,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Hemp industry calls ban that takes effect Friday devastating as hope dims for a last-minute deal - AP News",
+            "title": "Stellantis Scraps Sale of Canada Plant After Reaching Deal With Government - WSJ",
             "sentiment": "NEGATIVE",
-            "score": 0.920470654964447,
+            "score": 0.9437196850776672,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Stock futures dip after Thursday\u2019s broad sell-off rocks major indexes: Live updates - CNBC",
+            "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal - TechCrunch",
             "sentiment": "NEGATIVE",
-            "score": 0.9733215570449829,
+            "score": 0.8652123212814331,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Cyberattacks are hitting state agencies. Many have lost grant funding for web security - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9612557888031006,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Jensen Huang Continues Undefeated Tour of Making Congressional Committees Really Angry - Gizmodo",
+            "sentiment": "NEGATIVE",
+            "score": 0.8967397212982178,
             "signal": "BEARISH",
             "tickers": [
-                "INTC",
-                "NVDA"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "INTC",
-                    "impact": "negative",
-                    "relevance": "medium"
-                },
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "Anthropic says \u2018catastrophic\u2019 AI risks have grown since last assessment - Al Jazeera",
-            "sentiment": "POSITIVE",
-            "score": 0.9128372073173523,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "'Going to hurt': Cyberattacks disrupt unemployment portals in 6 states - USA Today",
-            "sentiment": "NEGATIVE",
-            "score": 0.9679166078567505,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Texas Grid Postpones 18 AI Projects in Abbott-Mandated Audit - Bloomberg",
-            "sentiment": "NEGATIVE",
-            "score": 0.9696030616760254,
-            "signal": "BEARISH",
-            "tickers": [
+                "NVDA",
                 "INTC"
             ],
             "primary_ticker": null,
             "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                },
                 {
                     "ticker": "INTC",
                     "impact": "negative",
@@ -101,7 +195,7 @@
         {
             "title": "Nutribullet Recalls Over 30 Million Blenders After Hundreds of Injuries - Gizmodo",
             "sentiment": "NEGATIVE",
-            "score": 0.937946617603302,
+            "score": 0.9379470348358154,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -110,7 +204,16 @@
         {
             "title": "Europe seeks to halt global US controls on AI hardware - Financial Times",
             "sentiment": "NEGATIVE",
-            "score": 0.7256922125816345,
+            "score": 0.7256923913955688,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Illinois temporarily unable to pay employees or vendors as third party reports cyber threat - Capitol News Illinois",
+            "sentiment": "NEGATIVE",
+            "score": 0.9669686555862427,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -134,35 +237,9 @@
             ]
         },
         {
-            "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so. - MarketWatch",
-            "sentiment": "NEGATIVE",
-            "score": 0.9477306008338928,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Nvidia Stock Falls Anew After Disclosure Of Risks - Investor's Business Daily",
             "sentiment": "NEGATIVE",
             "score": 0.9625346660614014,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.948016881942749,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -186,9 +263,18 @@
             "ticker_impacts": []
         },
         {
-            "title": "\u2018Living on borrowed time\u2019: Microsoft President Brad Smith says an AI accident could hit critical infrastructure within 60 days - Fortune",
+            "title": "Trump brags that the economy is booming. His dire warnings signal that he\u2019s worried. - Politico",
             "sentiment": "NEGATIVE",
-            "score": 0.8673368692398071,
+            "score": 0.7009115219116211,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "\u2018Living on borrowed time\u2019: Microsoft president Brad Smith says an AI accident could hit critical infrastructure within 60 days - Yahoo",
+            "sentiment": "NEGATIVE",
+            "score": 0.9015437960624695,
             "signal": "BEARISH",
             "tickers": [
                 "MSFT"
@@ -205,16 +291,16 @@
         {
             "title": "Kevin Warsh\u2019s Fed Defied White House Demands and Hiked Rates to 4.25%. Hours Later, November CPI Showed Rising Groceries and 3.7% Inflation Wiping Out 22%-Bracket Gains on 4.70% Treasuries - Yahoo Finance",
             "sentiment": "NEGATIVE",
-            "score": 0.8833318948745728,
+            "score": 0.8833317756652832,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Micron Stock Suddenly Looks Immune to AI Jitters - Barron's",
+            "title": "Austin Council member calls for employee spending freeze - Austin Current",
             "sentiment": "NEGATIVE",
-            "score": 0.9006272554397583,
+            "score": 0.951693058013916,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -228,58 +314,6 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "The Morning Risk Report: Elizabeth Warren Sets Her Regulatory Sights on Big AI - WSJ",
-            "sentiment": "NEGATIVE",
-            "score": 0.8208813667297363,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "State of Iowa payment processing system taken offline by CGI out of abundance of caution - Governor Kim Reynolds (.gov)",
-            "sentiment": "NEGATIVE",
-            "score": 0.8541867136955261,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Home shoppers have options for taking some of the sting out of sharply higher mortgage rates - AP News",
-            "sentiment": "NEGATIVE",
-            "score": 0.8513766527175903,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Jensen Huang\u2019s Scandal Costs Him Up To $189 Million In Nvidia Stock Awards\u2014And Cuts His Salary To $1 - Forbes",
-            "sentiment": "NEGATIVE",
-            "score": 0.9536029696464539,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
         }
     ]
 }
