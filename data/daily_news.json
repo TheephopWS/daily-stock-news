@@ -1,9 +1,18 @@
 {
-    "last_updated": "2026-12-12 06:40:45 UTC",
-    "total_articles": 25,
-    "bullish_articles": 3,
-    "bearish_articles": 22,
+    "last_updated": "2026-12-12 09:30:51 UTC",
+    "total_articles": 21,
+    "bullish_articles": 2,
+    "bearish_articles": 19,
     "articles": [
+        {
+            "title": "Anthropic says \u2018catastrophic\u2019 AI risks have grown since last assessment - Al Jazeera",
+            "sentiment": "POSITIVE",
+            "score": 0.9128373265266418,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
         {
             "title": "Stock futures dip after Thursday\u2019s broad sell-off rocks major indexes: Live updates - CNBC",
             "sentiment": "NEGATIVE",
@@ -19,6 +28,29 @@
                     "ticker": "INTC",
                     "impact": "negative",
                     "relevance": "medium"
+                },
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Jensen Huang gets bipartisan criticism after testimony as lawmakers describe \u2018counterintelligence catastrophe\u2019 - NBC News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9475393891334534,
+            "signal": "BEARISH",
+            "tickers": [
+                "INTC",
+                "NVDA"
+            ],
+            "primary_ticker": "INTC",
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "high"
                 },
                 {
                     "ticker": "NVDA",
@@ -45,50 +77,18 @@
             ]
         },
         {
-            "title": "Asian Stocks to Slide on AI Jitters, Dollar Jumps: Markets Wrap - Bloomberg",
-            "sentiment": "NEGATIVE",
-            "score": 0.9678171277046204,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs - CNBC",
             "sentiment": "POSITIVE",
-            "score": 0.9196093082427979,
+            "score": 0.9516876339912415,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Jensen Huang\u2019s Classified Testimony Enrages Members of House Intel Committee - WIRED",
+            "title": "Europe seeks to halt global US controls on AI hardware - Financial Times",
             "sentiment": "NEGATIVE",
-            "score": 0.9117633700370789,
-            "signal": "BEARISH",
-            "tickers": [
-                "INTC",
-                "NVDA"
-            ],
-            "primary_ticker": "INTC",
-            "ticker_impacts": [
-                {
-                    "ticker": "INTC",
-                    "impact": "negative",
-                    "relevance": "high"
-                },
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane' - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.8885060548782349,
+            "score": 0.7256930470466614,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -112,10 +112,10 @@
             ]
         },
         {
-            "title": "EXTRA EXTRA: Toledo\u2019s nearly 200-year-old newspaper finds a buyer, will continue operating - WTVG",
-            "sentiment": "POSITIVE",
-            "score": 0.8064325451850891,
-            "signal": "BULLISH",
+            "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so. - MarketWatch",
+            "sentiment": "NEGATIVE",
+            "score": 0.9477306008338928,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -140,16 +140,16 @@
         {
             "title": "Nscale\u2019s Data-Center Pause Sparks AI Selloff - WSJ",
             "sentiment": "NEGATIVE",
-            "score": 0.9089388251304626,
+            "score": 0.9608787298202515,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "AI is hurting the U.S. economy by taking over thousands of entry-level jobs, new analysis finds - CBS News",
+            "title": "Trump brags that the economy is booming. His dire warnings signal that he\u2019s worried. - Politico",
             "sentiment": "NEGATIVE",
-            "score": 0.9692099690437317,
+            "score": 0.7009111046791077,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -158,7 +158,7 @@
         {
             "title": "\u2018Living on borrowed time\u2019: Microsoft President Brad Smith says an AI accident could hit critical infrastructure within 60 days - Fortune",
             "sentiment": "NEGATIVE",
-            "score": 0.8673368692398071,
+            "score": 0.8673372268676758,
             "signal": "BEARISH",
             "tickers": [
                 "MSFT"
@@ -201,7 +201,7 @@
         {
             "title": "31.5 million Nutribullet blenders recalled after hundreds of cut and burn injuries - CBS News",
             "sentiment": "NEGATIVE",
-            "score": 0.9383076429367065,
+            "score": 0.938307523727417,
             "signal": "BEARISH",
             "tickers": [
                 "AMZN",
@@ -222,15 +222,6 @@
             ]
         },
         {
-            "title": "Here's the inflation breakdown for November 2026 \u2014 in one chart - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.9525377154350281,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Kevin Warsh\u2019s Fed Defied White House Demands and Hiked Rates to 4.25%. Hours Later, November CPI Showed Rising Groceries and 3.7% Inflation Wiping Out 22%-Bracket Gains on 4.70% Treasuries - Yahoo Finance",
             "sentiment": "NEGATIVE",
             "score": 0.8833318948745728,
@@ -238,23 +229,6 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Nvidia\u2019s AI Servers Now Cost $2.7 Million on China\u2019s Black Market. Here\u2019s Why - TipRanks",
-            "sentiment": "NEGATIVE",
-            "score": 0.7037593126296997,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
         },
         {
             "title": "Micron Stock Suddenly Looks Immune to AI Jitters - Barron's",
@@ -275,18 +249,18 @@
             "ticker_impacts": []
         },
         {
-            "title": "Cochise County approves SpaceX data center near Willcox after tense 8-hour meeting - ABC15 Arizona",
-            "sentiment": "POSITIVE",
-            "score": 0.7646816372871399,
-            "signal": "BULLISH",
+            "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9723815321922302,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Illinois payment system offline as vendor investigates security concern - FOX 32 Chicago",
+            "title": "State of Iowa payment processing system taken offline by CGI out of abundance of caution - Governor Kim Reynolds (.gov)",
             "sentiment": "NEGATIVE",
-            "score": 0.8781207203865051,
+            "score": 0.8541868925094604,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -295,25 +269,7 @@
         {
             "title": "Home shoppers have options for taking some of the sting out of sharply higher mortgage rates - AP News",
             "sentiment": "NEGATIVE",
-            "score": 0.8513766527175903,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "\u2018A gun to our head\u2019: Dutch Minister warns Congress not to steamroll Europe on chip controls - Politico",
-            "sentiment": "NEGATIVE",
-            "score": 0.9070125222206116,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Austin official resigns after credit card probe - Austin Current",
-            "sentiment": "NEGATIVE",
-            "score": 0.9518430233001709,
+            "score": 0.8513761758804321,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
