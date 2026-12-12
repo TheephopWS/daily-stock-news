@@ -1,9 +1,32 @@
 {
-    "last_updated": "2026-12-12 03:34:01 UTC",
-    "total_articles": 27,
-    "bullish_articles": 4,
-    "bearish_articles": 23,
+    "last_updated": "2026-12-12 06:40:45 UTC",
+    "total_articles": 25,
+    "bullish_articles": 3,
+    "bearish_articles": 22,
     "articles": [
+        {
+            "title": "Stock futures dip after Thursday\u2019s broad sell-off rocks major indexes: Live updates - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9733215570449829,
+            "signal": "BEARISH",
+            "tickers": [
+                "INTC",
+                "NVDA"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                },
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
         {
             "title": "Texas Grid Postpones 18 AI Projects in Abbott-Mandated Audit - Bloomberg",
             "sentiment": "NEGATIVE",
@@ -24,8 +47,17 @@
         {
             "title": "Asian Stocks to Slide on AI Jitters, Dollar Jumps: Markets Wrap - Bloomberg",
             "sentiment": "NEGATIVE",
-            "score": 0.9678170084953308,
+            "score": 0.9678171277046204,
             "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs - CNBC",
+            "sentiment": "POSITIVE",
+            "score": 0.9196093082427979,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -33,7 +65,7 @@
         {
             "title": "Jensen Huang\u2019s Classified Testimony Enrages Members of House Intel Committee - WIRED",
             "sentiment": "NEGATIVE",
-            "score": 0.9117633104324341,
+            "score": 0.9117633700370789,
             "signal": "BEARISH",
             "tickers": [
                 "INTC",
@@ -56,7 +88,7 @@
         {
             "title": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane' - Yahoo Finance",
             "sentiment": "NEGATIVE",
-            "score": 0.8885059952735901,
+            "score": 0.8885060548782349,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -78,15 +110,6 @@
                     "relevance": "high"
                 }
             ]
-        },
-        {
-            "title": "Costco Earnings Rise Above Views On Surging Sales - Investor's Business Daily",
-            "sentiment": "POSITIVE",
-            "score": 0.9424200654029846,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
         },
         {
             "title": "EXTRA EXTRA: Toledo\u2019s nearly 200-year-old newspaper finds a buyer, will continue operating - WTVG",
@@ -117,7 +140,7 @@
         {
             "title": "Nscale\u2019s Data-Center Pause Sparks AI Selloff - WSJ",
             "sentiment": "NEGATIVE",
-            "score": 0.908939003944397,
+            "score": 0.9089388251304626,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -126,16 +149,7 @@
         {
             "title": "AI is hurting the U.S. economy by taking over thousands of entry-level jobs, new analysis finds - CBS News",
             "sentiment": "NEGATIVE",
-            "score": 0.8708987236022949,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "New Zealand finds design problems with an Airbus jet switch that killed an engine during a flight - NBC News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9326521158218384,
+            "score": 0.9692099690437317,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -144,7 +158,7 @@
         {
             "title": "\u2018Living on borrowed time\u2019: Microsoft President Brad Smith says an AI accident could hit critical infrastructure within 60 days - Fortune",
             "sentiment": "NEGATIVE",
-            "score": 0.8673372268676758,
+            "score": 0.8673368692398071,
             "signal": "BEARISH",
             "tickers": [
                 "MSFT"
@@ -187,21 +201,21 @@
         {
             "title": "31.5 million Nutribullet blenders recalled after hundreds of cut and burn injuries - CBS News",
             "sentiment": "NEGATIVE",
-            "score": 0.938307523727417,
+            "score": 0.9383076429367065,
             "signal": "BEARISH",
             "tickers": [
-                "WMT",
-                "AMZN"
+                "AMZN",
+                "WMT"
             ],
             "primary_ticker": null,
             "ticker_impacts": [
                 {
-                    "ticker": "WMT",
+                    "ticker": "AMZN",
                     "impact": "negative",
                     "relevance": "medium"
                 },
                 {
-                    "ticker": "AMZN",
+                    "ticker": "WMT",
                     "impact": "negative",
                     "relevance": "medium"
                 }
@@ -210,7 +224,7 @@
         {
             "title": "Here's the inflation breakdown for November 2026 \u2014 in one chart - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.9525377750396729,
+            "score": 0.9525377154350281,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -226,6 +240,23 @@
             "ticker_impacts": []
         },
         {
+            "title": "Nvidia\u2019s AI Servers Now Cost $2.7 Million on China\u2019s Black Market. Here\u2019s Why - TipRanks",
+            "sentiment": "NEGATIVE",
+            "score": 0.7037593126296997,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
             "title": "Micron Stock Suddenly Looks Immune to AI Jitters - Barron's",
             "sentiment": "NEGATIVE",
             "score": 0.9006272554397583,
@@ -235,32 +266,18 @@
             "ticker_impacts": []
         },
         {
-            "title": "NYC Delivery Protection Act: Mamdani, City Council reach deal on Amazon delivery regulations - ABC7 New York",
-            "sentiment": "POSITIVE",
-            "score": 0.7760306000709534,
-            "signal": "BULLISH",
-            "tickers": [
-                "AMD",
-                "AMZN"
-            ],
-            "primary_ticker": "AMD",
-            "ticker_impacts": [
-                {
-                    "ticker": "AMD",
-                    "impact": "positive",
-                    "relevance": "high"
-                },
-                {
-                    "ticker": "AMZN",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
+            "title": "Bottom falls out of West Coast housing market as sales plummet and prices hit new low - New York Post",
+            "sentiment": "NEGATIVE",
+            "score": 0.9664050936698914,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "Cochise County approves SpaceX data center near Willcox after tense 8-hour meeting - ABC15 Arizona",
             "sentiment": "POSITIVE",
-            "score": 0.7646816968917847,
+            "score": 0.7646816372871399,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -276,26 +293,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Nvidia just put a giant warning label on its own stock - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.9696865677833557,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
             "title": "Home shoppers have options for taking some of the sting out of sharply higher mortgage rates - AP News",
             "sentiment": "NEGATIVE",
-            "score": 0.8513761758804321,
+            "score": 0.8513766527175903,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -304,34 +304,16 @@
         {
             "title": "\u2018A gun to our head\u2019: Dutch Minister warns Congress not to steamroll Europe on chip controls - Politico",
             "sentiment": "NEGATIVE",
-            "score": 0.9070126414299011,
+            "score": 0.9070125222206116,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Austin city administrator resigns amid $200K credit card misuse allegations - Austin American-Statesman",
+            "title": "Austin official resigns after credit card probe - Austin Current",
             "sentiment": "NEGATIVE",
-            "score": 0.921436607837677,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "2 arrested in fatal shooting of 59-year-old Popeyes worker - FOX 5 Atlanta",
-            "sentiment": "NEGATIVE",
-            "score": 0.886280357837677,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Existing home sales tumbled to lowest level since 2010 in November - NBC News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9753382205963135,
+            "score": 0.9518430233001709,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
