@@ -1,8 +1,8 @@
 {
-    "last_updated": "2026-12-13 09:31:31 UTC",
-    "total_articles": 25,
-    "bullish_articles": 3,
-    "bearish_articles": 22,
+    "last_updated": "2026-12-13 12:36:03 UTC",
+    "total_articles": 31,
+    "bullish_articles": 6,
+    "bearish_articles": 25,
     "articles": [
         {
             "title": "\u2018Unusual\u2019 cyber activity causes states to take health insurance marketplaces offline - NBC News",
@@ -42,7 +42,16 @@
         {
             "title": "More than 31 million Nutribullet blenders recalled for burn, cut risks - Fox Business",
             "sentiment": "NEGATIVE",
-            "score": 0.9078511595726013,
+            "score": 0.9078513383865356,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says - Bloomberg",
+            "sentiment": "NEGATIVE",
+            "score": 0.9725217819213867,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -60,7 +69,7 @@
         {
             "title": "Stock Market News Dec. 11, 2026: Nasdaq bounces 1% as major indexes clinch another weekly loss - MarketWatch",
             "sentiment": "NEGATIVE",
-            "score": 0.7770402431488037,
+            "score": 0.7770401835441589,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -69,7 +78,7 @@
         {
             "title": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.9034457802772522,
+            "score": 0.9034459590911865,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -86,7 +95,7 @@
         {
             "title": "Eli Lilly\u2019s GLP-1 Pill Wins Approval for Type 2 Diabetes - WSJ",
             "sentiment": "POSITIVE",
-            "score": 0.7531155943870544,
+            "score": 0.753115713596344,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -95,7 +104,7 @@
         {
             "title": "Iconic fast-food chain to abandon California headquarters, 100 stores face imminent closure - New York Post",
             "sentiment": "NEGATIVE",
-            "score": 0.9482313394546509,
+            "score": 0.9482313990592957,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -104,7 +113,7 @@
         {
             "title": "Fed\u2019s Waller Says He Read Trump\u2019s Email and Then Deleted It - Bloomberg",
             "sentiment": "NEGATIVE",
-            "score": 0.8728517293930054,
+            "score": 0.8728518486022949,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -113,7 +122,25 @@
         {
             "title": "Stellantis reverses sale of idled Canadian auto plant despite shifting Jeep production plans to US - AP News",
             "sentiment": "NEGATIVE",
-            "score": 0.867643415927887,
+            "score": 0.8676432967185974,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "SCHD: Nowhere To Hide In A Brutal Market (NYSEARCA:SCHD) - Seeking Alpha",
+            "sentiment": "POSITIVE",
+            "score": 0.8690598607063293,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Cyberattacks knocked state payroll systems offline. Here's what we know so far. - Yahoo Tech",
+            "sentiment": "NEGATIVE",
+            "score": 0.9591622948646545,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -122,11 +149,34 @@
         {
             "title": "5 reasons investors are freaking out about AI and fleeing stocks - CBS News",
             "sentiment": "NEGATIVE",
-            "score": 0.7791621685028076,
+            "score": 0.7791622281074524,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "Israel Replaces Netanyahu. Why Oil Prices, Exxon and Chevron Stocks, Are Slumping. - Barron's",
+            "sentiment": "NEGATIVE",
+            "score": 0.9699365496635437,
+            "signal": "BEARISH",
+            "tickers": [
+                "XOM",
+                "CVX"
+            ],
+            "primary_ticker": "XOM",
+            "ticker_impacts": [
+                {
+                    "ticker": "XOM",
+                    "impact": "negative",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "CVX",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Why Is Penny Stock Cable One (CABO) Up 136% Today? - TipRanks",
@@ -171,7 +221,7 @@
         {
             "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse' - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.9023043513298035,
+            "score": 0.9023045301437378,
             "signal": "BEARISH",
             "tickers": [
                 "INTC"
@@ -188,11 +238,28 @@
         {
             "title": "Jensen Huang had another bad day in Congress - TechCrunch",
             "sentiment": "NEGATIVE",
-            "score": 0.9333339929580688,
+            "score": 0.9333341121673584,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "Two Top Analyst Claim One of Broadcom\u2019s (AVGO) Mystery AI Customers Could Be SpaceX\u2019s xAI - TipRanks",
+            "sentiment": "POSITIVE",
+            "score": 0.9307502508163452,
+            "signal": "BULLISH",
+            "tickers": [
+                "AVGO"
+            ],
+            "primary_ticker": "AVGO",
+            "ticker_impacts": [
+                {
+                    "ticker": "AVGO",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Free market groups warn credit card interest rate cap would end rewards and cut credit access - Fox Business",
@@ -204,9 +271,18 @@
             "ticker_impacts": []
         },
         {
+            "title": "'We Knew There Were Problems,' Says Larry Ellison of the $27 Billion VA Health Records Deal. Oracle Is Down 50% in 2026 Ahead of Earnings - 24/7 Wall St.",
+            "sentiment": "NEGATIVE",
+            "score": 0.9597336649894714,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Bank stocks are crashing. 8 of America's biggest banks are now in a bear market. - Yahoo Finance",
             "sentiment": "NEGATIVE",
-            "score": 0.9390468597412109,
+            "score": 0.9390467405319214,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -215,7 +291,7 @@
         {
             "title": "Nvidia Stock Has Almost Erased Its Huang Bump. What Happens Next. - Barron's",
             "sentiment": "NEGATIVE",
-            "score": 0.9456250071525574,
+            "score": 0.9456248879432678,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -230,9 +306,9 @@
             ]
         },
         {
-            "title": "Stock market sell-off extends globally as AI fears mount - Yahoo Finance Singapore",
+            "title": "Tech sell-off hits global stocks and oil plunges to multi-month lows - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.9599275588989258,
+            "score": 0.9265488386154175,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -241,7 +317,7 @@
         {
             "title": "Fed rate hike lands at the worst possible moment for the anxious AI trade - Yahoo Finance",
             "sentiment": "NEGATIVE",
-            "score": 0.804627537727356,
+            "score": 0.8046275973320007,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -250,34 +326,48 @@
         {
             "title": "These 16 states are increasing minimum wage in the new year - WLWT",
             "sentiment": "POSITIVE",
-            "score": 0.9243896007537842,
+            "score": 0.9243893623352051,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Cyberattacks Take Down Payroll System For Wyoming State Employees - Cowboy State Daily",
-            "sentiment": "NEGATIVE",
-            "score": 0.938188910484314,
-            "signal": "BEARISH",
+            "title": "In-N-Out Burger breaks ground on first two New Mexico restaurants as expansion continues - Fox Business",
+            "sentiment": "POSITIVE",
+            "score": 0.9179204702377319,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "JPMorgan, Microsoft leaders warn Congress of AI's growing cyberthreat - Axios",
+            "sentiment": "NEGATIVE",
+            "score": 0.7755129933357239,
+            "signal": "BEARISH",
+            "tickers": [
+                "JPM",
+                "MSFT"
+            ],
+            "primary_ticker": "JPM",
+            "ticker_impacts": [
+                {
+                    "ticker": "JPM",
+                    "impact": "negative",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "MSFT",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "An city employee paid his company $220K undetected. Here\u2019s how - Austin Current",
             "sentiment": "NEGATIVE",
-            "score": 0.9187858700752258,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Trump ally Larry Ellison battered by lawmakers' fraud allegations over VA health records work - Politico",
-            "sentiment": "NEGATIVE",
-            "score": 0.9251939654350281,
+            "score": 0.9187859892845154,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
