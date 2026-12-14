@@ -1,9 +1,18 @@
 {
-    "last_updated": "2026-12-14 15:32:13 UTC",
-    "total_articles": 23,
-    "bullish_articles": 5,
+    "last_updated": "2026-12-14 18:34:09 UTC",
+    "total_articles": 22,
+    "bullish_articles": 4,
     "bearish_articles": 18,
     "articles": [
+        {
+            "title": "Alaska government payment system taken down as precaution amid multi-state cyberattack - Anchorage Daily News",
+            "sentiment": "NEGATIVE",
+            "score": 0.951697587966919,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
         {
             "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown - AP News",
             "sentiment": "NEGATIVE",
@@ -31,15 +40,6 @@
             ]
         },
         {
-            "title": "Bond funds keep losing value. Do they still belong in your 401(k)? - USA Today",
-            "sentiment": "NEGATIVE",
-            "score": 0.9134740233421326,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Creatine may help build muscle and strength even without exercise - Science Daily",
             "sentiment": "POSITIVE",
             "score": 0.9153982400894165,
@@ -58,9 +58,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - Yahoo Finance",
+            "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
             "sentiment": "POSITIVE",
-            "score": 0.7164396047592163,
+            "score": 0.7452139258384705,
             "signal": "BULLISH",
             "tickers": [
                 "NVDA"
@@ -70,6 +70,23 @@
                 {
                     "ticker": "NVDA",
                     "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Google may have paused its work with data labeling startup Mercor - TechCrunch",
+            "sentiment": "NEGATIVE",
+            "score": 0.7824264168739319,
+            "signal": "BEARISH",
+            "tickers": [
+                "GOOGL"
+            ],
+            "primary_ticker": "GOOGL",
+            "ticker_impacts": [
+                {
+                    "ticker": "GOOGL",
+                    "impact": "negative",
                     "relevance": "high"
                 }
             ]
@@ -130,17 +147,8 @@
         {
             "title": "The AI hiring slump for young graduates could be costing the US $11 billion a year - TechSpot",
             "sentiment": "NEGATIVE",
-            "score": 0.9395179152488708,
+            "score": 0.8453493714332581,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Here's how much new retirees can safely withdraw from savings next year - Yahoo Finance",
-            "sentiment": "POSITIVE",
-            "score": 0.952409029006958,
-            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -155,25 +163,37 @@
             "ticker_impacts": []
         },
         {
-            "title": "Welcome to the $1 club, Jensen Huang - Business Insider",
-            "sentiment": "NEGATIVE",
-            "score": 0.9323904514312744,
-            "signal": "BEARISH",
+            "title": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 - The Motley Fool",
+            "sentiment": "POSITIVE",
+            "score": 0.8541029691696167,
+            "signal": "BULLISH",
             "tickers": [
                 "NVDA",
-                "AAPL"
+                "AI",
+                "INTC",
+                "AMD"
             ],
-            "primary_ticker": null,
+            "primary_ticker": "NVDA",
             "ticker_impacts": [
                 {
                     "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "medium"
+                    "impact": "positive",
+                    "relevance": "high"
                 },
                 {
-                    "ticker": "AAPL",
-                    "impact": "negative",
-                    "relevance": "medium"
+                    "ticker": "AI",
+                    "impact": "positive",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "INTC",
+                    "impact": "positive",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "AMD",
+                    "impact": "positive",
+                    "relevance": "high"
                 }
             ]
         },
@@ -225,15 +245,6 @@
             "sentiment": "NEGATIVE",
             "score": 0.9078513979911804,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Eli Lilly\u2019s GLP-1 Pill Wins Approval for Type 2 Diabetes - WSJ",
-            "sentiment": "POSITIVE",
-            "score": 0.7531150579452515,
-            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
