@@ -1,22 +1,39 @@
 {
-    "last_updated": "2026-12-14 09:36:05 UTC",
-    "total_articles": 22,
-    "bullish_articles": 2,
+    "last_updated": "2026-12-14 12:39:24 UTC",
+    "total_articles": 23,
+    "bullish_articles": 3,
     "bearish_articles": 20,
     "articles": [
         {
-            "title": "China unemployment: A top student applies for 500 jobs but lands none - BBC",
+            "title": "More than 1.8 million cases of Waffle House, Wendy's biscuits recalled over listeria contamination - Fox Business",
             "sentiment": "NEGATIVE",
-            "score": 0.9432134032249451,
+            "score": 0.7679628729820251,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - Yahoo Finance",
+            "title": "Amazon Pulls AI Toys After They Say Horrifying Things to Kids - The Bulwark",
+            "sentiment": "NEGATIVE",
+            "score": 0.7432172298431396,
+            "signal": "BEARISH",
+            "tickers": [
+                "AMZN"
+            ],
+            "primary_ticker": "AMZN",
+            "ticker_impacts": [
+                {
+                    "ticker": "AMZN",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
             "sentiment": "POSITIVE",
-            "score": 0.7164404392242432,
+            "score": 0.7452142238616943,
             "signal": "BULLISH",
             "tickers": [
                 "NVDA"
@@ -29,6 +46,15 @@
                     "relevance": "high"
                 }
             ]
+        },
+        {
+            "title": "\u2018Unusual\u2019 cyber activity disrupts health insurance marketplaces in multiple states - NBC News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9621439576148987,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "Exclusive | PepsiCo\u2019s Board Considers Replacements for CEO Ramon Laguarta - WSJ",
@@ -84,15 +110,6 @@
             "ticker_impacts": []
         },
         {
-            "title": "Multiple states take health insurance marketplaces offline over \u2018unusual\u2019 cyber activity - The Hill",
-            "sentiment": "NEGATIVE",
-            "score": 0.9578548073768616,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Fred Hutch researcher accuses OpenAI's GPT-6.3 Astra of passing off synthetic data as real - RuntimeWire",
             "sentiment": "NEGATIVE",
             "score": 0.7765322923660278,
@@ -134,27 +151,44 @@
             "score": 0.9323908686637878,
             "signal": "BEARISH",
             "tickers": [
-                "NVDA",
-                "AAPL"
+                "AAPL",
+                "NVDA"
             ],
             "primary_ticker": null,
             "ticker_impacts": [
                 {
-                    "ticker": "NVDA",
+                    "ticker": "AAPL",
                     "impact": "negative",
                     "relevance": "medium"
                 },
                 {
-                    "ticker": "AAPL",
+                    "ticker": "NVDA",
                     "impact": "negative",
                     "relevance": "medium"
                 }
             ]
         },
         {
-            "title": "Struggling endowment\u2019s aggressive turnaround bets draw scrutiny - Financial Times",
+            "title": "Social Security's 2027 Trump Bump Is Set to Deliver a Welcome \"Bonus\" for Up to 35 Million Retirees - The Motley Fool",
+            "sentiment": "POSITIVE",
+            "score": 0.8394502401351929,
+            "signal": "BULLISH",
+            "tickers": [
+                "COLA"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "COLA",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Employees at several large companies shut out from 401(k) access amid provider outage - ABC News - Breaking News, Latest News and Videos",
             "sentiment": "NEGATIVE",
-            "score": 0.9176909327507019,
+            "score": 0.9653822779655457,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -187,9 +221,9 @@
             ]
         },
         {
-            "title": "'Just terrifying': Customers are furious about cyber incident locking down Principal retirement accounts - Business Insider",
+            "title": "Micron Is Down 36% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by the End of 2027. - The Motley Fool",
             "sentiment": "NEGATIVE",
-            "score": 0.9609509706497192,
+            "score": 0.9665646553039551,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -238,29 +272,6 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Israel Replaces Netanyahu. Why Oil Prices, Exxon and Chevron Stocks, Are Slumping. - Barron's",
-            "sentiment": "NEGATIVE",
-            "score": 0.9699365496635437,
-            "signal": "BEARISH",
-            "tickers": [
-                "XOM",
-                "CVX"
-            ],
-            "primary_ticker": "XOM",
-            "ticker_impacts": [
-                {
-                    "ticker": "XOM",
-                    "impact": "negative",
-                    "relevance": "high"
-                },
-                {
-                    "ticker": "CVX",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
         }
     ]
 }
