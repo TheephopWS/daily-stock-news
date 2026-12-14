@@ -1,13 +1,22 @@
 {
-    "last_updated": "2026-12-14 00:56:20 UTC",
-    "total_articles": 22,
+    "last_updated": "2026-12-14 03:37:54 UTC",
+    "total_articles": 24,
     "bullish_articles": 2,
-    "bearish_articles": 20,
+    "bearish_articles": 22,
     "articles": [
         {
-            "title": "\u2018Unusual\u2019 cyber activity disrupts health insurance marketplaces in multiple states - NBC News",
+            "title": "The \u2018hidden\u2019 workers who make Christmas wreaths in Maine have been dying. The feds want to know why. - The Boston Globe",
             "sentiment": "NEGATIVE",
-            "score": 0.9621439576148987,
+            "score": 0.9233015179634094,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Homeowners Fight Invasive Plant That's 'Like Herpes' - Newser",
+            "sentiment": "NEGATIVE",
+            "score": 0.7319613695144653,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -31,6 +40,15 @@
             ]
         },
         {
+            "title": "OpenAI Comes Clean About Its Water Usage - Futurism",
+            "sentiment": "POSITIVE",
+            "score": 0.7361960411071777,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Half a million passengers' data potentially breached in cyberattack on budget airliners - Fox Business",
             "sentiment": "NEGATIVE",
             "score": 0.9523674845695496,
@@ -52,6 +70,24 @@
             "title": "OpenAI reportedly sees major revenue slowdown - TechCrunch",
             "sentiment": "NEGATIVE",
             "score": 0.9703114032745361,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Multiple states take health insurance marketplaces offline over \u2018unusual\u2019 cyber activity - The Hill",
+            "sentiment": "NEGATIVE",
+            "score": 0.9578548073768616,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Fred Hutch researcher accuses OpenAI's GPT-6.3 Astra of passing off synthetic data as real - RuntimeWire",
+            "sentiment": "NEGATIVE",
+            "score": 0.7765322923660278,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -85,18 +121,18 @@
             "ticker_impacts": []
         },
         {
-            "title": "NYC 'demon tenant' dragged out after 10 years of unpaid rent, terrorizing neighbors: landlord - New York Post",
+            "title": "Customers locked out of their retirement accounts for more than a week after cyber incident at major 401(k) provider - WCVB",
             "sentiment": "NEGATIVE",
-            "score": 0.9023371338844299,
+            "score": 0.9595327973365784,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "The 2 biggest threats to the stock market in 2027: Strategist - Yahoo Finance",
+            "title": "NYC 'demon tenant' dragged out after 10 years of unpaid rent, terrorizing neighbors: landlord - New York Post",
             "sentiment": "NEGATIVE",
-            "score": 0.8690718412399292,
+            "score": 0.9023371338844299,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -108,27 +144,27 @@
             "score": 0.9323908686637878,
             "signal": "BEARISH",
             "tickers": [
-                "AAPL",
-                "NVDA"
+                "NVDA",
+                "AAPL"
             ],
             "primary_ticker": null,
             "ticker_impacts": [
                 {
-                    "ticker": "AAPL",
+                    "ticker": "NVDA",
                     "impact": "negative",
                     "relevance": "medium"
                 },
                 {
-                    "ticker": "NVDA",
+                    "ticker": "AAPL",
                     "impact": "negative",
                     "relevance": "medium"
                 }
             ]
         },
         {
-            "title": "China Warns US Automakers Including GM Over Proposed Car Ban - Bloomberg.com",
+            "title": "Woolworths Shelves Thin Out as Stores Feel Cyberattack Effects - Bloomberg",
             "sentiment": "NEGATIVE",
-            "score": 0.9316040277481079,
+            "score": 0.9750303030014038,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -152,39 +188,13 @@
             ]
         },
         {
-            "title": "'Just terrifying': Customers are furious about cyber incident locking down Principal retirement accounts - Business Insider",
+            "title": "Stock Market News, Dec. 11, 2026: Nasdaq Rises, but Stocks Finish Lower for the Week - WSJ",
             "sentiment": "NEGATIVE",
-            "score": 0.9609509706497192,
+            "score": 0.9570600986480713,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Stock Market News Dec. 11, 2026: Nasdaq bounces 1% as major indexes clinch another weekly loss - MarketWatch",
-            "sentiment": "NEGATIVE",
-            "score": 0.7770402431488037,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.9034457802772522,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
         },
         {
             "title": "Eli Lilly\u2019s GLP-1 Pill Wins Approval for Type 2 Diabetes - WSJ",
@@ -196,9 +206,50 @@
             "ticker_impacts": []
         },
         {
-            "title": "5 reasons investors are freaking out about AI and fleeing stocks - CBS News",
+            "title": "Cyberattacks knocked state payroll systems offline. Here's what we know so far. - Yahoo Tech",
             "sentiment": "NEGATIVE",
-            "score": 0.7791621685028076,
+            "score": 0.9591622948646545,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Israel Replaces Netanyahu. Why Oil Prices, Exxon and Chevron Stocks, Are Slumping. - Barron's",
+            "sentiment": "NEGATIVE",
+            "score": 0.9699365496635437,
+            "signal": "BEARISH",
+            "tickers": [
+                "CVX",
+                "XOM"
+            ],
+            "primary_ticker": "CVX",
+            "ticker_impacts": [
+                {
+                    "ticker": "CVX",
+                    "impact": "negative",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "XOM",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "China & Taiwan Update, December 11, 2026 - Institute for the Study of War",
+            "sentiment": "NEGATIVE",
+            "score": 0.8395025134086609,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Republicans Who Live in Glass Houses\u2026 - The Bulwark",
+            "sentiment": "NEGATIVE",
+            "score": 0.7096128463745117,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -208,33 +259,6 @@
             "title": "Free market groups warn credit card interest rate cap would end rewards and cut credit access - Fox Business",
             "sentiment": "NEGATIVE",
             "score": 0.9608436226844788,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so. - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.9446033835411072,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Anthropic says \u2018catastrophic\u2019 AI risks have grown since last assessment - Al Jazeera",
-            "sentiment": "POSITIVE",
-            "score": 0.9128373265266418,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Cyberattacks Take Down Payroll System For Wyoming State Employees - Cowboy State Daily",
-            "sentiment": "NEGATIVE",
-            "score": 0.938188910484314,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
