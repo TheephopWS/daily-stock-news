@@ -1,17 +1,95 @@
 {
-    "last_updated": "2026-12-15 18:35:40 UTC",
+    "last_updated": "2026-12-15 21:30:06 UTC",
     "total_articles": 24,
-    "bullish_articles": 5,
-    "bearish_articles": 19,
+    "bullish_articles": 3,
+    "bearish_articles": 21,
     "articles": [
         {
-            "title": "Stocks\u2019 comeback attempt fails as S&P 500 retreats with tech and banks lower: Live updates - CNBC",
+            "title": "Chipotle removing non-stick grills after backlash, says 'our guests' trust matters most' - Yahoo Finance",
             "sentiment": "NEGATIVE",
-            "score": 0.9695878028869629,
+            "score": 0.9737921953201294,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "Stock market today: Dow, S&P 500, Nasdaq fall with Oracle earnings, AI trade in focus - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.8972862362861633,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Nvidia Stock Hits New Lows Amid 30% Drop In 2026; Is Nvidia A Buy Now? - Investor's Business Daily",
+            "sentiment": "NEGATIVE",
+            "score": 0.9722611308097839,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Boeing to cut more than 800 workers in Washington state - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9693974256515503,
+            "signal": "BEARISH",
+            "tickers": [
+                "BA"
+            ],
+            "primary_ticker": "BA",
+            "ticker_impacts": [
+                {
+                    "ticker": "BA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "The state's highest court just blocked sports betting on Kalshi in Mass. - NBC Boston",
+            "sentiment": "NEGATIVE",
+            "score": 0.879544734954834,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "FBI busts criminal group it alleges launched cyberattacks on US schools, hospitals and banks - CNN",
+            "sentiment": "NEGATIVE",
+            "score": 0.876137375831604,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "81 US agencies hit by AI hack exploiting Microsoft vulnerability \u2013 what we know - ZDNET",
+            "sentiment": "NEGATIVE",
+            "score": 0.8989226818084717,
+            "signal": "BEARISH",
+            "tickers": [
+                "MSFT"
+            ],
+            "primary_ticker": "MSFT",
+            "ticker_impacts": [
+                {
+                    "ticker": "MSFT",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Boeing 777X Faces Another Setback as GE9X Engine Fix Fails Testing - WSJ",
@@ -31,9 +109,18 @@
             ]
         },
         {
-            "title": "Stellantis plans to idle nine North American plants to cut inventories, costs - CNBC",
+            "title": "Campbell\u2019s quietly discontinued a staple soup \u2014 putting Christmas casseroles at risk - New York Post",
             "sentiment": "NEGATIVE",
-            "score": 0.8898863196372986,
+            "score": 0.8777222037315369,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "More Major Companies Report Retirement-Plan Blackouts After Principal Financial Hack - Forbes",
+            "sentiment": "NEGATIVE",
+            "score": 0.9384403228759766,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -57,9 +144,9 @@
             ]
         },
         {
-            "title": "Nearly 269,400 toy-related injuries were treated in emergency departments last year - WYFF",
+            "title": "China summons GM after CEO Mary Barra backs U.S. ban on Chinese cars - Fortune",
             "sentiment": "NEGATIVE",
-            "score": 0.9067315459251404,
+            "score": 0.9177953004837036,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -89,20 +176,37 @@
             "score": 0.9686033725738525,
             "signal": "BEARISH",
             "tickers": [
-                "META",
-                "MSFT"
+                "MSFT",
+                "META"
             ],
-            "primary_ticker": "META",
+            "primary_ticker": "MSFT",
             "ticker_impacts": [
-                {
-                    "ticker": "META",
-                    "impact": "negative",
-                    "relevance": "high"
-                },
                 {
                     "ticker": "MSFT",
                     "impact": "negative",
                     "relevance": "high"
+                },
+                {
+                    "ticker": "META",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "NVDA Stock Price Targets Cut By Evercore, BofA Amid Neocloud Funding Concerns, Rising Scrutiny - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.9324212670326233,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "medium"
                 }
             ]
         },
@@ -116,10 +220,10 @@
             "ticker_impacts": []
         },
         {
-            "title": "Hospital-wide network outage at Children's Hospital of Philadelphia - 6abc Philadelphia",
-            "sentiment": "NEGATIVE",
-            "score": 0.9554633498191833,
-            "signal": "BEARISH",
+            "title": "Shipping Giant Hapag-Lloyd Revises Offer for Israeli Carrier Zim - WSJ",
+            "sentiment": "POSITIVE",
+            "score": 0.949474573135376,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -134,18 +238,18 @@
             "ticker_impacts": []
         },
         {
-            "title": "These 3 factors increase the cost of living in Detroit - Crain's Detroit Business",
+            "title": "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks - Financial Times",
             "sentiment": "NEGATIVE",
-            "score": 0.7932092547416687,
+            "score": 0.7213389873504639,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Scoop: House Dems hit with early pressure for AI crackdown - Axios",
+            "title": "Nearly 269,400 toy-related injuries were treated in emergency departments last year - WBAL-TV",
             "sentiment": "NEGATIVE",
-            "score": 0.9489273428916931,
+            "score": 0.8918588161468506,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -161,58 +265,6 @@
             "ticker_impacts": []
         },
         {
-            "title": "Investors who once scrambled for a piece of OpenAI are increasingly racing for the exit. - Business Insider",
-            "sentiment": "POSITIVE",
-            "score": 0.9000828266143799,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "OpenAI Astra 6.3 Off to Strong Start After Prior Model\u2019s Stumble - Bloomberg.com",
-            "sentiment": "POSITIVE",
-            "score": 0.7980459928512573,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "More than 100,000 portable power banks recalled over fire, burn risk - Fox Business",
-            "sentiment": "NEGATIVE",
-            "score": 0.9505742788314819,
-            "signal": "BEARISH",
-            "tickers": [
-                "AMZN"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "AMZN",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.9688764810562134,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
             "title": "Japan Inc reports most bullish sentiment in three decades - Financial Times",
             "sentiment": "POSITIVE",
             "score": 0.8689023852348328,
@@ -222,54 +274,10 @@
             "ticker_impacts": []
         },
         {
-            "title": "Vietnam\u2019s Sun PhuQuoc Airways Inks $19.5 Billion Boeing Jet Deal - Bloomberg.com",
-            "sentiment": "POSITIVE",
-            "score": 0.9385948777198792,
-            "signal": "BULLISH",
-            "tickers": [
-                "BA"
-            ],
-            "primary_ticker": "BA",
-            "ticker_impacts": [
-                {
-                    "ticker": "BA",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Millions Locked Out of 401(k)s For 11 Days: What Happens To Their Money - Newsweek",
-            "sentiment": "NEGATIVE",
-            "score": 0.9462254047393799,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Holiday delivery costs rise due to fuel surcharges and steeper free shipping thresholds - AP News",
-            "sentiment": "NEGATIVE",
-            "score": 0.7714959383010864,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Little \u2018festive cheer\u2019 for borrowers facing back-to-back interest rate hikes - Yahoo Finance UK",
             "sentiment": "POSITIVE",
             "score": 0.9293167591094971,
             "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks - PBS",
-            "sentiment": "NEGATIVE",
-            "score": 0.9290621280670166,
-            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
