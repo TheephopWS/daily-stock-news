@@ -1,9 +1,44 @@
 {
-    "last_updated": "2026-12-16 21:27:49 UTC",
-    "total_articles": 14,
-    "bullish_articles": 3,
-    "bearish_articles": 11,
+    "last_updated": "2026-12-17 00:41:15 UTC",
+    "total_articles": 17,
+    "bullish_articles": 5,
+    "bearish_articles": 12,
     "articles": [
+        {
+            "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9656730890274048,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Gov. Kehoe declares state of emergency amid nationwide cyberattacks - FOX 2",
+            "sentiment": "NEGATIVE",
+            "score": 0.7504703998565674,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Nvidia Stocks Fall 2.69% After Reuters Reports Halt to China-Compliant AI Chip Shipments - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.9645606875419617,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
         {
             "title": "Dow falls 500 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates - CNBC",
             "sentiment": "NEGATIVE",
@@ -16,6 +51,23 @@
             "ticker_impacts": [
                 {
                     "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Exclusive | Amazon contractors fret NYC's Delivery Protection Act will devastate their business: sources - New York Post",
+            "sentiment": "NEGATIVE",
+            "score": 0.9480215907096863,
+            "signal": "BEARISH",
+            "tickers": [
+                "AMZN"
+            ],
+            "primary_ticker": "AMZN",
+            "ticker_impacts": [
+                {
+                    "ticker": "AMZN",
                     "impact": "negative",
                     "relevance": "high"
                 }
@@ -40,6 +92,24 @@
             "ticker_impacts": []
         },
         {
+            "title": "Micron Is Down Around 39% Since June. Is It a Buy Before Dec. 17? - The Motley Fool",
+            "sentiment": "NEGATIVE",
+            "score": 0.9666658043861389,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Brightspeed files Chapter 11 with $2.5B lifeline - Light Reading",
+            "sentiment": "POSITIVE",
+            "score": 0.9217196106910706,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion - CNBC",
             "sentiment": "POSITIVE",
             "score": 0.9467958211898804,
@@ -47,23 +117,6 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Nvidia reportedly pauses AI chip shipments to China - TechCrunch",
-            "sentiment": "NEGATIVE",
-            "score": 0.9124603867530823,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
         },
         {
             "title": "AstraZeneca to Buy US Biotech Rhythm for Up to $11.2 Billion - Bloomberg.com",
@@ -75,54 +128,40 @@
             "ticker_impacts": []
         },
         {
-            "title": "AI boom adds to stubborn U.S. inflation, wholesale-price report shows - MarketWatch",
+            "title": "Pfizer\u2019s $5 Billion Patent Headache Is Coming Faster Than Its Obesity Bet - Barron's",
             "sentiment": "NEGATIVE",
-            "score": 0.9509185552597046,
+            "score": 0.9742465615272522,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Cyberattack leaves shelves empty and halts online shopping at Australian grocery stores - NBC News",
-            "sentiment": "NEGATIVE",
-            "score": 0.968743085861206,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "More unemployment offices go dark amid major cyberattacks - The Washington Post",
-            "sentiment": "NEGATIVE",
-            "score": 0.930290162563324,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings - Investor's Business Daily",
+            "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade - Yahoo Finance",
             "sentiment": "POSITIVE",
-            "score": 0.7377195954322815,
+            "score": 0.925973117351532,
             "signal": "BULLISH",
-            "tickers": [
-                "NVDA",
-                "TSLA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "positive",
-                    "relevance": "high"
-                },
-                {
-                    "ticker": "TSLA",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance",
+            "sentiment": "POSITIVE",
+            "score": 0.8989001512527466,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap - Bloomberg.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.9709459543228149,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "Stellantis to Pause Production at Nine North American Plants - Edmunds",
@@ -134,27 +173,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "The state's highest court just blocked sports betting on Kalshi in Mass. - NBC Boston",
+            "title": "How a cap on credit card interest rates could impact borrowers and rewards programs - PBS",
             "sentiment": "NEGATIVE",
-            "score": 0.8795446753501892,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "More Major Companies Report Retirement-Plan Blackouts After Principal Financial Hack - Forbes",
-            "sentiment": "NEGATIVE",
-            "score": 0.938440203666687,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "A Housing Recession Is Taking Hold Across the US, Hurting Both Buyers and Sellers - Bloomberg",
-            "sentiment": "NEGATIVE",
-            "score": 0.9698253273963928,
+            "score": 0.8964456915855408,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
