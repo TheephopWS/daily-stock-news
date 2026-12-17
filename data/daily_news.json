@@ -1,8 +1,8 @@
 {
-    "last_updated": "2026-12-17 18:27:54 UTC",
-    "total_articles": 25,
-    "bullish_articles": 7,
-    "bearish_articles": 18,
+    "last_updated": "2026-12-17 21:26:58 UTC",
+    "total_articles": 31,
+    "bullish_articles": 8,
+    "bearish_articles": 23,
     "articles": [
         {
             "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
@@ -14,18 +14,61 @@
             "ticker_impacts": []
         },
         {
-            "title": "Anthropic Stock Cleared a Big Hurdle and There\u2019s No Stopping It - Barron's",
-            "sentiment": "POSITIVE",
-            "score": 0.8345540761947632,
-            "signal": "BULLISH",
+            "title": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9672858119010925,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Stock market today: Dow sinks, S&P 500 and Nasdaq drift higher as Nvidia stock rebounds - Yahoo Finance",
+            "title": "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.7394809722900391,
+            "score": 0.9053964018821716,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "AMD, Broadcom, Micron among Cantor's top semiconductor stocks for 2027 (AMD) - Seeking Alpha",
+            "sentiment": "POSITIVE",
+            "score": 0.7188849449157715,
+            "signal": "BULLISH",
+            "tickers": [
+                "AMD"
+            ],
+            "primary_ticker": "AMD",
+            "ticker_impacts": [
+                {
+                    "ticker": "AMD",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings - Yahoo Finance",
+            "sentiment": "POSITIVE",
+            "score": 0.926179826259613,
+            "signal": "BULLISH",
+            "tickers": [
+                "AAPL"
+            ],
+            "primary_ticker": "AAPL",
+            "ticker_impacts": [
+                {
+                    "ticker": "AAPL",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Inside the Commerce Dept. as it fast-tracked Nvidia while delaying others - The Washington Post",
+            "sentiment": "NEGATIVE",
+            "score": 0.8013095855712891,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -40,36 +83,116 @@
             ]
         },
         {
-            "title": "\u2018Killer bread\u2019: How aluminium flakes triggered sliced loaves recall in US - Al Jazeera",
+            "title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.8459861874580383,
-            "signal": "BEARISH",
-            "tickers": [
-                "META"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "META",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "New Zealand issues cyberattack emergency checklist for food, cash and outages - Fox News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9502891302108765,
+            "score": 0.9704645276069641,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Wall Street under pressure as 2026 gains slip away - CNBC",
+            "title": "Rocket Lab Stock Sinks After FCC Approves Iridium Deal. Why SpaceX Stands Apart. - Barron's",
             "sentiment": "NEGATIVE",
-            "score": 0.9715075492858887,
+            "score": 0.8789359927177429,
             "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Goldman, Apollo Weigh $17 Billion Chip Debt Deal for Anthropic - Bloomberg",
+            "sentiment": "POSITIVE",
+            "score": 0.765564501285553,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Women say estrogen patches remain hard to find. The ripple effect is hitting other menopause meds - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9096025824546814,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027 - CNBC",
+            "sentiment": "POSITIVE",
+            "score": 0.7799314260482788,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Billionaire CEO Alex Karp says that at his $425 billion firm, Palantir, he likes to hire the \u2018unusually jagged\u2019 talent that often gets fired elsewhere - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.8127450346946716,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Kim Kardashian issues groveling apology to Kourtney after Lemme founder\u2019s $1B sale - Page Six",
+            "sentiment": "NEGATIVE",
+            "score": 0.9113694429397583,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Campbell's confirms beloved soup is gone for good while fans race to find remaining cans - Fox News",
+            "sentiment": "NEGATIVE",
+            "score": 0.7701009511947632,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "NYC faces period of economic volatility, recessionary fears, report says - Gothamist",
+            "sentiment": "NEGATIVE",
+            "score": 0.9671009182929993,
+            "signal": "BEARISH",
+            "tickers": [
+                "INTC"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9743136763572693,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Exclusive | Databricks Hits $236 Billion Valuation With New Investment - WSJ",
+            "sentiment": "POSITIVE",
+            "score": 0.8458644151687622,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -84,40 +207,66 @@
             "ticker_impacts": []
         },
         {
-            "title": "After Six Years of Bond Losses, 5% Yields Lure Wall Street Back - Bloomberg.com",
+            "title": "Ray Dalio says heavily indebted countries like the U.S. won\u2019t default\u2014instead, they\u2019ll devalue their currency as inflation runs rampant - Fortune",
             "sentiment": "NEGATIVE",
-            "score": 0.7474613785743713,
+            "score": 0.8428218364715576,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Why Is LAES Stock Plunging 21% Overnight Today? - Yahoo Finance",
+            "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.9684345126152039,
+            "score": 0.9248915314674377,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "2 planes collide at JFK Airport: El Al, Delta Connection - ABC7 New York",
+            "title": "Congress let a hemp ban take effect. Now businesses are paying the price - The Hill",
             "sentiment": "NEGATIVE",
-            "score": 0.9053382277488708,
+            "score": 0.8261582255363464,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations - CNBC",
+            "title": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus - WSJ",
+            "sentiment": "POSITIVE",
+            "score": 0.8093473315238953,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Contractors face a no-win choice: Cooperate with Democrats, and face Trump\u2019s wrath. Refuse, and answer to the public - CNN",
             "sentiment": "NEGATIVE",
-            "score": 0.9689224362373352,
+            "score": 0.7553405165672302,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "Nvidia stock halves from October\u2019s record high - Financial Times",
+            "sentiment": "NEGATIVE",
+            "score": 0.9712157249450684,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Chipotle to remove nonstick grill covers after consumer backlash on social media - NBC News",
@@ -129,78 +278,50 @@
             "ticker_impacts": []
         },
         {
-            "title": "Stellantis to pause production at North American plants in early 2027 - Fox Business",
-            "sentiment": "NEGATIVE",
-            "score": 0.9413715600967407,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Amazon doubles down on threat to move delivery operations out of NYC if Mamdani-backed bill passes - Yahoo Finance",
             "sentiment": "NEGATIVE",
             "score": 0.8873562216758728,
             "signal": "BEARISH",
             "tickers": [
-                "AMZN",
-                "AMD"
+                "AMD",
+                "AMZN"
             ],
-            "primary_ticker": "AMZN",
+            "primary_ticker": "AMD",
             "ticker_impacts": [
                 {
-                    "ticker": "AMZN",
+                    "ticker": "AMD",
                     "impact": "negative",
                     "relevance": "high"
                 },
                 {
-                    "ticker": "AMD",
+                    "ticker": "AMZN",
                     "impact": "negative",
                     "relevance": "high"
                 }
             ]
         },
         {
-            "title": "It Turns Out the NSA Has Been Pulling Strings at OpenAI and Anthropic as This Whole Encryption Debacle Has Unfolded - Futurism",
+            "title": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low - Investor's Business Daily",
             "sentiment": "NEGATIVE",
-            "score": 0.9147517085075378,
+            "score": 0.9697690606117249,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Government agencies face onslaught of cyberattacks fueled by \"dirt cheap\" AI - CBS News",
-            "sentiment": "NEGATIVE",
-            "score": 0.7463369965553284,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores - AP News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9656730890274048,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Truth Social Stock Falling Precipitously After \"Very Random\" Merger With Fusion Energy Company - Futurism",
             "sentiment": "NEGATIVE",
             "score": 0.9664790630340576,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "2027 Lexus TZ Is Definitively The Best Electric SUV Of 2022 - Jalopnik",
-            "sentiment": "POSITIVE",
-            "score": 0.9313622117042542,
-            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -215,71 +336,22 @@
             "ticker_impacts": []
         },
         {
-            "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade - Yahoo Finance",
-            "sentiment": "POSITIVE",
-            "score": 0.925973117351532,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance",
-            "sentiment": "POSITIVE",
-            "score": 0.8989002108573914,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Senators press airlines over complaints that passengers aren't getting refunds for canceled flights - CBS News",
+            "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.928304135799408,
+            "score": 0.9614623188972473,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Tesla wins EU-wide approval vote for Assisted Driving, formerly \u2018FSD\u2019 - Electrek",
+            "title": "Oracle's data center secret: 70% of new AI capacity came from outside its biggest sites - Yahoo Finance",
             "sentiment": "POSITIVE",
-            "score": 0.9019906520843506,
+            "score": 0.9262832403182983,
             "signal": "BULLISH",
-            "tickers": [
-                "TSLA"
-            ],
-            "primary_ticker": "TSLA",
-            "ticker_impacts": [
-                {
-                    "ticker": "TSLA",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Micron Stock Price Forecast: What to Expect from MU\u2019s Q1 Earnings on December 17 - TipRanks",
-            "sentiment": "POSITIVE",
-            "score": 0.7044367790222168,
-            "signal": "BULLISH",
-            "tickers": [
-                "MU",
-                "EPS"
-            ],
+            "tickers": [],
             "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "MU",
-                    "impact": "positive",
-                    "relevance": "medium"
-                },
-                {
-                    "ticker": "EPS",
-                    "impact": "positive",
-                    "relevance": "medium"
-                }
-            ]
+            "ticker_impacts": []
         }
     ]
 }
