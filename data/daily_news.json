@@ -1,9 +1,71 @@
 {
-    "last_updated": "2026-12-19 18:27:43 UTC",
-    "total_articles": 25,
-    "bullish_articles": 9,
-    "bearish_articles": 16,
+    "last_updated": "2026-12-19 21:27:29 UTC",
+    "total_articles": 32,
+    "bullish_articles": 7,
+    "bearish_articles": 25,
     "articles": [
+        {
+            "title": "Stock market today: Dow, S&P 500, Nasdaq rally for third day after Micron earnings - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.9278888702392578,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "DEA Judge Rejects Trump Administration Proposal To Reschedule Non-Medical Marijuana, Saying It Should Stay In Schedule I - Marijuana Moment",
+            "sentiment": "NEGATIVE",
+            "score": 0.8155887722969055,
+            "signal": "BEARISH",
+            "tickers": [
+                "DEA"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "DEA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "The company behind Cash App settles with DOJ for almost $1B over money laundering charges - NBC News",
+            "sentiment": "NEGATIVE",
+            "score": 0.7005177736282349,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Nike to Freeze Hiring, Cut Back on Travel in Effort to Offset Weak Sales - Bloomberg.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.952256441116333,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Major airline shutting down and cutting all US routes after 38 years - New York Post",
+            "sentiment": "NEGATIVE",
+            "score": 0.9582803845405579,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Micron Investors Take Profits After Fiscal Q1 Beat, Raise - Investor's Business Daily",
+            "sentiment": "NEGATIVE",
+            "score": 0.9716578722000122,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
         {
             "title": "Theranos founder Elizabeth Holmes files motion to vacate conviction - The Washington Post",
             "sentiment": "NEGATIVE",
@@ -14,13 +76,65 @@
             "ticker_impacts": []
         },
         {
-            "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings - Yahoo Finance",
+            "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice - WLWT",
             "sentiment": "NEGATIVE",
-            "score": 0.9577056765556335,
+            "score": 0.9587832093238831,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "Whistleblower warns FAA\u2019s \u2018hasty\u2019 rollout of AI tool puts flying public at risk - NPR",
+            "sentiment": "NEGATIVE",
+            "score": 0.8586851954460144,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Massive sinkhole opens, building evacuated after water main break in Brooklyn, city officials say - CBS News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9577996730804443,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "American Rheinmetall and Port Tampa Bay Sign MOU for GMF140 Frigate Shipyard - Naval News",
+            "sentiment": "POSITIVE",
+            "score": 0.9105535745620728,
+            "signal": "BULLISH",
+            "tickers": [
+                "META"
+            ],
+            "primary_ticker": "META",
+            "ticker_impacts": [
+                {
+                    "ticker": "META",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Nvidia is making AI cloud providers police their customers\u2019 customer, documents show - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.8714701533317566,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound - CNBC",
@@ -57,6 +171,15 @@
             ]
         },
         {
+            "title": "After Court Battle, CDC Reinstates 250 Employees - Newser",
+            "sentiment": "NEGATIVE",
+            "score": 0.9486744999885559,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "The U.S. economy may not be in a recession, but the housing market is - Axios",
             "sentiment": "NEGATIVE",
             "score": 0.9659410715103149,
@@ -64,23 +187,6 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress - CNBC",
-            "sentiment": "POSITIVE",
-            "score": 0.9473076462745667,
-            "signal": "BULLISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
         },
         {
             "title": "Arizona regulators approve APS rate increase after nearly 15-hour meeting - AZ Family",
@@ -92,18 +198,53 @@
             "ticker_impacts": []
         },
         {
-            "title": "German semiconductor stocks fall after Micron\u2019s post-earnings slump - Yahoo Finance",
+            "title": "Vail Resorts faces setback amid key season for world\u2019s largest resort operator, Colorado mountain towns - The Colorado Sun",
             "sentiment": "NEGATIVE",
-            "score": 0.974949300289154,
+            "score": 0.9719361662864685,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Bank of Japan raises rates to 31-year high - Financial Times",
+            "title": "Broadcom CEO Hock Tan Just Delivered Terrible News for Nvidia Stock Investors - The Motley Fool",
+            "sentiment": "NEGATIVE",
+            "score": 0.9583154916763306,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "\u2018When something goes wrong, who gets a call?\u2019: Meg O\u2019Neill vows to shake up BP - Financial Times",
+            "sentiment": "NEGATIVE",
+            "score": 0.9465418457984924,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Banning Chinese cars for 15 years won\u2019t fix Detroit\u2019s real problem\u2014and may leave it further behind, says auto analyst - Fortune",
+            "sentiment": "NEGATIVE",
+            "score": 0.8647342324256897,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "BOJ raises interest rates to 31-year high - Yahoo Finance",
             "sentiment": "POSITIVE",
-            "score": 0.9403695464134216,
+            "score": 0.9321459531784058,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -113,15 +254,6 @@
             "title": "Major last-mile shipper abruptly suspends US shipments amid holiday peak - ABC News - Breaking News, Latest News and Videos",
             "sentiment": "NEGATIVE",
             "score": 0.9190098643302917,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Trader Joe\u2019s shoppers heartbroken after beloved holiday appetizer disappears - Fox Business",
-            "sentiment": "NEGATIVE",
-            "score": 0.8504391312599182,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -164,32 +296,6 @@
             "ticker_impacts": []
         },
         {
-            "title": "Nike Stock (NKE) Drops After Financial Results Miss Wall Street Targets - TipRanks",
-            "sentiment": "NEGATIVE",
-            "score": 0.9759135246276855,
-            "signal": "BEARISH",
-            "tickers": [
-                "NKE"
-            ],
-            "primary_ticker": "NKE",
-            "ticker_impacts": [
-                {
-                    "ticker": "NKE",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - ABC News - Breaking News, Latest News and Videos",
-            "sentiment": "POSITIVE",
-            "score": 0.8842703700065613,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Optimum files Chapter 11 with plan to slash debt by $18B - Light Reading",
             "sentiment": "POSITIVE",
             "score": 0.8455172181129456,
@@ -208,27 +314,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Hackers breach DOJ emergency alert system with NemesIIS exploit - Cybersecurity Dive",
-            "sentiment": "NEGATIVE",
-            "score": 0.9440039396286011,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Shapiro, 12 other governors lodge complaint against mid-Atlantic grid - Politico",
             "sentiment": "NEGATIVE",
             "score": 0.8955613970756531,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Single-Family Home Construction Plunges as Builders Brace for Frigid Winter Market - Realtor.com",
-            "sentiment": "NEGATIVE",
-            "score": 0.9740051627159119,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -244,22 +332,21 @@
             "ticker_impacts": []
         },
         {
-            "title": "Treasury yields rise for a second day as stocks recover and oil climbs - CNBC",
-            "sentiment": "POSITIVE",
-            "score": 0.9006792902946472,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Exclusive | CNBC talent grumbling over two staffers named in Warren Buffett\u2019s will: \u2018It\u2019s an embarrassment\u2019 - Page Six",
+            "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks - BleepingComputer",
             "sentiment": "NEGATIVE",
-            "score": 0.9565058350563049,
+            "score": 0.9503917694091797,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "tickers": [
+                "MSFT"
+            ],
+            "primary_ticker": "MSFT",
+            "ticker_impacts": [
+                {
+                    "ticker": "MSFT",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         }
     ]
 }
