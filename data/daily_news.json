@@ -1,32 +1,101 @@
 {
-    "last_updated": "2026-12-19 12:29:36 UTC",
-    "total_articles": 23,
-    "bullish_articles": 7,
-    "bearish_articles": 16,
+    "last_updated": "2026-12-19 15:27:21 UTC",
+    "total_articles": 30,
+    "bullish_articles": 9,
+    "bearish_articles": 21,
     "articles": [
+        {
+            "title": "NYC Council votes to overhaul Amazon's delivery model, defying threats of price hikes - Gothamist",
+            "sentiment": "NEGATIVE",
+            "score": 0.9412801861763,
+            "signal": "BEARISH",
+            "tickers": [
+                "AMZN"
+            ],
+            "primary_ticker": "AMZN",
+            "ticker_impacts": [
+                {
+                    "ticker": "AMZN",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Foxconn subsidiary fires workers over theft of $600,000 in Nvidia AI chips that were smuggled into China - TechSpot",
+            "sentiment": "NEGATIVE",
+            "score": 0.9599587321281433,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "These 4 technical signals point to a tough start to 2027 for the stock market - Business Insider",
+            "sentiment": "NEGATIVE",
+            "score": 0.9145252108573914,
+            "signal": "BEARISH",
+            "tickers": [
+                "BAC"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "BAC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "German semiconductor stocks fall after Micron\u2019s post-earnings slump - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.974949300289154,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Banning Chinese cars for 15 years won\u2019t fix Detroit\u2019s real problem\u2014and may leave it further behind, says auto analyst - Fortune",
+            "sentiment": "NEGATIVE",
+            "score": 0.8647342324256897,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
         {
             "title": "Asian Stocks Set to Rise on AI Revival, Bonds Drop: Markets Wrap - Bloomberg",
             "sentiment": "NEGATIVE",
-            "score": 0.9713832139968872,
+            "score": 0.9713833332061768,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Micron \u2018Needed A Much Bigger Number, Buyback\u2019, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags NVDA, SNDK, DELL - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.9662786722183228,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Stock Market News, Dec. 17, 2026: Nasdaq Jumps 4% on Tech Optimism - WSJ",
+            "title": "Bank of Japan raises rates to 31-year high - Financial Times",
             "sentiment": "POSITIVE",
-            "score": 0.9233074188232422,
+            "score": 0.9403695464134216,
             "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Major last-mile shipper abruptly suspends US shipments amid holiday peak - ABC News - Breaking News, Latest News and Videos",
+            "sentiment": "NEGATIVE",
+            "score": 0.9190098643302917,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -34,16 +103,7 @@
         {
             "title": "Canada\u2019s Prime Minister Mark Carney urges preparedness for AI cyberattacks - Al Jazeera",
             "sentiment": "NEGATIVE",
-            "score": 0.834524929523468,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "'This thing is not going to Mars': Inside the chaos at a billion-dollar robotics startup - Business Insider",
-            "sentiment": "NEGATIVE",
-            "score": 0.8832535743713379,
+            "score": 0.8345250487327576,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -52,7 +112,7 @@
         {
             "title": "\u2018Airport Is Flooded\u2019: FAA Issues Nationwide Ground Stop To Fort Lauderdale With Triple-Digit Cancellations Amid Miami\u2019s 3rd Halt This Week - TheTravel",
             "sentiment": "NEGATIVE",
-            "score": 0.9572659730911255,
+            "score": 0.9572658538818359,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -61,7 +121,7 @@
         {
             "title": "FDA approves new combination weight loss drug from Novo Nordisk - NBC News",
             "sentiment": "POSITIVE",
-            "score": 0.7877868413925171,
+            "score": 0.7877874374389648,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -70,11 +130,37 @@
         {
             "title": "Cash App operator Block Inc. fined nearly $1B for 'willfully' ignoring money laundering policies - AP News",
             "sentiment": "NEGATIVE",
-            "score": 0.8669043779373169,
+            "score": 0.8669025897979736,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "\u2018They were sold a bill of goods\u2019: Ursula calls out Pacific Place holiday market as vendors struggle to cover $3K booth fees - MyNorthwest.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.8774408102035522,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027 - The Motley Fool",
+            "sentiment": "NEGATIVE",
+            "score": 0.9556476473808289,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "The EU fines TikTok $2 billion over its 'addictive' design - NPR",
@@ -84,6 +170,63 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar - Bloomberg",
+            "sentiment": "POSITIVE",
+            "score": 0.9440792798995972,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA",
+                "INTC"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "INTC",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Tech stocks gain $1.5 trillion in value after Lutnick says \u2018unlikely\u2019 Nvidia chips went directly to China - NBC News",
+            "sentiment": "POSITIVE",
+            "score": 0.8509892821311951,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Nike Stock (NKE) Drops After Financial Results Miss Wall Street Targets - TipRanks",
+            "sentiment": "NEGATIVE",
+            "score": 0.9759135246276855,
+            "signal": "BEARISH",
+            "tickers": [
+                "NKE"
+            ],
+            "primary_ticker": "NKE",
+            "ticker_impacts": [
+                {
+                    "ticker": "NKE",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Don\u2019t Rush to Buy Micron Stock Before Earnings, Says Investment Group - TipRanks",
@@ -97,7 +240,7 @@
         {
             "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - ABC News - Breaking News, Latest News and Videos",
             "sentiment": "POSITIVE",
-            "score": 0.884270191192627,
+            "score": 0.8842703700065613,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -113,18 +256,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Nike misses earnings and revenue estimates as sales drop in all key markets - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.9744205474853516,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Gas Pipe for Oracle-OpenAI New Mexico Data Center Wins Approval - Bloomberg.com",
             "sentiment": "POSITIVE",
-            "score": 0.9065470695495605,
+            "score": 0.9065472483634949,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -151,7 +285,16 @@
         {
             "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.7650200128555298,
+            "score": 0.7650182247161865,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Single-Family Home Construction Plunges as Builders Brace for Frigid Winter Market - Realtor.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.9740051627159119,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -178,42 +321,16 @@
         {
             "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools - The Hacker News",
             "sentiment": "NEGATIVE",
-            "score": 0.9349976181983948,
+            "score": 0.9349977374076843,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Vendors raise concerns over low turnout at Snow Globe Seattle Christmas market - KING5.com",
+            "title": "Exclusive | CNBC talent grumbling over two staffers named in Warren Buffett\u2019s will: \u2018It\u2019s an embarrassment\u2019 - Page Six",
             "sentiment": "NEGATIVE",
-            "score": 0.9410396218299866,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Anthropic Also Suspended Work With Mercor After Data Labeler Was Hacked - Forbes",
-            "sentiment": "NEGATIVE",
-            "score": 0.9662479162216187,
-            "signal": "BEARISH",
-            "tickers": [
-                "GOOGL"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "GOOGL",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.9053964018821716,
+            "score": 0.9565058350563049,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
