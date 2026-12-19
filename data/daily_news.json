@@ -1,13 +1,83 @@
 {
-    "last_updated": "2026-12-18 21:27:47 UTC",
-    "total_articles": 23,
+    "last_updated": "2026-12-19 00:40:05 UTC",
+    "total_articles": 29,
     "bullish_articles": 7,
-    "bearish_articles": 16,
+    "bearish_articles": 22,
     "articles": [
+        {
+            "title": "Google to let NYC schools opt out of AI search features under $1B settlement - Gothamist",
+            "sentiment": "NEGATIVE",
+            "score": 0.9540437459945679,
+            "signal": "BEARISH",
+            "tickers": [
+                "GOOGL",
+                "AMD",
+                "INTC"
+            ],
+            "primary_ticker": "GOOGL",
+            "ticker_impacts": [
+                {
+                    "ticker": "GOOGL",
+                    "impact": "negative",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "AMD",
+                    "impact": "negative",
+                    "relevance": "medium"
+                },
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Micron stock falls despite handily topping estimates amid high expectations - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.9755465984344482,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "NYC Council Passes Law That Changes How Amazon Delivers Packages - WSJ",
+            "sentiment": "POSITIVE",
+            "score": 0.8509442210197449,
+            "signal": "BULLISH",
+            "tickers": [
+                "AMZN",
+                "AMD"
+            ],
+            "primary_ticker": "AMZN",
+            "ticker_impacts": [
+                {
+                    "ticker": "AMZN",
+                    "impact": "positive",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "AMD",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Carney says cyberattacks could cut off cities as Canada urges citizens to prepare - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9321869611740112,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
         {
             "title": "Tech stocks gain $1.5 trillion in value after Lutnick says \u2018unlikely\u2019 Nvidia chips went directly to China - NBC News",
             "sentiment": "POSITIVE",
-            "score": 0.8717708587646484,
+            "score": 0.8717710375785828,
             "signal": "BULLISH",
             "tickers": [
                 "NVDA"
@@ -22,26 +92,27 @@
             ]
         },
         {
-            "title": "Micron Stocks Rise 2.01% Ahead of $61.5 Billion Quarter Test Tonight - Yahoo Finance",
-            "sentiment": "POSITIVE",
-            "score": 0.9083930253982544,
-            "signal": "BULLISH",
-            "tickers": [
-                "AAPL"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "AAPL",
-                    "impact": "positive",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
             "title": "Talarico meets Pope Leo following controversial comments about Jesus and ICE - The Washington Post",
             "sentiment": "NEGATIVE",
-            "score": 0.874947190284729,
+            "score": 0.8749476671218872,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "OnlyFans star Sophie Rain blames AI for 35% earnings drop after grossing $121M: \u2018OnlyFans is a dying road\u2019 - New York Post",
+            "sentiment": "NEGATIVE",
+            "score": 0.9747344851493835,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "TikTok fined $2 billion as EU targets features that keep users scrolling - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.8709067106246948,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -51,6 +122,15 @@
             "title": "Stellantis stock rebounds as automaker \u2018firmly denies\u2019 plans for a capital raise - CNBC",
             "sentiment": "NEGATIVE",
             "score": 0.9427663683891296,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Looming $7.6 Trillion Options \u2018Witching\u2019 Is Largest in History - Bloomberg.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.8582115769386292,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -68,25 +148,43 @@
         {
             "title": "Mark Zuckerberg passes Larry Page to become the world's third-richest person, worth $232.7 billion - Fortune",
             "sentiment": "POSITIVE",
-            "score": 0.7547672986984253,
+            "score": 0.754767119884491,
             "signal": "BULLISH",
             "tickers": [
-                "META",
-                "GOOGL"
+                "GOOGL",
+                "META"
             ],
             "primary_ticker": null,
             "ticker_impacts": [
                 {
-                    "ticker": "META",
+                    "ticker": "GOOGL",
                     "impact": "positive",
                     "relevance": "medium"
                 },
                 {
-                    "ticker": "GOOGL",
+                    "ticker": "META",
                     "impact": "positive",
                     "relevance": "medium"
                 }
             ]
+        },
+        {
+            "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.725013792514801,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Unemployment Claims Data Come With an Asterisk - WSJ",
+            "sentiment": "NEGATIVE",
+            "score": 0.966140866279602,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "Pending Home Sales Fall to a Record Row for Third Straight Month - Realtor.com",
@@ -100,7 +198,16 @@
         {
             "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.7650183439254761,
+            "score": 0.7650182247161865,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Single-Family Home Construction Plunges as Builders Brace for Frigid Winter Market - Realtor.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.9740051627159119,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -116,33 +223,10 @@
             "ticker_impacts": []
         },
         {
-            "title": "Amazon CEO Andy Jassy says Mamdani-backed delivery bill makes doing business in NYC \u2018untenable\u2019 - Yahoo Finance",
+            "title": "Stellantis to idle 9 plants in 2027, including 4 in Metro Detroit -- UAW responds - ClickOnDetroit | WDIV Local 4",
             "sentiment": "NEGATIVE",
-            "score": 0.963507354259491,
+            "score": 0.9724829792976379,
             "signal": "BEARISH",
-            "tickers": [
-                "AMD",
-                "AMZN"
-            ],
-            "primary_ticker": "AMD",
-            "ticker_impacts": [
-                {
-                    "ticker": "AMD",
-                    "impact": "negative",
-                    "relevance": "high"
-                },
-                {
-                    "ticker": "AMZN",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "CarMax Profit Gains as Turnaround Continues - WSJ",
-            "sentiment": "POSITIVE",
-            "score": 0.9599741101264954,
-            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -150,17 +234,8 @@
         {
             "title": "Treasury yields rise for a second day as stocks recover and oil climbs - CNBC",
             "sentiment": "POSITIVE",
-            "score": 0.900679349899292,
+            "score": 0.9006792902946472,
             "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Anthropic cofounder says \u2018get some sleep over Christmas\u2019 because 2027 will be 10 times harder - Fortune",
-            "sentiment": "NEGATIVE",
-            "score": 0.9531576633453369,
-            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -175,18 +250,27 @@
             "ticker_impacts": []
         },
         {
-            "title": "Exclusive | CNBC talent grumbling over two staffers named in Warren Buffett\u2019s will: \u2018It\u2019s an embarrassment\u2019 - Page Six",
+            "title": "House passes NASA authorization act - SpaceNews",
+            "sentiment": "POSITIVE",
+            "score": 0.7906486392021179,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
             "sentiment": "NEGATIVE",
-            "score": 0.9565058350563049,
+            "score": 0.9221076369285583,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive - TechCrunch",
+            "title": "Anthropic Also Suspended Work With Mercor After Data Labeler Was Hacked - Forbes",
             "sentiment": "NEGATIVE",
-            "score": 0.8818914294242859,
+            "score": 0.8486716747283936,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -202,9 +286,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Micron Stock Jumps On $8.5 Billion Apple Supply Deal - Investor's Business Daily",
+            "title": "Chip Stocks Add $530 Billion as Micron Jumps on Apple Deal - Micron Technology (NASDAQ:MU) - Benzinga",
             "sentiment": "POSITIVE",
-            "score": 0.8310670256614685,
+            "score": 0.9306972622871399,
             "signal": "BULLISH",
             "tickers": [
                 "AAPL"
@@ -221,7 +305,7 @@
         {
             "title": "Campbell\u2019s has discontinued a home-cooking staple amid $500 million cost-cutting effort - Inquirer.com",
             "sentiment": "NEGATIVE",
-            "score": 0.8361694812774658,
+            "score": 0.8361696004867554,
             "signal": "BEARISH",
             "tickers": [
                 "AMD"
@@ -236,18 +320,9 @@
             ]
         },
         {
-            "title": "Rocket Lab Stock Sinks After FCC Approves Iridium Deal. Why SpaceX Stands Apart. - Barron's",
-            "sentiment": "NEGATIVE",
-            "score": 0.8789359927177429,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Broadcom CEO Hock Tan Just Shared Bad News for Nvidia and AMD Shareholders - The Motley Fool",
             "sentiment": "NEGATIVE",
-            "score": 0.9494507312774658,
+            "score": 0.9494508504867554,
             "signal": "BEARISH",
             "tickers": [
                 "AMD",
@@ -268,26 +343,9 @@
             ]
         },
         {
-            "title": "NYC faces period of economic volatility, recessionary fears, report says - Gothamist",
+            "title": "The mortgage market is 'frozen,' says MBA economist - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.9671009182929993,
-            "signal": "BEARISH",
-            "tickers": [
-                "INTC"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "INTC",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "Congress let a hemp ban take effect. Now businesses are paying the price - The Hill",
-            "sentiment": "NEGATIVE",
-            "score": 0.8261582255363464,
+            "score": 0.9650099873542786,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
