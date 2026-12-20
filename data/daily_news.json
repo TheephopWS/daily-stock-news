@@ -1,22 +1,31 @@
 {
-    "last_updated": "2026-12-20 15:27:36 UTC",
+    "last_updated": "2026-12-20 18:29:42 UTC",
     "total_articles": 34,
-    "bullish_articles": 10,
-    "bearish_articles": 24,
+    "bullish_articles": 8,
+    "bearish_articles": 26,
     "articles": [
         {
             "title": "After years of booming business, America\u2019s breweries are tapped out - The Washington Post",
             "sentiment": "NEGATIVE",
-            "score": 0.909453272819519,
+            "score": 0.9094529747962952,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Got an adult child on your forever payroll? Time for layoffs - USA Today",
+            "title": "Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion - Bloomberg",
             "sentiment": "NEGATIVE",
-            "score": 0.8451572060585022,
+            "score": 0.9256498217582703,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Why is the world fighting over AI chips? - Al Jazeera",
+            "sentiment": "NEGATIVE",
+            "score": 0.9319708347320557,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -25,7 +34,7 @@
         {
             "title": "Nvidia Stock: $10,000 Invested Today Will Be Worth This Much by Year-End 2027, According to Wall Street - The Motley Fool",
             "sentiment": "POSITIVE",
-            "score": 0.802827775478363,
+            "score": 0.8028268218040466,
             "signal": "BULLISH",
             "tickers": [
                 "NVDA"
@@ -38,15 +47,6 @@
                     "relevance": "high"
                 }
             ]
-        },
-        {
-            "title": "A $400 tire blemish? Hertz's AI scanners face scrutiny - USA Today",
-            "sentiment": "NEGATIVE",
-            "score": 0.9587430953979492,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
         },
         {
             "title": "Ford recalls 343,000 Mustangs over defect that could send dashboard fragments flying - Fox Business",
@@ -67,32 +67,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Second Google engineer resigns publicly amid AI concerns - AP News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9075152277946472,
-            "signal": "BEARISH",
-            "tickers": [
-                "GOOGL",
-                "INTC"
-            ],
-            "primary_ticker": "GOOGL",
-            "ticker_impacts": [
-                {
-                    "ticker": "GOOGL",
-                    "impact": "negative",
-                    "relevance": "high"
-                },
-                {
-                    "ticker": "INTC",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
             "title": "LAX ground stop: Partial radar outage prompts FAA to issue ground stop at Los Angeles International Airport - ABC7 Los Angeles",
             "sentiment": "NEGATIVE",
-            "score": 0.9053735136985779,
+            "score": 0.9053739309310913,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -110,7 +87,16 @@
         {
             "title": "Cyberattacks Are Suddenly Everywhere\u2014and CEOs Are Freaking Out - WSJ",
             "sentiment": "NEGATIVE",
-            "score": 0.8709772825241089,
+            "score": 0.8709779381752014,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "FAA's AI software could lead to fatal crashes, whistleblower warns - Mashable",
+            "sentiment": "NEGATIVE",
+            "score": 0.900053858757019,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -119,17 +105,8 @@
         {
             "title": "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice - PBS",
             "sentiment": "NEGATIVE",
-            "score": 0.9381086826324463,
+            "score": 0.9381085634231567,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Physical Media Sales Soar for First Time in Years Amid PlayStation's Unpopular Decision to Kill Discs in 2028 - IGN",
-            "sentiment": "POSITIVE",
-            "score": 0.8267282843589783,
-            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -137,17 +114,8 @@
         {
             "title": "Buyers facing \u2018historically low\u2019 housing affordability - The Hill",
             "sentiment": "NEGATIVE",
-            "score": 0.7211182713508606,
+            "score": 0.7211185693740845,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Anthropic market cap tops $2 trillion as stock soars to record high - Yahoo Finance",
-            "sentiment": "POSITIVE",
-            "score": 0.9294407367706299,
-            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -162,9 +130,41 @@
             "ticker_impacts": []
         },
         {
+            "title": "Anthropic Overtakes Meta, TSMC and Broadcom Ahead of Nasdaq 100 Inclusion - Benzinga",
+            "sentiment": "POSITIVE",
+            "score": 0.9450722932815552,
+            "signal": "BULLISH",
+            "tickers": [
+                "META",
+                "ANT"
+            ],
+            "primary_ticker": "META",
+            "ticker_impacts": [
+                {
+                    "ticker": "META",
+                    "impact": "positive",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "ANT",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "What to know about Elizabeth Holmes and her fight to get her fraud conviction thrown out - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.7543136477470398,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Novo Snatches An Obesity Win. So Why Is The Stock Losing? - Investor's Business Daily",
             "sentiment": "NEGATIVE",
-            "score": 0.9697684049606323,
+            "score": 0.9697682857513428,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -173,7 +173,7 @@
         {
             "title": "Optimum raised some cable bills by $20 before bankruptcy. Could customers face more hikes? - New York Post",
             "sentiment": "POSITIVE",
-            "score": 0.906173050403595,
+            "score": 0.9061727523803711,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -182,7 +182,7 @@
         {
             "title": "Popular cruise line cracks down on dinner no-shows with sky-high fees - Fox News",
             "sentiment": "NEGATIVE",
-            "score": 0.8995723724365234,
+            "score": 0.899572491645813,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -191,7 +191,7 @@
         {
             "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning - CNBC",
             "sentiment": "POSITIVE",
-            "score": 0.8025299310684204,
+            "score": 0.802528977394104,
             "signal": "BULLISH",
             "tickers": [
                 "MSFT"
@@ -206,9 +206,18 @@
             ]
         },
         {
+            "title": "MIA says network outage affecting airport operations, longer lines expected - Miami Herald",
+            "sentiment": "NEGATIVE",
+            "score": 0.9645695686340332,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Banks at DEFCON 1 Crisis as Crushing Wave of AI Cyberattacks Intensifies - Futurism",
             "sentiment": "NEGATIVE",
-            "score": 0.9117974638938904,
+            "score": 0.9117975831031799,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -217,7 +226,7 @@
         {
             "title": "Amazon Stock (AMZN) Climbs Amid Sprout Home Robot Beginning to Take Root with Developers - TipRanks",
             "sentiment": "POSITIVE",
-            "score": 0.944698691368103,
+            "score": 0.9446985721588135,
             "signal": "BULLISH",
             "tickers": [
                 "AMZN"
@@ -227,6 +236,23 @@
                 {
                     "ticker": "AMZN",
                     "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Nvidia braces for a year of government investigations and courtroom drama - The Washington Post",
+            "sentiment": "NEGATIVE",
+            "score": 0.8840721845626831,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
                     "relevance": "high"
                 }
             ]
@@ -243,7 +269,7 @@
         {
             "title": "The company behind Cash App settles with DOJ for almost $1B over money laundering charges - NBC News",
             "sentiment": "NEGATIVE",
-            "score": 0.7005177140235901,
+            "score": 0.7005177736282349,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -252,25 +278,7 @@
         {
             "title": "Big States Defy New Federal Ban on Hemp THC Products - Newser",
             "sentiment": "NEGATIVE",
-            "score": 0.8879197835922241,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Why Micron Stock Is Tumbling After Its Big Earnings Beat - Barron's",
-            "sentiment": "NEGATIVE",
-            "score": 0.9746531844139099,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Beyond Meat founder resigns as CEO, company axing jobs after it \u2018has not met expectations\u2019 - New York Post",
-            "sentiment": "NEGATIVE",
-            "score": 0.8790875673294067,
+            "score": 0.8879194855690002,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -288,7 +296,7 @@
         {
             "title": "American Rheinmetall and Port Tampa Bay Sign MOU for GMF140 Frigate Shipyard - Naval News",
             "sentiment": "POSITIVE",
-            "score": 0.910553514957428,
+            "score": 0.9105532765388489,
             "signal": "BULLISH",
             "tickers": [
                 "META"
@@ -314,7 +322,7 @@
         {
             "title": "Arizona regulators approve APS rate increase after nearly 15-hour meeting - AZ Family",
             "sentiment": "POSITIVE",
-            "score": 0.7755008339881897,
+            "score": 0.7754995226860046,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -324,6 +332,15 @@
             "title": "Vail Resorts faces setback amid key season for world\u2019s largest resort operator, Colorado mountain towns - The Colorado Sun",
             "sentiment": "NEGATIVE",
             "score": 0.9719361662864685,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "High fuel costs are eating into city budgets, which has a domino effect - NPR",
+            "sentiment": "NEGATIVE",
+            "score": 0.9683989882469177,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -347,18 +364,9 @@
             ]
         },
         {
-            "title": "Leland\u2019s Seaward Pointe to welcome new Publix grocery store - WECT",
-            "sentiment": "POSITIVE",
-            "score": 0.8688847422599792,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "The EU fines TikTok $2 billion over its 'addictive' design - NPR",
+            "title": "Banning Chinese cars for 15 years won\u2019t fix Detroit\u2019s real problem\u2014and may leave it further behind, says auto analyst - Fortune",
             "sentiment": "NEGATIVE",
-            "score": 0.9496618509292603,
+            "score": 0.8647343516349792,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
