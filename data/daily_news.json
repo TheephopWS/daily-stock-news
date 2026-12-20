@@ -1,9 +1,62 @@
 {
-    "last_updated": "2026-12-20 12:31:11 UTC",
-    "total_articles": 31,
-    "bullish_articles": 9,
-    "bearish_articles": 22,
+    "last_updated": "2026-12-20 15:27:36 UTC",
+    "total_articles": 34,
+    "bullish_articles": 10,
+    "bearish_articles": 24,
     "articles": [
+        {
+            "title": "After years of booming business, America\u2019s breweries are tapped out - The Washington Post",
+            "sentiment": "NEGATIVE",
+            "score": 0.909453272819519,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Got an adult child on your forever payroll? Time for layoffs - USA Today",
+            "sentiment": "NEGATIVE",
+            "score": 0.8451572060585022,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Nvidia Stock: $10,000 Invested Today Will Be Worth This Much by Year-End 2027, According to Wall Street - The Motley Fool",
+            "sentiment": "POSITIVE",
+            "score": 0.802827775478363,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "A $400 tire blemish? Hertz's AI scanners face scrutiny - USA Today",
+            "sentiment": "NEGATIVE",
+            "score": 0.9587430953979492,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Ford recalls 343,000 Mustangs over defect that could send dashboard fragments flying - Fox Business",
+            "sentiment": "NEGATIVE",
+            "score": 0.9617605209350586,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
         {
             "title": "Vaccine shows promise in treating bladder cancer, developers say - The Washington Post",
             "sentiment": "POSITIVE",
@@ -14,12 +67,13 @@
             "ticker_impacts": []
         },
         {
-            "title": "Google DeepMind Safety Researcher Resigns, Warns of \u2018AI Chernobyl\u2019 - Gizmodo",
+            "title": "Second Google engineer resigns publicly amid AI concerns - AP News",
             "sentiment": "NEGATIVE",
-            "score": 0.8887186050415039,
+            "score": 0.9075152277946472,
             "signal": "BEARISH",
             "tickers": [
-                "GOOGL"
+                "GOOGL",
+                "INTC"
             ],
             "primary_ticker": "GOOGL",
             "ticker_impacts": [
@@ -27,6 +81,11 @@
                     "ticker": "GOOGL",
                     "impact": "negative",
                     "relevance": "high"
+                },
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
                 }
             ]
         },
@@ -58,9 +117,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Chicago crime: Tony Rosero files lawsuit against McDonald's after alleged attack by teens at restaurant in Belmont Cragin - ABC7 Chicago",
+            "title": "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice - PBS",
             "sentiment": "NEGATIVE",
-            "score": 0.9264957308769226,
+            "score": 0.9381086826324463,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -116,6 +175,15 @@
             "sentiment": "POSITIVE",
             "score": 0.906173050403595,
             "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Popular cruise line cracks down on dinner no-shows with sky-high fees - Fox News",
+            "sentiment": "NEGATIVE",
+            "score": 0.8995723724365234,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -182,15 +250,6 @@
             "ticker_impacts": []
         },
         {
-            "title": "CDC hires back 250 employees who were laid off - WSB-TV",
-            "sentiment": "NEGATIVE",
-            "score": 0.9556708335876465,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Big States Defy New Federal Ban on Hemp THC Products - Newser",
             "sentiment": "NEGATIVE",
             "score": 0.8879197835922241,
@@ -227,15 +286,6 @@
             "ticker_impacts": []
         },
         {
-            "title": "Gold price slides to session low $3,630/oz after final Consumer Sentiment rises to 56.4, inflation expectations drop - Kitco",
-            "sentiment": "NEGATIVE",
-            "score": 0.7839550971984863,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "American Rheinmetall and Port Tampa Bay Sign MOU for GMF140 Frigate Shipyard - Naval News",
             "sentiment": "POSITIVE",
             "score": 0.910553514957428,
@@ -251,32 +301,6 @@
                     "relevance": "high"
                 }
             ]
-        },
-        {
-            "title": "Nvidia is making AI cloud providers police their customers\u2019 customer, documents show - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.8714701533317566,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice - KOCO",
-            "sentiment": "NEGATIVE",
-            "score": 0.9581769108772278,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
         },
         {
             "title": "The U.S. economy may not be in a recession, but the housing market is - Axios",
@@ -304,6 +328,23 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "\u2018Absolutely devastating\u2019: Vancouver gas distributor mistakenly puts diesel in unleaded tanks at Chevron station - KOIN.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.9597645401954651,
+            "signal": "BEARISH",
+            "tickers": [
+                "CVX"
+            ],
+            "primary_ticker": "CVX",
+            "ticker_impacts": [
+                {
+                    "ticker": "CVX",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Leland\u2019s Seaward Pointe to welcome new Publix grocery store - WECT",
