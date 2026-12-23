@@ -1,31 +1,53 @@
 {
-    "last_updated": "2026-12-23 15:27:28 UTC",
-    "total_articles": 20,
-    "bullish_articles": 7,
-    "bearish_articles": 13,
+    "last_updated": "2026-12-23 18:30:24 UTC",
+    "total_articles": 21,
+    "bullish_articles": 5,
+    "bearish_articles": 16,
     "articles": [
         {
-            "title": "Americans went all-in on holiday shopping this year - The Washington Post",
-            "sentiment": "POSITIVE",
-            "score": 0.9496393799781799,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute - AP News",
+            "title": "Drops for Nvidia and other chip stocks threaten Wall Street\u2019s 4-day winning streak - AP News",
             "sentiment": "NEGATIVE",
-            "score": 0.9342991709709167,
+            "score": 0.9727234840393066,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
-            "title": "Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns - AP News",
+            "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules - Bloomberg.com",
             "sentiment": "NEGATIVE",
-            "score": 0.9437093734741211,
+            "score": 0.9741795063018799,
+            "signal": "BEARISH",
+            "tickers": [
+                "INTC",
+                "NVDA"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                },
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Fights over building power lines to data centers could test the question of who benefits from AI - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.8352713584899902,
             "signal": "BEARISH",
             "tickers": [
                 "INTC"
@@ -40,27 +62,88 @@
             ]
         },
         {
-            "title": "Stock futures tick higher as investors assess the tech rally's staying power: Live updates - CNBC",
+            "title": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.9742223620414734,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Oil prices jump more than 3% on escalating Middle East attacks - Yahoo Finance",
             "sentiment": "POSITIVE",
-            "score": 0.8802812695503235,
+            "score": 0.9233596324920654,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Gold falls toward $3,600, silver loses nearly 2% as Treasury yields breach 5%, Wall Street extends rally \u2013 Kitco PM Report - Kitco",
+            "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News",
+            "sentiment": "POSITIVE",
+            "score": 0.716065526008606,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Nasdaq Futures Plunge as Looming Chip Curbs Rattle AI Trade - Barchart.com",
             "sentiment": "NEGATIVE",
-            "score": 0.9559090733528137,
+            "score": 0.9262518286705017,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
+            "title": "USC fudged its data for college rankings. Now it must pay $25 million. - The Washington Post",
+            "sentiment": "NEGATIVE",
+            "score": 0.906216025352478,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "China\u2019s Rare-Earth Magnet Exports to US Highest Since Early 2025 - Bloomberg.com",
+            "sentiment": "POSITIVE",
+            "score": 0.9257470965385437,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9437094926834106,
+            "signal": "BEARISH",
+            "tickers": [
+                "INTC"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
             "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it - TechCrunch",
             "sentiment": "NEGATIVE",
-            "score": 0.8827303647994995,
+            "score": 0.8827301263809204,
             "signal": "BEARISH",
             "tickers": [
                 "MSFT"
@@ -73,6 +156,15 @@
                     "relevance": "high"
                 }
             ]
+        },
+        {
+            "title": "Costco gets $489M in tariff refunds. Here's what's cheaper - USA Today",
+            "sentiment": "NEGATIVE",
+            "score": 0.9378659725189209,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100 - Yahoo Finance",
@@ -103,7 +195,7 @@
         {
             "title": "Tesla owner was decapitated in \u2018Autopilot\u2019 crash with semitruck, widow\u2019s lawsuit says - NBC News",
             "sentiment": "NEGATIVE",
-            "score": 0.8477106690406799,
+            "score": 0.8477105498313904,
             "signal": "BEARISH",
             "tickers": [
                 "TSLA"
@@ -112,23 +204,6 @@
             "ticker_impacts": [
                 {
                     "ticker": "TSLA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Another AI employee leaves Google over frontier pacing concerns - TechCrunch",
-            "sentiment": "NEGATIVE",
-            "score": 0.9435243606567383,
-            "signal": "BEARISH",
-            "tickers": [
-                "GOOGL"
-            ],
-            "primary_ticker": "GOOGL",
-            "ticker_impacts": [
-                {
-                    "ticker": "GOOGL",
                     "impact": "negative",
                     "relevance": "high"
                 }
@@ -146,16 +221,7 @@
         {
             "title": "Trump administration orders Sherco coal plant unit to keep operating beyond planned Dec. 31 closure - MPR News",
             "sentiment": "NEGATIVE",
-            "score": 0.9558062553405762,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "It\u2019s a wrap for deadly quartz countertops in California - The Oaklandside",
-            "sentiment": "NEGATIVE",
-            "score": 0.7855851054191589,
+            "score": 0.9558061957359314,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -188,36 +254,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Capital One to buy Cars.com for about $993 million - CNBC",
-            "sentiment": "POSITIVE",
-            "score": 0.8986272215843201,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "AbbVie to pay China's Raynovent $150M upfront for phase 3, biweekly Zepbound obesity rival - Fierce Biotech",
-            "sentiment": "POSITIVE",
-            "score": 0.8653159141540527,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Trane Technologies to Acquire Baltimore Aircoil Company, Expanding Leadership in Comprehensive Thermal Management Solutions for Commercial, Industrial and Data Center Markets - Yahoo Finance",
-            "sentiment": "POSITIVE",
-            "score": 0.7366974353790283,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Americans keep traveling despite a costly year for flights and road trips - AP News",
             "sentiment": "POSITIVE",
-            "score": 0.8219689130783081,
+            "score": 0.8219693303108215,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
