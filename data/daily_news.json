@@ -1,9 +1,101 @@
 {
-    "last_updated": "2026-12-23 00:42:52 UTC",
-    "total_articles": 24,
-    "bullish_articles": 6,
-    "bearish_articles": 18,
+    "last_updated": "2026-12-23 03:30:43 UTC",
+    "total_articles": 15,
+    "bullish_articles": 4,
+    "bearish_articles": 11,
     "articles": [
+        {
+            "title": "Congress moves to curb Trump\u2019s power on China chip exports - The Washington Post",
+            "sentiment": "NEGATIVE",
+            "score": 0.8473633527755737,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9437093734741211,
+            "signal": "BEARISH",
+            "tickers": [
+                "INTC"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Stock futures tick higher as investors assess the tech rally's staying power: Live updates - CNBC",
+            "sentiment": "POSITIVE",
+            "score": 0.8802814483642578,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it - TechCrunch",
+            "sentiment": "NEGATIVE",
+            "score": 0.8827301263809204,
+            "signal": "BEARISH",
+            "tickers": [
+                "MSFT"
+            ],
+            "primary_ticker": "MSFT",
+            "ticker_impacts": [
+                {
+                    "ticker": "MSFT",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Amazon Strikes AI Shopping Deal With Instinct. What It Means For Meta's Muse. - Investor's Business Daily",
+            "sentiment": "POSITIVE",
+            "score": 0.9426165819168091,
+            "signal": "BULLISH",
+            "tickers": [
+                "AMZN",
+                "META"
+            ],
+            "primary_ticker": "AMZN",
+            "ticker_impacts": [
+                {
+                    "ticker": "AMZN",
+                    "impact": "positive",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "META",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100 - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.9737548828125,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
         {
             "title": "$45 Billion Data Center Collapses in on Itself During High Winds - Futurism",
             "sentiment": "NEGATIVE",
@@ -22,77 +114,43 @@
             ]
         },
         {
-            "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak - Bloomberg.com",
+            "title": "Huang tells Nvidia staff, \u2018I let you down\u2019 due to \u2018my personal failings\u2019 - NBC News",
             "sentiment": "NEGATIVE",
-            "score": 0.9745821952819824,
+            "score": 0.907247006893158,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Stock Market Today: Dow Up But This Viking Sinks; Cyber, Construction Plays Offers Entries (Live Coverage) - Investor's Business Daily",
-            "sentiment": "POSITIVE",
-            "score": 0.7554728984832764,
-            "signal": "BULLISH",
             "tickers": [
-                "GOOGL",
                 "NVDA"
             ],
-            "primary_ticker": null,
+            "primary_ticker": "NVDA",
             "ticker_impacts": [
                 {
-                    "ticker": "GOOGL",
-                    "impact": "positive",
-                    "relevance": "medium"
-                },
-                {
                     "ticker": "NVDA",
-                    "impact": "positive",
-                    "relevance": "medium"
+                    "impact": "negative",
+                    "relevance": "high"
                 }
             ]
         },
         {
-            "title": "Jefferies Cuts Jobs on US Rates, Agency Bond Trading Desks After Revenue Drop - Bloomberg.com",
+            "title": "Another AI employee leaves Google over frontier pacing concerns - TechCrunch",
             "sentiment": "NEGATIVE",
-            "score": 0.9729521870613098,
+            "score": 0.9435243606567383,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Kaiser Permanente nurses on strike in Los Angeles over use of AI - KTLA",
-            "sentiment": "NEGATIVE",
-            "score": 0.9525613784790039,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Orlando Health reports 'cyber event' disrupting electronic systems, phone lines - WESH",
-            "sentiment": "NEGATIVE",
-            "score": 0.9583841562271118,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Costco is cutting prices on popular items after receiving $489 million in tariff refunds - ConsumerAffairs",
-            "sentiment": "NEGATIVE",
-            "score": 0.9621133804321289,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "tickers": [
+                "GOOGL"
+            ],
+            "primary_ticker": "GOOGL",
+            "ticker_impacts": [
+                {
+                    "ticker": "GOOGL",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Trump administration orders Sherco coal plant unit to keep operating beyond planned Dec. 31 closure - MPR News",
             "sentiment": "NEGATIVE",
-            "score": 0.9558062553405762,
+            "score": 0.9558061957359314,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -108,23 +166,6 @@
             "ticker_impacts": []
         },
         {
-            "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed - WIRED",
-            "sentiment": "NEGATIVE",
-            "score": 0.9056368470191956,
-            "signal": "BEARISH",
-            "tickers": [
-                "GOOGL"
-            ],
-            "primary_ticker": "GOOGL",
-            "ticker_impacts": [
-                {
-                    "ticker": "GOOGL",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
             "title": "Cyberattacks disrupt online services at Duke University and Carnegie Mellon University - NBC News",
             "sentiment": "NEGATIVE",
             "score": 0.9523289799690247,
@@ -134,18 +175,18 @@
             "ticker_impacts": []
         },
         {
-            "title": "SpaceX Starship Flight 16 live updates: Starship ready for 2nd launch attempt after abort - Space",
+            "title": "Americans keep traveling despite a costly year for flights and road trips - AP News",
             "sentiment": "POSITIVE",
-            "score": 0.7398055791854858,
+            "score": 0.8219691514968872,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "AI shopping threatens retail loyalty as customers hunt deals - The Seattle Times",
+            "title": "Banks \u2018race against time\u2019 to keep your money safe from AI-powered cyberattacks | CNN Business - CNN",
             "sentiment": "NEGATIVE",
-            "score": 0.9326965808868408,
+            "score": 0.7229357361793518,
             "signal": "BEARISH",
             "tickers": [
                 "INTC"
@@ -160,115 +201,9 @@
             ]
         },
         {
-            "title": "Broadcom stock wavers after report reveals deeper financial ties to OpenAI - Yahoo Finance",
+            "title": "Southern Chicago Customers Forced To Wait Hours For Cars After Valet Podium Stolen - Block Club Chicago",
             "sentiment": "NEGATIVE",
-            "score": 0.9672969579696655,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Instinct is the first AI agent given access to Amazon listings - The Verge",
-            "sentiment": "POSITIVE",
-            "score": 0.7034077048301697,
-            "signal": "BULLISH",
-            "tickers": [
-                "AMZN"
-            ],
-            "primary_ticker": "AMZN",
-            "ticker_impacts": [
-                {
-                    "ticker": "AMZN",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "A Major Market Reversal Just Happened: My Big Bet For 2027 - Seeking Alpha",
-            "sentiment": "POSITIVE",
-            "score": 0.9323078989982605,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Americans keep traveling despite a costly year for flights and road trips - AP News",
-            "sentiment": "POSITIVE",
-            "score": 0.8219689130783081,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "The Mighty Dollar Will Dent Corporate Profits - WSJ",
-            "sentiment": "NEGATIVE",
-            "score": 0.9501424431800842,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Insider diagnoses key culprits as iconic blue state restaurants shutter at alarming rate: 'Death by 1000 cuts' - Fox News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9494549036026001,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour - Eurogamer.net",
-            "sentiment": "NEGATIVE",
-            "score": 0.9446947574615479,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Micron Stock (MU) Is Rebounding in Overnight Trading Following a 6% Drop. Here\u2019s What Analysts Expect After Q1 - TipRanks",
-            "sentiment": "NEGATIVE",
-            "score": 0.9156882166862488,
-            "signal": "BEARISH",
-            "tickers": [
-                "MU"
-            ],
-            "primary_ticker": "MU",
-            "ticker_impacts": [
-                {
-                    "ticker": "MU",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Best alternatives to buy as California bans common kitchen item after rising deaths - New York Post",
-            "sentiment": "NEGATIVE",
-            "score": 0.7922105193138123,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Kalshi\u2019s $40 billion sports-betting empire faces a Supreme Court reckoning as soon as June - Fortune",
-            "sentiment": "NEGATIVE",
-            "score": 0.946791410446167,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Utility Giant Warns of Rolling Blackouts in 2027 Unless We Cut Power to Data Centers - Futurism",
-            "sentiment": "NEGATIVE",
-            "score": 0.955313503742218,
+            "score": 0.9506919384002686,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
