@@ -1,13 +1,75 @@
 {
-    "last_updated": "2026-12-24 00:42:42 UTC",
-    "total_articles": 22,
-    "bullish_articles": 4,
-    "bearish_articles": 18,
+    "last_updated": "2026-12-24 03:30:02 UTC",
+    "total_articles": 31,
+    "bullish_articles": 6,
+    "bearish_articles": 25,
     "articles": [
         {
-            "title": "Costco cutting prices on popular items after receiving tariff refunds - Fox Business",
+            "title": "Thousands of US flights delayed or canceled as mass power outages from winter storm threaten busiest travel day - New York Post",
             "sentiment": "NEGATIVE",
-            "score": 0.9428679943084717,
+            "score": 0.9622625112533569,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Tens of thousands without power as winter storms threaten year\u2019s busiest travel day - NBC News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9287500381469727,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap - Bloomberg.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.9717479348182678,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Stock Market News, Dec. 22, 2026: Dow ends flat, S&P 500 and Nasdaq snap 4-day win streaks as chip stocks come under pressure after Congress passes AI chip export controls - MarketWatch",
+            "sentiment": "NEGATIVE",
+            "score": 0.9691767692565918,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "SpaceX scores its first double catch of Starship in Elon Musk\u2019s drive for full rocket reusability - AP News",
+            "sentiment": "POSITIVE",
+            "score": 0.7169645428657532,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Nvidia, Marvell, Micron, Anthropic, Coherent, and More Stocks That Explain Today\u2019s Market - Barron's",
+            "sentiment": "NEGATIVE",
+            "score": 0.9656021595001221,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Some DCA routes could change as court rules against federal flight allocations - The Washington Post",
+            "sentiment": "NEGATIVE",
+            "score": 0.7313444018363953,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -16,34 +78,25 @@
         {
             "title": "How Wall Street legend Carl Icahn lost most of his $25B fortune \u2014 and the disastrous bets behind his downfall - New York Post",
             "sentiment": "NEGATIVE",
-            "score": 0.8658929467201233,
+            "score": 0.865892767906189,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "EU runs short of options to fend off US chip export curbs - POLITICO.eu",
+            "title": "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks - Bloomberg.com",
             "sentiment": "NEGATIVE",
-            "score": 0.8444791436195374,
+            "score": 0.961990475654602,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world' - Yahoo Finance",
-            "sentiment": "POSITIVE",
-            "score": 0.8768731355667114,
-            "signal": "BULLISH",
             "tickers": [
-                "NVDA"
+                "TSLA"
             ],
-            "primary_ticker": "NVDA",
+            "primary_ticker": "TSLA",
             "ticker_impacts": [
                 {
-                    "ticker": "NVDA",
-                    "impact": "positive",
+                    "ticker": "TSLA",
+                    "impact": "negative",
                     "relevance": "high"
                 }
             ]
@@ -58,9 +111,45 @@
             "ticker_impacts": []
         },
         {
+            "title": "Holiday spending doubled last year\u2019s pace \u2013 here\u2019s where Americans spent the most - Fox Business",
+            "sentiment": "POSITIVE",
+            "score": 0.9529853463172913,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "State of disaster declared as sweeping cyberattack targets 31 states - Daily Mail",
+            "sentiment": "NEGATIVE",
+            "score": 0.9263002872467041,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Costco uses tariff refunds to lower prices on ground beef, toilet paper - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.8641196489334106,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "\u2018I Hear You, But No,\u2019 Says Top Investor About Micron Stock - TipRanks",
+            "sentiment": "NEGATIVE",
+            "score": 0.7885171175003052,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Fights over building power lines to data centers could test the question of who benefits from AI - AP News",
             "sentiment": "NEGATIVE",
-            "score": 0.8352716565132141,
+            "score": 0.8352713584899902,
             "signal": "BEARISH",
             "tickers": [
                 "INTC"
@@ -71,23 +160,6 @@
                     "ticker": "INTC",
                     "impact": "negative",
                     "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "\u2018I Think AMD Does Fine and MU Does, Too,\u2019 Says Jim Cramer. Micron Just Dropped 6% as China Threatens to Hit Back Over U.S. Chip Bill - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.9497827887535095,
-            "signal": "BEARISH",
-            "tickers": [
-                "AMD"
-            ],
-            "primary_ticker": "AMD",
-            "ticker_impacts": [
-                {
-                    "ticker": "AMD",
-                    "impact": "negative",
-                    "relevance": "high"
                 }
             ]
         },
@@ -112,7 +184,7 @@
         {
             "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children\u2019s Privacy - Federal Trade Commission (.gov)",
             "sentiment": "NEGATIVE",
-            "score": 0.8909342288970947,
+            "score": 0.8909340500831604,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -121,7 +193,7 @@
         {
             "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News",
             "sentiment": "POSITIVE",
-            "score": 0.7160664200782776,
+            "score": 0.716065526008606,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -146,18 +218,18 @@
             "ticker_impacts": []
         },
         {
-            "title": "USC fudged its data for college rankings. Now it must pay $25 million. - The Washington Post",
-            "sentiment": "NEGATIVE",
-            "score": 0.9062162041664124,
-            "signal": "BEARISH",
+            "title": "How China Can Hit Back At US Over New AI Chip Restrictions - NDTV",
+            "sentiment": "POSITIVE",
+            "score": 0.8658537864685059,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Delta Air Lines storm waiver covers Atlanta travelers - FOX 5 Atlanta",
+            "title": "Flying out of CLT for Christmas? Airlines are waiving change fees ahead of storms - WCNC",
             "sentiment": "NEGATIVE",
-            "score": 0.801141083240509,
+            "score": 0.9449772834777832,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -166,7 +238,7 @@
         {
             "title": "Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns - AP News",
             "sentiment": "NEGATIVE",
-            "score": 0.9437093734741211,
+            "score": 0.9437094926834106,
             "signal": "BEARISH",
             "tickers": [
                 "INTC"
@@ -181,9 +253,9 @@
             ]
         },
         {
-            "title": "Orlando Health reports 'cyber event' disrupting electronic systems, phone lines - WESH",
+            "title": "USC Ordered to Pay $25M in Damages for Using Doctored Rankings - Inside Higher Ed",
             "sentiment": "NEGATIVE",
-            "score": 0.9583842754364014,
+            "score": 0.8754989504814148,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -207,18 +279,18 @@
             ]
         },
         {
-            "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak - Bloomberg.com",
+            "title": "Trump administration orders Sherco coal plant unit to keep operating beyond planned Dec. 31 closure - MPR News",
             "sentiment": "NEGATIVE",
-            "score": 0.9745821952819824,
+            "score": 0.9558061957359314,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Furloughs, layoffs in Minnesota result from federal THC drink ban - Star Tribune",
+            "title": "It\u2019s a wrap for deadly quartz countertops in California - The Oaklandside",
             "sentiment": "NEGATIVE",
-            "score": 0.9713016748428345,
+            "score": 0.7855854034423828,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -236,8 +308,17 @@
         {
             "title": "Americans keep traveling despite a costly year for flights and road trips - AP News",
             "sentiment": "POSITIVE",
-            "score": 0.8219691514968872,
+            "score": 0.8219693303108215,
             "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "\u2018The new normal is much more hellish than this\u2019 - Politico",
+            "sentiment": "NEGATIVE",
+            "score": 0.953961193561554,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
