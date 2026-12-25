@@ -1,8 +1,8 @@
 {
-    "last_updated": "2026-12-25 06:35:59 UTC",
-    "total_articles": 28,
-    "bullish_articles": 5,
-    "bearish_articles": 23,
+    "last_updated": "2026-12-25 09:28:44 UTC",
+    "total_articles": 31,
+    "bullish_articles": 9,
+    "bearish_articles": 22,
     "articles": [
         {
             "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates - CNBC",
@@ -16,7 +16,7 @@
         {
             "title": "Power outage catches travelers off guard at RDU Airport - WRAL",
             "sentiment": "NEGATIVE",
-            "score": 0.9404064416885376,
+            "score": 0.9404065608978271,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -29,8 +29,8 @@
             "signal": "BEARISH",
             "tickers": [
                 "AMD",
-                "UBER",
-                "AMZN"
+                "AMZN",
+                "UBER"
             ],
             "primary_ticker": "AMD",
             "ticker_impacts": [
@@ -40,21 +40,30 @@
                     "relevance": "high"
                 },
                 {
-                    "ticker": "UBER",
+                    "ticker": "AMZN",
                     "impact": "negative",
                     "relevance": "medium"
                 },
                 {
-                    "ticker": "AMZN",
+                    "ticker": "UBER",
                     "impact": "negative",
                     "relevance": "medium"
                 }
             ]
         },
         {
+            "title": "Stock Market News, Dec. 23, 2026: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill - WSJ",
+            "sentiment": "POSITIVE",
+            "score": 0.9275858998298645,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Walmart's digital price tags test consumer trust and spark fears of higher costs - PBS",
             "sentiment": "NEGATIVE",
-            "score": 0.720209538936615,
+            "score": 0.7202094793319702,
             "signal": "BEARISH",
             "tickers": [
                 "WMT"
@@ -69,6 +78,32 @@
             ]
         },
         {
+            "title": "Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer - Yahoo Finance",
+            "sentiment": "POSITIVE",
+            "score": 0.8704752326011658,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "University Village sells for $776M - The Seattle Times",
+            "sentiment": "POSITIVE",
+            "score": 0.8511343002319336,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Gas prices dip ahead of Christmas, but 2 states remain stubbornly above $5 a gallon - Fox Business",
             "sentiment": "NEGATIVE",
             "score": 0.9741748571395874,
@@ -80,7 +115,7 @@
         {
             "title": "CDI Agrees to Sell Two Casinos for a Combined $940M - BloodHorse",
             "sentiment": "POSITIVE",
-            "score": 0.7259668707847595,
+            "score": 0.7259653210639954,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -107,17 +142,8 @@
         {
             "title": "Anthropic Stock Rallies To Break Skid Amid Opus Excitement - Investor's Business Daily",
             "sentiment": "POSITIVE",
-            "score": 0.8539261817932129,
+            "score": 0.8539261221885681,
             "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Grocery shopper issues warning after making unsettling discovery 4 slices into bread loaf - Fox News",
-            "sentiment": "NEGATIVE",
-            "score": 0.8950082659721375,
-            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -132,18 +158,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Figma CEO Dylan Field warns of an AI-fueled 'societal-level catastrophic event' in a holiday message - Business Insider",
-            "sentiment": "NEGATIVE",
-            "score": 0.9223964214324951,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Toyota Wants To Buy A Stake In Nissan - Jalopnik",
             "sentiment": "NEGATIVE",
-            "score": 0.961677074432373,
+            "score": 0.9616769552230835,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -159,18 +176,18 @@
             "ticker_impacts": []
         },
         {
-            "title": "European Union and the Netherlands push back on new U.S. chip restrictions - PBS",
-            "sentiment": "NEGATIVE",
-            "score": 0.960513710975647,
-            "signal": "BEARISH",
+            "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
+            "sentiment": "POSITIVE",
+            "score": 0.8719456195831299,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
+            "title": "'Important Step' Underway for Youth With Long COVID - Newser",
             "sentiment": "POSITIVE",
-            "score": 0.8719457983970642,
+            "score": 0.7935108542442322,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -179,7 +196,7 @@
         {
             "title": "Power grid operator PJM Interconnection again can't secure power supply to meet needs - CBS News",
             "sentiment": "NEGATIVE",
-            "score": 0.7568745613098145,
+            "score": 0.7568743824958801,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -221,6 +238,23 @@
             ]
         },
         {
+            "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang - Financial Times",
+            "sentiment": "NEGATIVE",
+            "score": 0.9184849858283997,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
             "title": "Allstate cut hundreds of tech jobs the week before its cyber nightmare began - Business Insider",
             "sentiment": "NEGATIVE",
             "score": 0.9634814262390137,
@@ -232,7 +266,7 @@
         {
             "title": "SCHD: No Longer A Dividend Growth Play (NYSEARCA:SCHD) - Seeking Alpha",
             "sentiment": "POSITIVE",
-            "score": 0.7696133852005005,
+            "score": 0.7696137428283691,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -241,7 +275,7 @@
         {
             "title": "Scoop: New AI breakthroughs cut encryption's survival clock - Axios",
             "sentiment": "NEGATIVE",
-            "score": 0.8766942024230957,
+            "score": 0.8766950964927673,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -268,7 +302,7 @@
         {
             "title": "Amtrak suspends rail service between Portland, Seattle due to severe weather - KOIN.com",
             "sentiment": "NEGATIVE",
-            "score": 0.9567529559135437,
+            "score": 0.9567528367042542,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -284,9 +318,26 @@
             "ticker_impacts": []
         },
         {
+            "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight - CNBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9378331303596497,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
             "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children\u2019s Privacy - Federal Trade Commission (.gov)",
             "sentiment": "NEGATIVE",
-            "score": 0.8909342288970947,
+            "score": 0.8909338116645813,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
