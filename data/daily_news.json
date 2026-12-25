@@ -1,13 +1,31 @@
 {
-    "last_updated": "2026-12-25 18:29:10 UTC",
-    "total_articles": 31,
-    "bullish_articles": 7,
+    "last_updated": "2026-12-25 21:27:22 UTC",
+    "total_articles": 32,
+    "bullish_articles": 8,
     "bearish_articles": 24,
     "articles": [
         {
+            "title": "Delta plane goes off runway at MSP amid snowy conditions, FAA notes delays - 5 EYEWITNESS NEWS",
+            "sentiment": "NEGATIVE",
+            "score": 0.9378392100334167,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end: Live updates - CNBC",
             "sentiment": "POSITIVE",
-            "score": 0.9385230541229248,
+            "score": 0.9385231137275696,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "AI boom and consumer spending to drive steady US growth through 2029, CBO says - Fox Business",
+            "sentiment": "POSITIVE",
+            "score": 0.9404047727584839,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -16,30 +34,47 @@
         {
             "title": "Megaspeed is facing criminal charges in Singapore - NBC News",
             "sentiment": "NEGATIVE",
-            "score": 0.8064679503440857,
+            "score": 0.8064680695533752,
             "signal": "BEARISH",
             "tickers": [
-                "INTC",
-                "NVDA"
+                "NVDA",
+                "INTC"
             ],
             "primary_ticker": null,
             "ticker_impacts": [
                 {
-                    "ticker": "INTC",
+                    "ticker": "NVDA",
                     "impact": "negative",
                     "relevance": "medium"
                 },
                 {
-                    "ticker": "NVDA",
+                    "ticker": "INTC",
                     "impact": "negative",
                     "relevance": "medium"
                 }
             ]
         },
         {
+            "title": "Sale of Meta smart glasses banned in Netherlands - BBC",
+            "sentiment": "NEGATIVE",
+            "score": 0.9254345297813416,
+            "signal": "BEARISH",
+            "tickers": [
+                "META"
+            ],
+            "primary_ticker": "META",
+            "ticker_impacts": [
+                {
+                    "ticker": "META",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
             "title": "America's best soft-serve ice cream named, from 200-calorie cones to cherry-topped sundaes - Fox News",
             "sentiment": "POSITIVE",
-            "score": 0.7596462368965149,
+            "score": 0.7596473693847656,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -63,6 +98,24 @@
             ]
         },
         {
+            "title": "Here\u2019s what stores are open, and which ones are closed, on Christmas Day - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.7305195331573486,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "45K CT Residents Lose Power On Christmas Eve As Numerous Road Closures Announced: Latest Updates - Patch",
+            "sentiment": "NEGATIVE",
+            "score": 0.829589307308197,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Florida pizza chain files for bankruptcy, blaming high-interest lenders - Fox Business",
             "sentiment": "NEGATIVE",
             "score": 0.9650508761405945,
@@ -74,33 +127,7 @@
         {
             "title": "Trump Family Empire Hit by Staggering Multibillion Wipeout - Yahoo Finance UK",
             "sentiment": "NEGATIVE",
-            "score": 0.7710939645767212,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns - AP News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9169668555259705,
-            "signal": "BEARISH",
-            "tickers": [
-                "META"
-            ],
-            "primary_ticker": "META",
-            "ticker_impacts": [
-                {
-                    "ticker": "META",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Costco says it's lowering prices after a $489 million tariff refund. See the list of discounted products \u2014 so far. - Business Insider",
-            "sentiment": "NEGATIVE",
-            "score": 0.7987834215164185,
+            "score": 0.771093487739563,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -118,16 +145,16 @@
         {
             "title": "Trump Targets Kroger as He Moves Against White-Collar Job Offshoring - Newsweek",
             "sentiment": "NEGATIVE",
-            "score": 0.9282980561256409,
+            "score": 0.9282978177070618,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Diesel falls below $5 a gallon for the first time in months - NPR",
+            "title": "US Diesel Falls Below $5 a Gallon for First Time Since July - Bloomberg.com",
             "sentiment": "NEGATIVE",
-            "score": 0.9242269396781921,
+            "score": 0.863691508769989,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -162,7 +189,7 @@
         {
             "title": "Anthropic can\u2019t keep up with its AI agents\u2019 lies, study says - Morning Brew",
             "sentiment": "NEGATIVE",
-            "score": 0.9190060496330261,
+            "score": 0.9190062284469604,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -171,28 +198,20 @@
         {
             "title": "Power outage catches travelers off guard at RDU Airport - WRAL",
             "sentiment": "NEGATIVE",
-            "score": 0.9404065608978271,
+            "score": 0.9404064416885376,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Amazon Made One of the Year\u2019s Buzziest Movies\u2014Then Refused to Release It - WSJ",
+            "title": "Man accused of punching Albuquerque McDonald's employee unconscious - KOAT",
             "sentiment": "NEGATIVE",
-            "score": 0.8517999649047852,
+            "score": 0.9194084405899048,
             "signal": "BEARISH",
-            "tickers": [
-                "AMZN"
-            ],
-            "primary_ticker": "AMZN",
-            "ticker_impacts": [
-                {
-                    "ticker": "AMZN",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "Judge blocks NYC courier law days after Mamdani-backed delivery overhaul passes - Fox Business",
@@ -235,7 +254,7 @@
         {
             "title": "Walmart's digital price tags test consumer trust and spark fears of higher costs - PBS",
             "sentiment": "NEGATIVE",
-            "score": 0.7202094793319702,
+            "score": 0.720209538936615,
             "signal": "BEARISH",
             "tickers": [
                 "WMT"
@@ -267,15 +286,6 @@
             ]
         },
         {
-            "title": "Stock Market Today: Dow closes above 50,000; S&P 500 and Nasdaq extend gains ahead of Christmas as tech bounces and investors digest inflation data: live updates - MarketWatch",
-            "sentiment": "POSITIVE",
-            "score": 0.9087057113647461,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Gas prices dip ahead of Christmas, but 2 states remain stubbornly above $5 a gallon - Fox Business",
             "sentiment": "NEGATIVE",
             "score": 0.9741748571395874,
@@ -288,6 +298,15 @@
             "title": "SpaceX employee died after being pressured to work 80 hours a week and denied medical leave, lawsuit says - NBC News",
             "sentiment": "NEGATIVE",
             "score": 0.9241690039634705,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Trader Joe\u2019s Just Issued a Health Alert on a Popular Frozen Item - EatingWell",
+            "sentiment": "NEGATIVE",
+            "score": 0.8791989684104919,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -312,36 +331,32 @@
             "ticker_impacts": []
         },
         {
-            "title": "Grocery shopper issues warning after making unsettling discovery 4 slices into bread loaf - AOL.com",
-            "sentiment": "NEGATIVE",
-            "score": 0.9283075928688049,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Luggage, Christmas gifts missing as Sea-Tac air travel chaos continues - The Seattle Times",
-            "sentiment": "NEGATIVE",
-            "score": 0.9514269828796387,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "title": "SpaceX stock pops after unprecedented Starship 'double catch,' reported Nvidia chip plan - Yahoo Finance",
+            "sentiment": "POSITIVE",
+            "score": 0.9377554655075073,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA",
+                "SPCX"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "SPCX",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
         },
         {
             "title": "Toyota Wants To Buy A Stake In Nissan - Jalopnik",
             "sentiment": "NEGATIVE",
-            "score": 0.9616769552230835,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Claude is refusing to do a ton of math now - The Verge",
-            "sentiment": "NEGATIVE",
-            "score": 0.9269113540649414,
+            "score": 0.961677074432373,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -350,7 +365,7 @@
         {
             "title": "Oil prices fall after Trump says no near plan to strike Iran - Transport Topics",
             "sentiment": "NEGATIVE",
-            "score": 0.9401110410690308,
+            "score": 0.9401112794876099,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
