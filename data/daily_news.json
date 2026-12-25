@@ -1,26 +1,66 @@
 {
-    "last_updated": "2026-12-25 15:27:29 UTC",
-    "total_articles": 33,
-    "bullish_articles": 5,
-    "bearish_articles": 28,
+    "last_updated": "2026-12-25 18:29:10 UTC",
+    "total_articles": 31,
+    "bullish_articles": 7,
+    "bearish_articles": 24,
     "articles": [
         {
-            "title": "Stock market today: Dow, S&P 500, Nasdaq rise as investors eye Santa Claus rally - Yahoo Finance",
+            "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end: Live updates - CNBC",
             "sentiment": "POSITIVE",
-            "score": 0.9146186709403992,
+            "score": 0.9385230541229248,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply - Yahoo Finance",
+            "title": "Megaspeed is facing criminal charges in Singapore - NBC News",
             "sentiment": "NEGATIVE",
-            "score": 0.9719968438148499,
+            "score": 0.8064679503440857,
             "signal": "BEARISH",
+            "tickers": [
+                "INTC",
+                "NVDA"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                },
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "America's best soft-serve ice cream named, from 200-calorie cones to cherry-topped sundaes - Fox News",
+            "sentiment": "POSITIVE",
+            "score": 0.7596462368965149,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "Bradley Tusk wants Jensen Huang out, and Mohamed El-Erian says the Nvidia CEO should stop talking - Yahoo Finance",
+            "sentiment": "NEGATIVE",
+            "score": 0.9071775078773499,
+            "signal": "BEARISH",
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Florida pizza chain files for bankruptcy, blaming high-interest lenders - Fox Business",
@@ -32,18 +72,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Does the stock market close early today for Christmas Eve? What\u2019s open on Christmas Day? - MarketWatch",
-            "sentiment": "NEGATIVE",
-            "score": 0.7729505896568298,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Trump Family Empire Hit by Staggering Multibillion Wipeout - Yahoo Finance UK",
             "sentiment": "NEGATIVE",
-            "score": 0.771093487739563,
+            "score": 0.7710939645767212,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -69,7 +100,7 @@
         {
             "title": "Costco says it's lowering prices after a $489 million tariff refund. See the list of discounted products \u2014 so far. - Business Insider",
             "sentiment": "NEGATIVE",
-            "score": 0.7987839579582214,
+            "score": 0.7987834215164185,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -85,9 +116,18 @@
             "ticker_impacts": []
         },
         {
+            "title": "Trump Targets Kroger as He Moves Against White-Collar Job Offshoring - Newsweek",
+            "sentiment": "NEGATIVE",
+            "score": 0.9282980561256409,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Diesel falls below $5 a gallon for the first time in months - NPR",
             "sentiment": "NEGATIVE",
-            "score": 0.9242271184921265,
+            "score": 0.9242269396781921,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -122,7 +162,7 @@
         {
             "title": "Anthropic can\u2019t keep up with its AI agents\u2019 lies, study says - Morning Brew",
             "sentiment": "NEGATIVE",
-            "score": 0.9190062284469604,
+            "score": 0.9190060496330261,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -131,7 +171,7 @@
         {
             "title": "Power outage catches travelers off guard at RDU Airport - WRAL",
             "sentiment": "NEGATIVE",
-            "score": 0.9404064416885376,
+            "score": 0.9404065608978271,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -140,7 +180,7 @@
         {
             "title": "Amazon Made One of the Year\u2019s Buzziest Movies\u2014Then Refused to Release It - WSJ",
             "sentiment": "NEGATIVE",
-            "score": 0.851800262928009,
+            "score": 0.8517999649047852,
             "signal": "BEARISH",
             "tickers": [
                 "AMZN"
@@ -184,9 +224,18 @@
             ]
         },
         {
+            "title": "PJM warns of power shortage in Maryland and 13 states - WBAL-TV",
+            "sentiment": "NEGATIVE",
+            "score": 0.9452105760574341,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Walmart's digital price tags test consumer trust and spark fears of higher costs - PBS",
             "sentiment": "NEGATIVE",
-            "score": 0.720209538936615,
+            "score": 0.7202094793319702,
             "signal": "BEARISH",
             "tickers": [
                 "WMT"
@@ -201,9 +250,9 @@
             ]
         },
         {
-            "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order - The Motley Fool",
+            "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order - Yahoo Finance",
             "sentiment": "POSITIVE",
-            "score": 0.9354549646377563,
+            "score": 0.9384246468544006,
             "signal": "BULLISH",
             "tickers": [
                 "NVDA"
@@ -218,6 +267,15 @@
             ]
         },
         {
+            "title": "Stock Market Today: Dow closes above 50,000; S&P 500 and Nasdaq extend gains ahead of Christmas as tech bounces and investors digest inflation data: live updates - MarketWatch",
+            "sentiment": "POSITIVE",
+            "score": 0.9087057113647461,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Gas prices dip ahead of Christmas, but 2 states remain stubbornly above $5 a gallon - Fox Business",
             "sentiment": "NEGATIVE",
             "score": 0.9741748571395874,
@@ -227,27 +285,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates - Crude Oil Prices Today | OilPrice.com",
-            "sentiment": "NEGATIVE",
-            "score": 0.9203208088874817,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "SpaceX employee died after being pressured to work 80 hours a week and denied medical leave, lawsuit says - NBC News",
             "sentiment": "NEGATIVE",
             "score": 0.9241690039634705,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Trader Joe\u2019s Just Issued a Health Alert on a Popular Frozen Item - EatingWell",
-            "sentiment": "NEGATIVE",
-            "score": 0.8791989684104919,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -272,18 +312,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Canadian Banks Run Short of Cash After Cyberattack Warning - Gizmodo",
-            "sentiment": "NEGATIVE",
-            "score": 0.9675305485725403,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Grocery shopper issues warning after making unsettling discovery 4 slices into bread loaf - AOL.com",
             "sentiment": "NEGATIVE",
-            "score": 0.8086284399032593,
+            "score": 0.9283075928688049,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -301,7 +332,7 @@
         {
             "title": "Toyota Wants To Buy A Stake In Nissan - Jalopnik",
             "sentiment": "NEGATIVE",
-            "score": 0.961677074432373,
+            "score": 0.9616769552230835,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -317,44 +348,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Tesla Driver Decapitated by Autopilot, Widow Says - Futurism",
-            "sentiment": "NEGATIVE",
-            "score": 0.8424922227859497,
-            "signal": "BEARISH",
-            "tickers": [
-                "TSLA"
-            ],
-            "primary_ticker": "TSLA",
-            "ticker_impacts": [
-                {
-                    "ticker": "TSLA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
             "title": "Oil prices fall after Trump says no near plan to strike Iran - Transport Topics",
             "sentiment": "NEGATIVE",
-            "score": 0.9401112794876099,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Power grid operator PJM Interconnection again can't secure power supply to meet needs - CBS News",
-            "sentiment": "NEGATIVE",
-            "score": 0.7568745613098145,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Scoop: New AI breakthroughs cut encryption's survival clock - Axios",
-            "sentiment": "NEGATIVE",
-            "score": 0.8766942024230957,
+            "score": 0.9401110410690308,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
