@@ -1,9 +1,27 @@
 {
-    "last_updated": "2026-12-25 03:30:47 UTC",
-    "total_articles": 30,
+    "last_updated": "2026-12-25 06:35:59 UTC",
+    "total_articles": 28,
     "bullish_articles": 5,
-    "bearish_articles": 25,
+    "bearish_articles": 23,
     "articles": [
+        {
+            "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates - CNBC",
+            "sentiment": "POSITIVE",
+            "score": 0.9357545375823975,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Power outage catches travelers off guard at RDU Airport - WRAL",
+            "sentiment": "NEGATIVE",
+            "score": 0.9404064416885376,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
         {
             "title": "Judge blocks NYC courier law days after Mamdani-backed delivery overhaul passes - Fox Business",
             "sentiment": "NEGATIVE",
@@ -34,22 +52,21 @@
             ]
         },
         {
-            "title": "Stock Market Today: Dow closes above 50,000; S&P 500 and Nasdaq extend gains ahead of Christmas as tech bounces and investors digest inflation data: live updates - MarketWatch",
-            "sentiment": "POSITIVE",
-            "score": 0.9087058305740356,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Lawsuit: SpaceX Employee Died After Being Overworked - Newser",
+            "title": "Walmart's digital price tags test consumer trust and spark fears of higher costs - PBS",
             "sentiment": "NEGATIVE",
-            "score": 0.9472904205322266,
+            "score": 0.720209538936615,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "tickers": [
+                "WMT"
+            ],
+            "primary_ticker": "WMT",
+            "ticker_impacts": [
+                {
+                    "ticker": "WMT",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Gas prices dip ahead of Christmas, but 2 states remain stubbornly above $5 a gallon - Fox Business",
@@ -61,21 +78,22 @@
             "ticker_impacts": []
         },
         {
-            "title": "White House presses Nvidia over tax breaks for foreign chip sales - Politico",
+            "title": "CDI Agrees to Sell Two Casinos for a Combined $940M - BloodHorse",
             "sentiment": "POSITIVE",
-            "score": 0.8429754376411438,
+            "score": 0.7259668707847595,
             "signal": "BULLISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "US new home sales hit four-year low amid mortgage rate spike - Al Jazeera",
+            "sentiment": "NEGATIVE",
+            "score": 0.9603584408760071,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "Canadian Banks Run Short of Cash After Cyberattack Warning - Gizmodo",
@@ -94,29 +112,6 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "SpaceX stock pops after unprecedented Starship 'double catch,' reported Nvidia chip plan - Yahoo Finance",
-            "sentiment": "POSITIVE",
-            "score": 0.9377554655075073,
-            "signal": "BULLISH",
-            "tickers": [
-                "NVDA",
-                "SPCX"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "positive",
-                    "relevance": "high"
-                },
-                {
-                    "ticker": "SPCX",
-                    "impact": "positive",
-                    "relevance": "medium"
-                }
-            ]
         },
         {
             "title": "Grocery shopper issues warning after making unsettling discovery 4 slices into bread loaf - Fox News",
@@ -146,26 +141,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Trump Signals Doubts Over Chip Curbs as China Weighs Retaliation - Bloomberg.com",
+            "title": "Toyota Wants To Buy A Stake In Nissan - Jalopnik",
             "sentiment": "NEGATIVE",
-            "score": 0.8978402018547058,
-            "signal": "BEARISH",
-            "tickers": [
-                "INTC"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "INTC",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "US New-Home Sales Slump to Slowest Pace in Four Years - Bloomberg.com",
-            "sentiment": "NEGATIVE",
-            "score": 0.9754239320755005,
+            "score": 0.961677074432373,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -181,36 +159,19 @@
             "ticker_impacts": []
         },
         {
-            "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
-            "sentiment": "POSITIVE",
-            "score": 0.8719459176063538,
-            "signal": "BULLISH",
+            "title": "European Union and the Netherlands push back on new U.S. chip restrictions - PBS",
+            "sentiment": "NEGATIVE",
+            "score": 0.960513710975647,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Tesla Driver Decapitated by Autopilot, Widow Says - Futurism",
-            "sentiment": "NEGATIVE",
-            "score": 0.8424922227859497,
-            "signal": "BEARISH",
-            "tickers": [
-                "TSLA"
-            ],
-            "primary_ticker": "TSLA",
-            "ticker_impacts": [
-                {
-                    "ticker": "TSLA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Oil prices fall after Trump says no near plan to strike Iran - Transport Topics",
-            "sentiment": "NEGATIVE",
-            "score": 0.9401110410690308,
-            "signal": "BEARISH",
+            "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
+            "sentiment": "POSITIVE",
+            "score": 0.8719457983970642,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -243,6 +204,23 @@
             "ticker_impacts": []
         },
         {
+            "title": "Family of Peoria doctor sues Tesla after deadly crash - WEEK | 25 News Now",
+            "sentiment": "NEGATIVE",
+            "score": 0.9190003871917725,
+            "signal": "BEARISH",
+            "tickers": [
+                "TSLA"
+            ],
+            "primary_ticker": "TSLA",
+            "ticker_impacts": [
+                {
+                    "ticker": "TSLA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
             "title": "Allstate cut hundreds of tech jobs the week before its cyber nightmare began - Business Insider",
             "sentiment": "NEGATIVE",
             "score": 0.9634814262390137,
@@ -252,9 +230,18 @@
             "ticker_impacts": []
         },
         {
+            "title": "SCHD: No Longer A Dividend Growth Play (NYSEARCA:SCHD) - Seeking Alpha",
+            "sentiment": "POSITIVE",
+            "score": 0.7696133852005005,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Scoop: New AI breakthroughs cut encryption's survival clock - Axios",
             "sentiment": "NEGATIVE",
-            "score": 0.87669438123703,
+            "score": 0.8766942024230957,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -272,16 +259,7 @@
         {
             "title": "One 9-hour window is the absolute worst time to drive for Christmas this week - New York Post",
             "sentiment": "NEGATIVE",
-            "score": 0.9590951800346375,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Group chat reveals cyberattack, widespread disruptions at Orlando Health - WFTV",
-            "sentiment": "NEGATIVE",
-            "score": 0.9070287942886353,
+            "score": 0.9590950608253479,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -290,7 +268,7 @@
         {
             "title": "Amtrak suspends rail service between Portland, Seattle due to severe weather - KOIN.com",
             "sentiment": "NEGATIVE",
-            "score": 0.9567528367042542,
+            "score": 0.9567529559135437,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -306,27 +284,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "FAA to convene meeting to cut flights at San Diego airport, citing congestion - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.9542626738548279,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children\u2019s Privacy - Federal Trade Commission (.gov)",
             "sentiment": "NEGATIVE",
-            "score": 0.8909340500831604,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Social Security's 22% cut, state by state: Connecticut retirees would lose the most, $6,094 a year - Fortune",
-            "sentiment": "NEGATIVE",
-            "score": 0.965112566947937,
+            "score": 0.8909342288970947,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
