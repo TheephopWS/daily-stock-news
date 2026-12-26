@@ -1,13 +1,13 @@
 {
-    "last_updated": "2026-12-26 00:42:14 UTC",
-    "total_articles": 31,
-    "bullish_articles": 7,
-    "bearish_articles": 24,
+    "last_updated": "2026-12-26 03:28:58 UTC",
+    "total_articles": 25,
+    "bullish_articles": 5,
+    "bearish_articles": 20,
     "articles": [
         {
             "title": "What\u2019s behind the record $1 trillion US holiday shopping spree? - Al Jazeera",
             "sentiment": "POSITIVE",
-            "score": 0.9432176351547241,
+            "score": 0.9432177543640137,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -23,18 +23,26 @@
             "ticker_impacts": []
         },
         {
-            "title": "Stock market today: Dow, S&P 500 enjoy second straight weekly gain, Nasdaq rises as tech optimism fuels Santa Claus rally - Yahoo Finance",
-            "sentiment": "POSITIVE",
-            "score": 0.9321187138557434,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "title": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns - PBS",
+            "sentiment": "NEGATIVE",
+            "score": 0.8613274693489075,
+            "signal": "BEARISH",
+            "tickers": [
+                "META"
+            ],
+            "primary_ticker": "META",
+            "ticker_impacts": [
+                {
+                    "ticker": "META",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Delta plane goes off runway at MSP amid snowy conditions, FAA notes delays - 5 EYEWITNESS NEWS",
             "sentiment": "NEGATIVE",
-            "score": 0.937839150428772,
+            "score": 0.9378392100334167,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -61,7 +69,7 @@
         {
             "title": "AI boom and consumer spending to drive steady US growth through 2029, CBO says - Fox Business",
             "sentiment": "POSITIVE",
-            "score": 0.9404046535491943,
+            "score": 0.9404047727584839,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -79,17 +87,8 @@
         {
             "title": "Anthropic stock soars past $2 trillion as its AI agents put each other to work - Yahoo Finance",
             "sentiment": "POSITIVE",
-            "score": 0.8861299157142639,
+            "score": 0.8861299753189087,
             "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "UPDATE: Chattanooga police investigating Hamilton Place Mall fight; say behavior is \u2018unacceptable\u2019 - Local 3 News",
-            "sentiment": "NEGATIVE",
-            "score": 0.8054448962211609,
-            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -97,7 +96,7 @@
         {
             "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann - CNBC",
             "sentiment": "POSITIVE",
-            "score": 0.7100189924240112,
+            "score": 0.7100197076797485,
             "signal": "BULLISH",
             "tickers": [
                 "ABNB"
@@ -114,7 +113,7 @@
         {
             "title": "Bradley Tusk wants Jensen Huang out, and Mohamed El-Erian says the Nvidia CEO should stop talking - Yahoo Finance",
             "sentiment": "NEGATIVE",
-            "score": 0.9071775078773499,
+            "score": 0.9071774482727051,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -129,18 +128,9 @@
             ]
         },
         {
-            "title": "Here\u2019s what stores are open, and which ones are closed, on Christmas Day - AP News",
-            "sentiment": "NEGATIVE",
-            "score": 0.7305195331573486,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore - CBS News",
             "sentiment": "NEGATIVE",
-            "score": 0.8732379078865051,
+            "score": 0.8732379674911499,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -157,16 +147,7 @@
         {
             "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers - NPR",
             "sentiment": "NEGATIVE",
-            "score": 0.8596158027648926,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Trump Targets Kroger as He Moves Against White-Collar Job Offshoring - Newsweek",
-            "sentiment": "NEGATIVE",
-            "score": 0.9282980561256409,
+            "score": 0.8596158623695374,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -175,7 +156,7 @@
         {
             "title": "Diesel falls below $5 a gallon for the first time in months - NPR",
             "sentiment": "NEGATIVE",
-            "score": 0.9242269396781921,
+            "score": 0.9242270588874817,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -193,7 +174,7 @@
         {
             "title": "Power outage catches travelers off guard at RDU Airport - WRAL",
             "sentiment": "NEGATIVE",
-            "score": 0.9404065608978271,
+            "score": 0.9404064416885376,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -202,7 +183,7 @@
         {
             "title": "Man accused of punching Albuquerque McDonald's employee unconscious - KOAT",
             "sentiment": "NEGATIVE",
-            "score": 0.9194084405899048,
+            "score": 0.9194085001945496,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -218,26 +199,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order - Yahoo Finance",
-            "sentiment": "POSITIVE",
-            "score": 0.9384246468544006,
-            "signal": "BULLISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
             "title": "Stock Market Today: Dow closes above 50,000; S&P 500 and Nasdaq extend gains ahead of Christmas as tech bounces and investors digest inflation data: live updates - MarketWatch",
             "sentiment": "POSITIVE",
-            "score": 0.9087057113647461,
+            "score": 0.9087058305740356,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -291,25 +255,7 @@
         {
             "title": "Scoop: New AI breakthroughs cut encryption's survival clock - Axios",
             "sentiment": "NEGATIVE",
-            "score": 0.8766950964927673,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea - NPR",
-            "sentiment": "NEGATIVE",
-            "score": 0.9590227007865906,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "One 9-hour window is the absolute worst time to drive for Christmas this week - New York Post",
-            "sentiment": "NEGATIVE",
-            "score": 0.9590950608253479,
+            "score": 0.87669438123703,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
