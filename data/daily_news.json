@@ -1,9 +1,44 @@
 {
-    "last_updated": "2026-12-26 12:30:48 UTC",
-    "total_articles": 28,
-    "bullish_articles": 5,
-    "bearish_articles": 23,
+    "last_updated": "2026-12-26 15:27:14 UTC",
+    "total_articles": 32,
+    "bullish_articles": 7,
+    "bearish_articles": 25,
     "articles": [
+        {
+            "title": "Shares fall in Japan and China after US stocks finish a second straight winning week - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9705798625946045,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "United co-pilot becomes 'incapacitated' mid-flight; flight attendant assists in Denver landing - Fox Business",
+            "sentiment": "NEGATIVE",
+            "score": 0.9425039887428284,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Meta ordered to stop selling smart glasses in the Netherlands - DW.com",
+            "sentiment": "NEGATIVE",
+            "score": 0.9092661738395691,
+            "signal": "BEARISH",
+            "tickers": [
+                "META"
+            ],
+            "primary_ticker": "META",
+            "ticker_impacts": [
+                {
+                    "ticker": "META",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
         {
             "title": "Masayoshi Son's $500 Billion Data Center Bet Tested by Unit IPO Pause - Bloomberg.com",
             "sentiment": "NEGATIVE",
@@ -14,9 +49,18 @@
             "ticker_impacts": []
         },
         {
+            "title": "Frozen raw cat food recalled in 17 states and DC over salmonella risk - Fox Business",
+            "sentiment": "NEGATIVE",
+            "score": 0.9459692239761353,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "PSE warns thousands could still be in the dark through Christmas, as bills mount for customers - KING5.com",
             "sentiment": "NEGATIVE",
-            "score": 0.8583420515060425,
+            "score": 0.8583417534828186,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -25,7 +69,7 @@
         {
             "title": "Delta plane makes emergency landing at MSP Airport hours after taxiway incident - FOX 9 Minneapolis-St. Paul",
             "sentiment": "NEGATIVE",
-            "score": 0.904446005821228,
+            "score": 0.9044460654258728,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -43,8 +87,17 @@
         {
             "title": "What\u2019s behind the record $1 trillion US holiday shopping spree? - Al Jazeera",
             "sentiment": "POSITIVE",
-            "score": 0.9432177543640137,
+            "score": 0.9432176351547241,
             "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "JSO: Woman says 3 people beat her in Argyle Forest Winn-Dixie parking lot - News4JAX",
+            "sentiment": "NEGATIVE",
+            "score": 0.884928286075592,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -59,17 +112,26 @@
             "ticker_impacts": []
         },
         {
-            "title": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns - PBS",
+            "title": "Stock Market Jumpstarts Santa Claus Rally As Dow Pops 430 Points - Investor's Business Daily",
+            "sentiment": "POSITIVE",
+            "score": 0.9108175039291382,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Nvidia AI GPUs blocked from China are showing up on the resale market, with whole servers listed as \"ready to ship\" - TechSpot",
             "sentiment": "NEGATIVE",
-            "score": 0.8613274693489075,
+            "score": 0.8750577569007874,
             "signal": "BEARISH",
             "tickers": [
-                "META"
+                "NVDA"
             ],
-            "primary_ticker": "META",
+            "primary_ticker": "NVDA",
             "ticker_impacts": [
                 {
-                    "ticker": "META",
+                    "ticker": "NVDA",
                     "impact": "negative",
                     "relevance": "high"
                 }
@@ -87,7 +149,7 @@
         {
             "title": "Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls) - The Motley Fool",
             "sentiment": "NEGATIVE",
-            "score": 0.7815960049629211,
+            "score": 0.7815962433815002,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -102,9 +164,9 @@
             ]
         },
         {
-            "title": "Cat food recalled in 17 states over salmonella concerns - NewsNation",
+            "title": "Rocket Lab: Bail Out Before Impact (NASDAQ:RKLB) - Seeking Alpha",
             "sentiment": "NEGATIVE",
-            "score": 0.8771800398826599,
+            "score": 0.9686329364776611,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -113,7 +175,7 @@
         {
             "title": "AI boom and consumer spending to drive steady US growth through 2029, CBO says - Fox Business",
             "sentiment": "POSITIVE",
-            "score": 0.9404047727584839,
+            "score": 0.9404046535491943,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -131,7 +193,7 @@
         {
             "title": "Anthropic stock soars past $2 trillion as its AI agents put each other to work - Yahoo Finance",
             "sentiment": "POSITIVE",
-            "score": 0.8861299753189087,
+            "score": 0.8861299157142639,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -140,7 +202,7 @@
         {
             "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann - CNBC",
             "sentiment": "POSITIVE",
-            "score": 0.7100197076797485,
+            "score": 0.7100189924240112,
             "signal": "BULLISH",
             "tickers": [
                 "ABNB"
@@ -155,27 +217,41 @@
             ]
         },
         {
-            "title": "Here\u2019s what stores are open, and which ones are closed, on Christmas Day - ABC News - Breaking News, Latest News and Videos",
+            "title": "Trader Joe\u2019s admits popular frozen item might not be what you think \u2014 and issues life-saving health warning - New York Post",
             "sentiment": "NEGATIVE",
-            "score": 0.8352479934692383,
+            "score": 0.8363186717033386,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Trader Joe\u2019s admits popular frozen item might not be what you think \u2014 and issues life-saving health warning - New York Post",
-            "sentiment": "NEGATIVE",
-            "score": 0.8363184928894043,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "title": "SpaceX\u2019s Moat Is \u201c100x the Nvidia Moat,\u201d per Sequoia\u2019s Shaun Maguire. Yet SpaceX Reportedly Is Nvidia\u2019s Biggest Buyer - Yahoo Finance",
+            "sentiment": "POSITIVE",
+            "score": 0.8927298784255981,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA",
+                "SPCX"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "SPCX",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
         },
         {
             "title": "Megaspeed, linked to Nvidia in chip smuggling probe, to face criminal charges in Singapore - CBS News",
             "sentiment": "NEGATIVE",
-            "score": 0.8732379674911499,
+            "score": 0.8732379078865051,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -192,7 +268,7 @@
         {
             "title": "Bradley Tusk wants Jensen Huang out, and Mohamed El-Erian says the Nvidia CEO should stop talking - Yahoo Finance",
             "sentiment": "NEGATIVE",
-            "score": 0.9071774482727051,
+            "score": 0.9071775078773499,
             "signal": "BEARISH",
             "tickers": [
                 "NVDA"
@@ -207,35 +283,9 @@
             ]
         },
         {
-            "title": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019 - The Verge",
-            "sentiment": "NEGATIVE",
-            "score": 0.8610509634017944,
-            "signal": "BEARISH",
-            "tickers": [
-                "META"
-            ],
-            "primary_ticker": "META",
-            "ticker_impacts": [
-                {
-                    "ticker": "META",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Costco says it's lowering prices after a $489 million tariff refund. See the list of discounted products \u2014 so far. - Business Insider",
-            "sentiment": "NEGATIVE",
-            "score": 0.7987844944000244,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers - NPR",
             "sentiment": "NEGATIVE",
-            "score": 0.8596158623695374,
+            "score": 0.8596158027648926,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -258,6 +308,35 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "Judge blocks NYC courier law days after Mamdani-backed delivery overhaul passes - Fox Business",
+            "sentiment": "NEGATIVE",
+            "score": 0.9257267117500305,
+            "signal": "BEARISH",
+            "tickers": [
+                "AMD",
+                "AMZN",
+                "UBER"
+            ],
+            "primary_ticker": "AMD",
+            "ticker_impacts": [
+                {
+                    "ticker": "AMD",
+                    "impact": "negative",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "AMZN",
+                    "impact": "negative",
+                    "relevance": "medium"
+                },
+                {
+                    "ticker": "UBER",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
         },
         {
             "title": "PJM warns of power shortage in Maryland and 13 states - WBAL-TV",
@@ -287,18 +366,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies - The Record from Recorded Future News",
-            "sentiment": "NEGATIVE",
-            "score": 0.9228437542915344,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Nissan Resumes Talks to Combine With Honda, Financial Times Says - Yahoo Finance",
             "sentiment": "POSITIVE",
-            "score": 0.8218017816543579,
+            "score": 0.8218010067939758,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
