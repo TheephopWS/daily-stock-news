@@ -1,14 +1,14 @@
 {
-    "last_updated": "2026-12-27 06:34:06 UTC",
-    "total_articles": 20,
-    "bullish_articles": 3,
-    "bearish_articles": 17,
+    "last_updated": "2026-12-27 09:27:06 UTC",
+    "total_articles": 23,
+    "bullish_articles": 5,
+    "bearish_articles": 18,
     "articles": [
         {
-            "title": "China warns of \"chaos\" if Trump signs chip exports bill - Axios",
-            "sentiment": "NEGATIVE",
-            "score": 0.7434282302856445,
-            "signal": "BEARISH",
+            "title": "Trump Plans to Sign Chip Bill, but China Warns of 'Countermeasures' - Gizmodo",
+            "sentiment": "POSITIVE",
+            "score": 0.7748885750770569,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -32,9 +32,36 @@
             "ticker_impacts": []
         },
         {
-            "title": "Buying a home in this WA winter wonderland isn't for locals - The Seattle Times",
+            "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks - Financial Times",
+            "sentiment": "POSITIVE",
+            "score": 0.8703538775444031,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "China\u2019s Central Bank Flags Bond-Market Risks After Yields Slide - Bloomberg.com",
             "sentiment": "NEGATIVE",
-            "score": 0.9635928869247437,
+            "score": 0.9281374216079712,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "These are the restaurant closures that broke our hearts - Detroit Free Press",
+            "sentiment": "NEGATIVE",
+            "score": 0.9387754201889038,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Shares fall in Japan and China after US stocks finish a second straight winning week - AP News",
+            "sentiment": "NEGATIVE",
+            "score": 0.9705798625946045,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -68,15 +95,6 @@
             "ticker_impacts": []
         },
         {
-            "title": "United co-pilot becomes 'incapacitated' mid-flight; flight attendant assists in Denver landing - Fox Business",
-            "sentiment": "NEGATIVE",
-            "score": 0.9425039887428284,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
             "title": "Delta flight bound for Anchorage returns to MSP following engine issue - 5 EYEWITNESS NEWS",
             "sentiment": "NEGATIVE",
             "score": 0.865593433380127,
@@ -104,6 +122,15 @@
             "ticker_impacts": []
         },
         {
+            "title": "Sounder trains canceled due to landslide, debris on the tracks - The Seattle Times",
+            "sentiment": "NEGATIVE",
+            "score": 0.9630623459815979,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Federal hemp THC ban puts popular products and businesses at risk - PBS",
             "sentiment": "NEGATIVE",
             "score": 0.9575499892234802,
@@ -113,13 +140,21 @@
             "ticker_impacts": []
         },
         {
-            "title": "'Much worse is coming': New York City official sounds alarm about AI-fueled cyberattacks - ABC News - Breaking News, Latest News and Videos",
+            "title": "Amazon dumped $45M movie about OpenAI\u2019s Sam Altman after CEO Andy Jassy screened it: report - Yahoo",
             "sentiment": "NEGATIVE",
-            "score": 0.7577202916145325,
+            "score": 0.9236924648284912,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "tickers": [
+                "AMZN"
+            ],
+            "primary_ticker": "AMZN",
+            "ticker_impacts": [
+                {
+                    "ticker": "AMZN",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "Nvidia AI GPUs blocked from China are showing up on the resale market, with whole servers listed as \"ready to ship\" - TechSpot",
@@ -139,6 +174,15 @@
             ]
         },
         {
+            "title": "Dow jumps 400 points, Wall Street on track for winning week as investors bet on Santa rally - New York Post",
+            "sentiment": "POSITIVE",
+            "score": 0.9275314211845398,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release - Forbes",
             "sentiment": "POSITIVE",
             "score": 0.8628360629081726,
@@ -148,9 +192,18 @@
             "ticker_impacts": []
         },
         {
-            "title": "Rocket Lab: Bail Out Before Impact (NASDAQ:RKLB) - Seeking Alpha",
+            "title": "U.S. diesel prices below $5 per gallon for first time since July - upi",
             "sentiment": "NEGATIVE",
-            "score": 0.9686329364776611,
+            "score": 0.9579870700836182,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Counselor accused of having sex with a former client or patient - Iowa Capital Dispatch",
+            "sentiment": "NEGATIVE",
+            "score": 0.8451738953590393,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -171,40 +224,22 @@
             "score": 0.8064680695533752,
             "signal": "BEARISH",
             "tickers": [
-                "NVDA",
-                "INTC"
+                "INTC",
+                "NVDA"
             ],
             "primary_ticker": null,
             "ticker_impacts": [
                 {
-                    "ticker": "NVDA",
+                    "ticker": "INTC",
                     "impact": "negative",
                     "relevance": "medium"
                 },
                 {
-                    "ticker": "INTC",
+                    "ticker": "NVDA",
                     "impact": "negative",
                     "relevance": "medium"
                 }
             ]
-        },
-        {
-            "title": "Japan carmakers join forces to counter fast-growing Chinese threat - Semafor",
-            "sentiment": "POSITIVE",
-            "score": 0.7741503715515137,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers - NPR",
-            "sentiment": "NEGATIVE",
-            "score": 0.8596158027648926,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
         }
     ]
 }
