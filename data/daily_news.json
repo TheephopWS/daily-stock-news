@@ -1,9 +1,26 @@
 {
-    "last_updated": "2026-12-27 09:27:06 UTC",
-    "total_articles": 23,
-    "bullish_articles": 5,
-    "bearish_articles": 18,
+    "last_updated": "2026-12-27 12:32:09 UTC",
+    "total_articles": 25,
+    "bullish_articles": 6,
+    "bearish_articles": 19,
     "articles": [
+        {
+            "title": "China to Speed Up Data Rules to Back AI Training, CCTV Reports - Bloomberg.com",
+            "sentiment": "POSITIVE",
+            "score": 0.7930387258529663,
+            "signal": "BULLISH",
+            "tickers": [
+                "INTC"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
+        },
         {
             "title": "Trump Plans to Sign Chip Bill, but China Warns of 'Countermeasures' - Gizmodo",
             "sentiment": "POSITIVE",
@@ -140,6 +157,15 @@
             "ticker_impacts": []
         },
         {
+            "title": "Waymo Looks at $2.5M Fine for Minors' Rides in California - Newser",
+            "sentiment": "NEGATIVE",
+            "score": 0.9440848231315613,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
             "title": "Amazon dumped $45M movie about OpenAI\u2019s Sam Altman after CEO Andy Jassy screened it: report - Yahoo",
             "sentiment": "NEGATIVE",
             "score": 0.9236924648284912,
@@ -192,6 +218,23 @@
             "ticker_impacts": []
         },
         {
+            "title": "Panicked LAX Christmas flyers ditching cars for wild on-foot freeway dashes - New York Post",
+            "sentiment": "NEGATIVE",
+            "score": 0.7854694724082947,
+            "signal": "BEARISH",
+            "tickers": [
+                "UBER"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "UBER",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
             "title": "U.S. diesel prices below $5 per gallon for first time since July - upi",
             "sentiment": "NEGATIVE",
             "score": 0.9579870700836182,
@@ -217,29 +260,6 @@
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
-        },
-        {
-            "title": "Megaspeed is facing criminal charges in Singapore - NBC News",
-            "sentiment": "NEGATIVE",
-            "score": 0.8064680695533752,
-            "signal": "BEARISH",
-            "tickers": [
-                "INTC",
-                "NVDA"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "INTC",
-                    "impact": "negative",
-                    "relevance": "medium"
-                },
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "medium"
-                }
-            ]
         }
     ]
 }
