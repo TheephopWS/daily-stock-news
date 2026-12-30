@@ -1,14 +1,40 @@
 {
-    "last_updated": "2026-12-30 12:33:13 UTC",
-    "total_articles": 26,
-    "bullish_articles": 5,
-    "bearish_articles": 21,
+    "last_updated": "2026-12-30 15:28:21 UTC",
+    "total_articles": 25,
+    "bullish_articles": 7,
+    "bearish_articles": 18,
     "articles": [
         {
-            "title": "No tip for a cone: Woman rejects $2 checkout prompt at ice cream shop, gets 'scowl' - Fox News",
+            "title": "US dramatically expands Tesla door handle investigation to include all 5 models - Yahoo Finance",
+            "sentiment": "POSITIVE",
+            "score": 0.9081772565841675,
+            "signal": "BULLISH",
+            "tickers": [
+                "TSLA"
+            ],
+            "primary_ticker": "TSLA",
+            "ticker_impacts": [
+                {
+                    "ticker": "TSLA",
+                    "impact": "positive",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Restaurant Franchise Owners Are Going Bankrupt Thanks to Inflation, Debt Costs - Bloomberg.com",
             "sentiment": "NEGATIVE",
-            "score": 0.7160342931747437,
+            "score": 0.9709070920944214,
             "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Ford F-Series marks 50 consecutive years as America's best-selling truck - Fox Business",
+            "sentiment": "POSITIVE",
+            "score": 0.8666718602180481,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -23,18 +49,18 @@
             "ticker_impacts": []
         },
         {
-            "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool - Axios",
-            "sentiment": "NEGATIVE",
-            "score": 0.9303683638572693,
-            "signal": "BEARISH",
+            "title": "Treasury yields rise as investors await Fed Minutes - CNBC",
+            "sentiment": "POSITIVE",
+            "score": 0.8670085668563843,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap - Bloomberg",
+            "title": "Sherritt shares nearly double after US strikes Cuba - Mining.com",
             "sentiment": "NEGATIVE",
-            "score": 0.9230788350105286,
+            "score": 0.9604430794715881,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -50,19 +76,19 @@
             "ticker_impacts": []
         },
         {
-            "title": "Frost Bank issues major update after widespread outage - MySA",
-            "sentiment": "NEGATIVE",
-            "score": 0.9665261507034302,
-            "signal": "BEARISH",
+            "title": "After 4 days without power, Puget Sound Energy boosts outage credit to $150 - KING5.com",
+            "sentiment": "POSITIVE",
+            "score": 0.913178563117981,
+            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Gold edges higher amid geopolitical risks, but Fed hike bets cap upside - Investing.com",
-            "sentiment": "POSITIVE",
-            "score": 0.7864886522293091,
-            "signal": "BULLISH",
+            "title": "Frost Bank issues major update after widespread outage - MySA",
+            "sentiment": "NEGATIVE",
+            "score": 0.9665261507034302,
+            "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -74,8 +100,8 @@
             "signal": "BEARISH",
             "tickers": [
                 "NVDA",
-                "AI",
-                "INTC"
+                "INTC",
+                "AI"
             ],
             "primary_ticker": "NVDA",
             "ticker_impacts": [
@@ -85,21 +111,21 @@
                     "relevance": "high"
                 },
                 {
-                    "ticker": "AI",
+                    "ticker": "INTC",
                     "impact": "negative",
                     "relevance": "medium"
                 },
                 {
-                    "ticker": "INTC",
+                    "ticker": "AI",
                     "impact": "negative",
                     "relevance": "medium"
                 }
             ]
         },
         {
-            "title": "Lawyers for Elizabeth Holmes head to court over latest attempt to throw out conviction - ABC News - Breaking News, Latest News and Videos",
+            "title": "NYC holiday visitors pushed blocks away from Rockefeller Center as tourists say Midtown logjam worse than ever - New York Post",
             "sentiment": "NEGATIVE",
-            "score": 0.8192399740219116,
+            "score": 0.9317980408668518,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -142,53 +168,10 @@
             "ticker_impacts": []
         },
         {
-            "title": "Private equity backed Blue Star Donuts goes dark after 14 years in the Rose City - Oregon Public Broadcasting - OPB",
+            "title": "Diverted British Airways Flight Strands 50 Passengers 500 Miles From Vancouver After Plane Ran Low On Oxygen - Simple Flying",
             "sentiment": "NEGATIVE",
-            "score": 0.7884390354156494,
+            "score": 0.9639601707458496,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Nvidia Stock Is Down 41% From Its Peak. Here's the Price I'd Start Buying More. - The Motley Fool",
-            "sentiment": "NEGATIVE",
-            "score": 0.955527663230896,
-            "signal": "BEARISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Disney's healthcare cuts expose a growing nightmare for American workers - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.9554782509803772,
-            "signal": "BEARISH",
-            "tickers": [
-                "DIS"
-            ],
-            "primary_ticker": "DIS",
-            "ticker_impacts": [
-                {
-                    "ticker": "DIS",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "Prediction: A $10,000 Investment in Broadcom Stock Will Be Worth This Much by Year-End 2027 - The Motley Fool",
-            "sentiment": "POSITIVE",
-            "score": 0.7453542351722717,
-            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -212,9 +195,9 @@
             "ticker_impacts": []
         },
         {
-            "title": "Strategy Pauses Bitcoin Buying, Repurchases $243 Million of Preferred Shares - Bloomberg.com",
+            "title": "These San Antonio restaurants, bars closed their doors in 2026 - KSAT",
             "sentiment": "NEGATIVE",
-            "score": 0.7986723780632019,
+            "score": 0.9196058511734009,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -230,19 +213,19 @@
             "ticker_impacts": []
         },
         {
-            "title": "Jensen Huang Is Back, BofA Slashed 36%, and I\u2019m Still Buying Nvidia - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.8208305239677429,
-            "signal": "BEARISH",
+            "title": "Rocket Lab Wraps 2026 with 26 Successful Launches \u2014 What Lies Ahead in 2027? - TipRanks",
+            "sentiment": "POSITIVE",
+            "score": 0.8491406440734863,
+            "signal": "BULLISH",
             "tickers": [
-                "NVDA"
+                "RKLB"
             ],
-            "primary_ticker": "NVDA",
+            "primary_ticker": null,
             "ticker_impacts": [
                 {
-                    "ticker": "NVDA",
-                    "impact": "negative",
-                    "relevance": "high"
+                    "ticker": "RKLB",
+                    "impact": "positive",
+                    "relevance": "medium"
                 }
             ]
         },
@@ -273,22 +256,38 @@
             "ticker_impacts": []
         },
         {
-            "title": "Great Whiskey Hasn\u2019t Been This Affordable in Years - Bloomberg.com",
+            "title": "Singapore charges Megaspeed over Nvidia chip transfers - Financial Times",
             "sentiment": "NEGATIVE",
-            "score": 0.9549623727798462,
+            "score": 0.7558827996253967,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "tickers": [
+                "NVDA"
+            ],
+            "primary_ticker": "NVDA",
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
-            "title": "Illinois fuel tax to rise twice in 2027, bringing total taxes to 88\u00a2 per gallon - CWB Chicago",
-            "sentiment": "POSITIVE",
-            "score": 0.7054991126060486,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
+            "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography - TechCrunch",
+            "sentiment": "NEGATIVE",
+            "score": 0.794127881526947,
+            "signal": "BEARISH",
+            "tickers": [
+                "GOOGL"
+            ],
+            "primary_ticker": "GOOGL",
+            "ticker_impacts": [
+                {
+                    "ticker": "GOOGL",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         }
     ]
 }
