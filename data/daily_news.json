@@ -1,18 +1,9 @@
 {
-    "last_updated": "2027-01-02 03:30:19 UTC",
-    "total_articles": 19,
-    "bullish_articles": 3,
+    "last_updated": "2027-01-02 06:34:25 UTC",
+    "total_articles": 20,
+    "bullish_articles": 4,
     "bearish_articles": 16,
     "articles": [
-        {
-            "title": "Norfolk Southern settles with Ohio and Pennsylvania over 2023 East Palestine train derailment - CNN",
-            "sentiment": "POSITIVE",
-            "score": 0.7934819459915161,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
         {
             "title": "NSA issues rare public warning on AI's threat to digital security - PBS",
             "sentiment": "NEGATIVE",
@@ -59,7 +50,7 @@
         {
             "title": "Record number of restaurants file for bankruptcy as major chains fall - TheStreet",
             "sentiment": "NEGATIVE",
-            "score": 0.9171810150146484,
+            "score": 0.9171808958053589,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -68,7 +59,7 @@
         {
             "title": "3 cheeses recalled nationwide over listeria concerns. See products - USA Today",
             "sentiment": "NEGATIVE",
-            "score": 0.9119502305984497,
+            "score": 0.9119503498077393,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -86,7 +77,7 @@
         {
             "title": "Seattle judge holds Kalshi in contempt over betting ban, imposes $120,000-a-day fine - GeekWire",
             "sentiment": "NEGATIVE",
-            "score": 0.9160313010215759,
+            "score": 0.9160314202308655,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -95,11 +86,34 @@
         {
             "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak - Bloomberg",
             "sentiment": "POSITIVE",
-            "score": 0.8748673796653748,
+            "score": 0.8748675584793091,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
+        },
+        {
+            "title": "Media Stocks 2026 Winners & Losers: Netflix, Skydance, Disney and More - Variety",
+            "sentiment": "NEGATIVE",
+            "score": 0.9694849252700806,
+            "signal": "BEARISH",
+            "tickers": [
+                "NFLX",
+                "DIS"
+            ],
+            "primary_ticker": "NFLX",
+            "ticker_impacts": [
+                {
+                    "ticker": "NFLX",
+                    "impact": "negative",
+                    "relevance": "high"
+                },
+                {
+                    "ticker": "DIS",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
         },
         {
             "title": "SpaceX Stock Slips Below Its First-Day Opening Price: What's Going On? - Benzinga",
@@ -120,9 +134,32 @@
             "ticker_impacts": []
         },
         {
+            "title": "My Top Three Tech Stocks For 2027 - Seeking Alpha",
+            "sentiment": "POSITIVE",
+            "score": 0.798938512802124,
+            "signal": "BULLISH",
+            "tickers": [
+                "NVDA",
+                "AAPL"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "NVDA",
+                    "impact": "positive",
+                    "relevance": "medium"
+                },
+                {
+                    "ticker": "AAPL",
+                    "impact": "positive",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
             "title": "Anthropic CEO says hack prevented, days after Google code stolen - Tech Xplore",
             "sentiment": "NEGATIVE",
-            "score": 0.8270830512046814,
+            "score": 0.8270832896232605,
             "signal": "BEARISH",
             "tickers": [
                 "GOOGL"
@@ -139,28 +176,20 @@
         {
             "title": "Fed Signals More Rate Hikes in 2027, Teeing Up Fresh Clashes With Trump - Realtor.com",
             "sentiment": "NEGATIVE",
-            "score": 0.7371463179588318,
+            "score": 0.7371466755867004,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "FAA orders emergency inspections of Boeing jets over potentially catastrophic wing cracks - New York Post",
-            "sentiment": "NEGATIVE",
-            "score": 0.9502140879631042,
-            "signal": "BEARISH",
-            "tickers": [
-                "BA"
-            ],
-            "primary_ticker": "BA",
-            "ticker_impacts": [
-                {
-                    "ticker": "BA",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
+            "title": "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027. - Yahoo Finance",
+            "sentiment": "POSITIVE",
+            "score": 0.9342558979988098,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening. - CBS News",
@@ -181,27 +210,35 @@
             "ticker_impacts": []
         },
         {
-            "title": "Stock Market News, Dec. 30, 2026: Stocks Continue Slide as Investors Digest Fed Minutes - WSJ",
+            "title": "Safety Order Issued Over Fears Wings on Boeing Planes Could Break Off Mid-Flight - The Daily Beast",
             "sentiment": "NEGATIVE",
-            "score": 0.9455716609954834,
+            "score": 0.9572708010673523,
+            "signal": "BEARISH",
+            "tickers": [
+                "BA"
+            ],
+            "primary_ticker": "BA",
+            "ticker_impacts": [
+                {
+                    "ticker": "BA",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "Kering CEO apologizes for saying Gucci\u2019s biggest spenders were milked \u2018like cows\u2019 - ABC News - Breaking News, Latest News and Videos",
+            "sentiment": "NEGATIVE",
+            "score": 0.7948623895645142,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Nearly 8M Texans' personal info exposed in Baylor Scott & White data breach - Dallas News",
+            "title": "Anthropic Staffer Sorry for Hidden Claude Tool: 'Wasn't OK' - Newser",
             "sentiment": "NEGATIVE",
-            "score": 0.700693666934967,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Kering CEO Luca de Meo Apologizes Following Leaked Videos - Vogue",
-            "sentiment": "NEGATIVE",
-            "score": 0.9215660095214844,
+            "score": 0.9573628902435303,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
