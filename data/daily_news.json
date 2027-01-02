@@ -1,39 +1,83 @@
 {
-    "last_updated": "2027-01-02 00:41:40 UTC",
-    "total_articles": 23,
-    "bullish_articles": 6,
-    "bearish_articles": 17,
+    "last_updated": "2027-01-02 03:30:19 UTC",
+    "total_articles": 19,
+    "bullish_articles": 3,
+    "bearish_articles": 16,
     "articles": [
         {
-            "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump - Yahoo Finance",
+            "title": "Norfolk Southern settles with Ohio and Pennsylvania over 2023 East Palestine train derailment - CNN",
+            "sentiment": "POSITIVE",
+            "score": 0.7934819459915161,
+            "signal": "BULLISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "NSA issues rare public warning on AI's threat to digital security - PBS",
             "sentiment": "NEGATIVE",
-            "score": 0.8431606888771057,
+            "score": 0.9179990887641907,
+            "signal": "BEARISH",
+            "tickers": [
+                "INTC"
+            ],
+            "primary_ticker": null,
+            "ticker_impacts": [
+                {
+                    "ticker": "INTC",
+                    "impact": "negative",
+                    "relevance": "medium"
+                }
+            ]
+        },
+        {
+            "title": "Uber driver admits targeting elderly passenger in shocking $26K credit card scam, police say - Fox News",
+            "sentiment": "NEGATIVE",
+            "score": 0.8465633988380432,
+            "signal": "BEARISH",
+            "tickers": [
+                "UBER"
+            ],
+            "primary_ticker": "UBER",
+            "ticker_impacts": [
+                {
+                    "ticker": "UBER",
+                    "impact": "negative",
+                    "relevance": "high"
+                }
+            ]
+        },
+        {
+            "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes - CoinDesk",
+            "sentiment": "NEGATIVE",
+            "score": 0.9574761986732483,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End - The Motley Fool",
-            "sentiment": "POSITIVE",
-            "score": 0.9333853721618652,
-            "signal": "BULLISH",
-            "tickers": [
-                "NVDA"
-            ],
-            "primary_ticker": "NVDA",
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "positive",
-                    "relevance": "high"
-                }
-            ]
+            "title": "Record number of restaurants file for bankruptcy as major chains fall - TheStreet",
+            "sentiment": "NEGATIVE",
+            "score": 0.9171810150146484,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
         },
         {
             "title": "3 cheeses recalled nationwide over listeria concerns. See products - USA Today",
             "sentiment": "NEGATIVE",
-            "score": 0.9391657710075378,
+            "score": 0.9119502305984497,
+            "signal": "BEARISH",
+            "tickers": [],
+            "primary_ticker": null,
+            "ticker_impacts": []
+        },
+        {
+            "title": "Elite law firm tells partners on Christmas Eve not to expect Jan. payouts \u2014 as 2 lawyers stand to pocket $12M - New York Post",
+            "sentiment": "NEGATIVE",
+            "score": 0.961143970489502,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -42,7 +86,7 @@
         {
             "title": "Seattle judge holds Kalshi in contempt over betting ban, imposes $120,000-a-day fine - GeekWire",
             "sentiment": "NEGATIVE",
-            "score": 0.9160314202308655,
+            "score": 0.9160313010215759,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -58,95 +102,19 @@
             "ticker_impacts": []
         },
         {
-            "title": "Bay Area storm fallout updates: SF mayor says fireworks will continue for NYE - SFGATE",
+            "title": "SpaceX Stock Slips Below Its First-Day Opening Price: What's Going On? - Benzinga",
             "sentiment": "NEGATIVE",
-            "score": 0.9262446761131287,
+            "score": 0.975479781627655,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Cyber nightmare freezes a major hiring platform, leaving job seekers in the dark - Business Insider",
+            "title": "Wheelchair user taken aback when airport attendant asks for tip: 'So tired of tipping culture' - Fox News",
             "sentiment": "NEGATIVE",
-            "score": 0.964459240436554,
+            "score": 0.8680981993675232,
             "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades - CNBC",
-            "sentiment": "NEGATIVE",
-            "score": 0.8925144076347351,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "We End The Year With A Death Cross For The S&P 500 - Seeking Alpha",
-            "sentiment": "POSITIVE",
-            "score": 0.9516206383705139,
-            "signal": "BULLISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Uber driver arrested after charging 90-year-old more than $26K for ride home, police say - KTLA",
-            "sentiment": "NEGATIVE",
-            "score": 0.9448962807655334,
-            "signal": "BEARISH",
-            "tickers": [
-                "UBER"
-            ],
-            "primary_ticker": "UBER",
-            "ticker_impacts": [
-                {
-                    "ticker": "UBER",
-                    "impact": "negative",
-                    "relevance": "high"
-                }
-            ]
-        },
-        {
-            "title": "My Top Three Tech Stocks For 2027 - Seeking Alpha",
-            "sentiment": "POSITIVE",
-            "score": 0.798938512802124,
-            "signal": "BULLISH",
-            "tickers": [
-                "NVDA",
-                "AAPL"
-            ],
-            "primary_ticker": null,
-            "ticker_impacts": [
-                {
-                    "ticker": "NVDA",
-                    "impact": "positive",
-                    "relevance": "medium"
-                },
-                {
-                    "ticker": "AAPL",
-                    "impact": "positive",
-                    "relevance": "medium"
-                }
-            ]
-        },
-        {
-            "title": "Unemployment benefit applications rise slightly, yet remain near historic lows - ABC News - Breaking News, Latest News and Videos",
-            "sentiment": "NEGATIVE",
-            "score": 0.9607823491096497,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher - Fox Business",
-            "sentiment": "POSITIVE",
-            "score": 0.9243375062942505,
-            "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
@@ -171,7 +139,7 @@
         {
             "title": "Fed Signals More Rate Hikes in 2027, Teeing Up Fresh Clashes With Trump - Realtor.com",
             "sentiment": "NEGATIVE",
-            "score": 0.7371464967727661,
+            "score": 0.7371463179588318,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -197,7 +165,7 @@
         {
             "title": "Cuba's cobalt, golf and hotel ventures have long tempted investors. After the U.S. strike, they see an opening. - CBS News",
             "sentiment": "POSITIVE",
-            "score": 0.86111980676651,
+            "score": 0.8611196279525757,
             "signal": "BULLISH",
             "tickers": [],
             "primary_ticker": null,
@@ -206,16 +174,16 @@
         {
             "title": "China's factory activity contracts for a third straight month - CNBC",
             "sentiment": "NEGATIVE",
-            "score": 0.7978188991546631,
+            "score": 0.797819197177887,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
             "ticker_impacts": []
         },
         {
-            "title": "Report: SpaceX suspended employees\u2019 access to Anthropic models over AI distillation - SiliconANGLE",
+            "title": "Stock Market News, Dec. 30, 2026: Stocks Continue Slide as Investors Digest Fed Minutes - WSJ",
             "sentiment": "NEGATIVE",
-            "score": 0.9568045735359192,
+            "score": 0.9455716609954834,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -224,16 +192,7 @@
         {
             "title": "Nearly 8M Texans' personal info exposed in Baylor Scott & White data breach - Dallas News",
             "sentiment": "NEGATIVE",
-            "score": 0.700691282749176,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Stocks drop as AI uncertainty mounts - Yahoo Finance",
-            "sentiment": "NEGATIVE",
-            "score": 0.9730544686317444,
+            "score": 0.700693666934967,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
@@ -243,15 +202,6 @@
             "title": "Kering CEO Luca de Meo Apologizes Following Leaked Videos - Vogue",
             "sentiment": "NEGATIVE",
             "score": 0.9215660095214844,
-            "signal": "BEARISH",
-            "tickers": [],
-            "primary_ticker": null,
-            "ticker_impacts": []
-        },
-        {
-            "title": "Lithium-ion battery fire injures 2 aboard San Diego-bound Southwest flight - NBC 7 San Diego",
-            "sentiment": "NEGATIVE",
-            "score": 0.9417665004730225,
             "signal": "BEARISH",
             "tickers": [],
             "primary_ticker": null,
